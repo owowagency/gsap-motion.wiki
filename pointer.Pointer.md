@@ -2,21 +2,6 @@
 
 [pointer](../wiki/pointer).Pointer
 
-Utility for doing stuff with the mouse/pointer.
-Exposes a static singleton `instance` of which only one can be active at any time.
-
-**`Example`**
-
-```ts
-// Make a custom cursor that copies the current pointer position
-gsap.ticker.add(() => {
-   gsap.set("#custom-cursor", {
-     x: Pointer.instance.clientX,
-     y: Pointer.instance.clientY
-   })
-})
-```
-
 ## Table of contents
 
 ### Constructors
@@ -48,7 +33,11 @@ gsap.ticker.add(() => {
 
 ### constructor
 
-• **new Pointer**()
+• `Private` **new Pointer**()
+
+#### Defined in
+
+[pointer.ts:8](https://github.com/owowagency/gsap-motion/blob/5314696/lib/pointer.ts#L8)
 
 ## Properties
 
@@ -60,7 +49,7 @@ Pointer absolute x position
 
 #### Defined in
 
-[pointer.ts:33](https://github.com/owowagency/gsap-motion/blob/0af5e81/lib/pointer.ts#L33)
+[pointer.ts:34](https://github.com/owowagency/gsap-motion/blob/5314696/lib/pointer.ts#L34)
 
 ___
 
@@ -72,7 +61,7 @@ Pointer absolute y position
 
 #### Defined in
 
-[pointer.ts:35](https://github.com/owowagency/gsap-motion/blob/0af5e81/lib/pointer.ts#L35)
+[pointer.ts:36](https://github.com/owowagency/gsap-motion/blob/5314696/lib/pointer.ts#L36)
 
 ___
 
@@ -84,7 +73,7 @@ Internal motion instance
 
 #### Defined in
 
-[pointer.ts:47](https://github.com/owowagency/gsap-motion/blob/0af5e81/lib/pointer.ts#L47)
+[pointer.ts:48](https://github.com/owowagency/gsap-motion/blob/5314696/lib/pointer.ts#L48)
 
 ___
 
@@ -96,7 +85,7 @@ Pointer normalized x position (0 to 1)
 
 #### Defined in
 
-[pointer.ts:38](https://github.com/owowagency/gsap-motion/blob/0af5e81/lib/pointer.ts#L38)
+[pointer.ts:39](https://github.com/owowagency/gsap-motion/blob/5314696/lib/pointer.ts#L39)
 
 ___
 
@@ -108,7 +97,7 @@ Pointer normalized y position (0 to 1)
 
 #### Defined in
 
-[pointer.ts:40](https://github.com/owowagency/gsap-motion/blob/0af5e81/lib/pointer.ts#L40)
+[pointer.ts:41](https://github.com/owowagency/gsap-motion/blob/5314696/lib/pointer.ts#L41)
 
 ___
 
@@ -118,7 +107,7 @@ ___
 
 #### Defined in
 
-[pointer.ts:42](https://github.com/owowagency/gsap-motion/blob/0af5e81/lib/pointer.ts#L42)
+[pointer.ts:43](https://github.com/owowagency/gsap-motion/blob/5314696/lib/pointer.ts#L43)
 
 ___
 
@@ -128,7 +117,7 @@ ___
 
 #### Defined in
 
-[pointer.ts:25](https://github.com/owowagency/gsap-motion/blob/0af5e81/lib/pointer.ts#L25)
+[pointer.ts:26](https://github.com/owowagency/gsap-motion/blob/5314696/lib/pointer.ts#L26)
 
 ___
 
@@ -140,7 +129,7 @@ Window inner height
 
 #### Defined in
 
-[pointer.ts:30](https://github.com/owowagency/gsap-motion/blob/0af5e81/lib/pointer.ts#L30)
+[pointer.ts:31](https://github.com/owowagency/gsap-motion/blob/5314696/lib/pointer.ts#L31)
 
 ___
 
@@ -152,7 +141,7 @@ Window inner width
 
 #### Defined in
 
-[pointer.ts:28](https://github.com/owowagency/gsap-motion/blob/0af5e81/lib/pointer.ts#L28)
+[pointer.ts:29](https://github.com/owowagency/gsap-motion/blob/5314696/lib/pointer.ts#L29)
 
 ___
 
@@ -162,7 +151,7 @@ ___
 
 #### Defined in
 
-[pointer.ts:18](https://github.com/owowagency/gsap-motion/blob/0af5e81/lib/pointer.ts#L18)
+[pointer.ts:6](https://github.com/owowagency/gsap-motion/blob/5314696/lib/pointer.ts#L6)
 
 ## Accessors
 
@@ -170,7 +159,20 @@ ___
 
 • `Static` `get` **instance**(): [`Pointer`](../wiki/pointer.Pointer)
 
-Get the current singleton Pointer instance
+Utility for doing stuff with the mouse/pointer.
+Get the current singleton Pointer instance, of which only one can be active at any time.
+
+**`Example`**
+
+```ts
+// Make a custom cursor that copies the current pointer position
+gsap.ticker.add(() => {
+   gsap.set("#custom-cursor", {
+     x: Pointer.instance.clientX,
+     y: Pointer.instance.clientY
+   })
+})
+```
 
 #### Returns
 
@@ -178,7 +180,7 @@ Get the current singleton Pointer instance
 
 #### Defined in
 
-[pointer.ts:21](https://github.com/owowagency/gsap-motion/blob/0af5e81/lib/pointer.ts#L21)
+[pointer.ts:22](https://github.com/owowagency/gsap-motion/blob/5314696/lib/pointer.ts#L22)
 
 ## Methods
 
@@ -195,4 +197,4 @@ Note that referencing `Pointer.instance` will create a new instance.
 
 #### Defined in
 
-[pointer.ts:74](https://github.com/owowagency/gsap-motion/blob/0af5e81/lib/pointer.ts#L74)
+[pointer.ts:75](https://github.com/owowagency/gsap-motion/blob/5314696/lib/pointer.ts#L75)
