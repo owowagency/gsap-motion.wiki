@@ -1,241 +1,106 @@
-# Class: Motion<Meta\>
-
-## Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `Meta` | extends `Record`<`string`, `any`\> = `Record`<`string`, `any`\> |
+# Module: Motion
 
 ## Table of contents
 
-### Constructors
+### Classes
 
-- [constructor](../wiki/Motion#constructor)
+- [Motion](../wiki/Motion.Motion)
 
-### Properties
+### Type Aliases
 
-- [cleanup](../wiki/Motion#cleanup)
-- [create](../wiki/Motion#create)
-- [label](../wiki/Motion#label)
-- [mediaQueryList](../wiki/Motion#mediaquerylist)
-- [meta](../wiki/Motion#meta)
-- [motionResizeObserver](../wiki/Motion#motionresizeobserver)
-- [reset](../wiki/Motion#reset)
-- [subscriptions](../wiki/Motion#subscriptions)
-- [referenceFrameRate](../wiki/Motion#referenceframerate)
-- [referenceFrameTime](../wiki/Motion#referenceframetime)
-- [resetDebounceTime](../wiki/Motion#resetdebouncetime)
+- [MotionCleanup](../wiki/Motion#motioncleanup)
+- [MotionImplementation](../wiki/Motion#motionimplementation)
+- [MotionParams](../wiki/Motion#motionparams)
+- [MotionWatchResizeAxis](../wiki/Motion#motionwatchresizeaxis)
+- [MotionWatchResizeTarget](../wiki/Motion#motionwatchresizetarget)
+- [MotionWatchResizeTargetWithAxis](../wiki/Motion#motionwatchresizetargetwithaxis)
 
-### Methods
+## Type Aliases
 
-- [destroy](../wiki/Motion#destroy)
-- [observeMedia](../wiki/Motion#observemedia)
-- [observeResize](../wiki/Motion#observeresize)
-- [normalizeToDeltaRatio](../wiki/Motion#normalizetodeltaratio)
+### MotionCleanup
 
-## Constructors
+Ƭ **MotionCleanup**: () => `any`
 
-### constructor
+#### Type declaration
 
-• **new Motion**<`Meta`\>(`create`, `params?`)
+▸ (): `any`
 
-#### Type parameters
+##### Returns
+
+`any`
+
+#### Defined in
+
+[Motion.ts:21](https://github.com/owowagency/gsap-motion/blob/1912bb7/lib/Motion.ts#L21)
+
+___
+
+### MotionImplementation
+
+Ƭ **MotionImplementation**: (`self`: [`Motion`](../wiki/Motion.Motion)) => [`MotionCleanup`](../wiki/Motion#motioncleanup) \| `void` \| `undefined`
+
+#### Type declaration
+
+▸ (`self`): [`MotionCleanup`](../wiki/Motion#motioncleanup) \| `void` \| `undefined`
+
+##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `Meta` | extends `Record`<`string`, `any`\> = `Record`<`string`, `any`\> |
+| `self` | [`Motion`](../wiki/Motion.Motion) |
 
-#### Parameters
+##### Returns
+
+[`MotionCleanup`](../wiki/Motion#motioncleanup) \| `void` \| `undefined`
+
+#### Defined in
+
+[Motion.ts:22](https://github.com/owowagency/gsap-motion/blob/1912bb7/lib/Motion.ts#L22)
+
+___
+
+### MotionParams
+
+Ƭ **MotionParams**: `Object`
+
+#### Type declaration
 
 | Name | Type |
 | :------ | :------ |
-| `create` | [`MotionImplementation`](../wiki/Exports#motionimplementation) |
-| `params` | [`MotionParams`](../wiki/Exports#motionparams) |
+| `enable?` | () => `boolean` |
+| `shouldResetOnResize?` | [`MotionWatchResizeTarget`](../wiki/Motion#motionwatchresizetarget) |
+| `watchMedia?` | `string` |
 
 #### Defined in
 
-[Motion.ts:43](https://github.com/owowagency/gsap-motion/blob/09e273a/lib/Motion.ts#L43)
-
-## Properties
-
-### cleanup
-
-• `Private` `Optional` **cleanup**: [`MotionCleanup`](../wiki/Exports#motioncleanup)
-
-#### Defined in
-
-[Motion.ts:41](https://github.com/owowagency/gsap-motion/blob/09e273a/lib/Motion.ts#L41)
+[Motion.ts:6](https://github.com/owowagency/gsap-motion/blob/1912bb7/lib/Motion.ts#L6)
 
 ___
 
-### create
+### MotionWatchResizeAxis
 
-• `Private` `Optional` **create**: [`MotionImplementation`](../wiki/Exports#motionimplementation)
+Ƭ **MotionWatchResizeAxis**: ``"vertical"`` \| ``"horizontal"``
 
 #### Defined in
 
-[Motion.ts:40](https://github.com/owowagency/gsap-motion/blob/09e273a/lib/Motion.ts#L40)
+[Motion.ts:12](https://github.com/owowagency/gsap-motion/blob/1912bb7/lib/Motion.ts#L12)
 
 ___
 
-### label
+### MotionWatchResizeTarget
 
-• `Optional` **label**: `string`
+Ƭ **MotionWatchResizeTarget**: `HTMLElement` \| `string` \| [`MotionWatchResizeTargetWithAxis`](../wiki/Motion#motionwatchresizetargetwithaxis)
 
 #### Defined in
 
-[Motion.ts:34](https://github.com/owowagency/gsap-motion/blob/09e273a/lib/Motion.ts#L34)
+[Motion.ts:17](https://github.com/owowagency/gsap-motion/blob/1912bb7/lib/Motion.ts#L17)
 
 ___
 
-### mediaQueryList
+### MotionWatchResizeTargetWithAxis
 
-• `Optional` **mediaQueryList**: `MediaQueryList`
-
-#### Defined in
-
-[Motion.ts:36](https://github.com/owowagency/gsap-motion/blob/09e273a/lib/Motion.ts#L36)
-
-___
-
-### meta
-
-• **meta**: `Meta`
+Ƭ **MotionWatchResizeTargetWithAxis**: [`HTMLElement` \| `string`, [`MotionWatchResizeAxis`](../wiki/Motion#motionwatchresizeaxis)]
 
 #### Defined in
 
-[Motion.ts:38](https://github.com/owowagency/gsap-motion/blob/09e273a/lib/Motion.ts#L38)
-
-___
-
-### motionResizeObserver
-
-• `Optional` **motionResizeObserver**: `MotionResizeObserver`
-
-#### Defined in
-
-[Motion.ts:37](https://github.com/owowagency/gsap-motion/blob/09e273a/lib/Motion.ts#L37)
-
-___
-
-### reset
-
-• **reset**: `DebouncedFuncLeading`<() => `void`\>
-
-#### Defined in
-
-[Motion.ts:81](https://github.com/owowagency/gsap-motion/blob/09e273a/lib/Motion.ts#L81)
-
-___
-
-### subscriptions
-
-• **subscriptions**: `Subscription`[] = `[]`
-
-#### Defined in
-
-[Motion.ts:35](https://github.com/owowagency/gsap-motion/blob/09e273a/lib/Motion.ts#L35)
-
-___
-
-### referenceFrameRate
-
-▪ `Static` `Readonly` **referenceFrameRate**: ``60``
-
-#### Defined in
-
-[Motion.ts:28](https://github.com/owowagency/gsap-motion/blob/09e273a/lib/Motion.ts#L28)
-
-___
-
-### referenceFrameTime
-
-▪ `Static` `Readonly` **referenceFrameTime**: `number`
-
-#### Defined in
-
-[Motion.ts:29](https://github.com/owowagency/gsap-motion/blob/09e273a/lib/Motion.ts#L29)
-
-___
-
-### resetDebounceTime
-
-▪ `Static` `Readonly` **resetDebounceTime**: ``100``
-
-#### Defined in
-
-[Motion.ts:27](https://github.com/owowagency/gsap-motion/blob/09e273a/lib/Motion.ts#L27)
-
-## Methods
-
-### destroy
-
-▸ **destroy**(): `void`
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-[Motion.ts:92](https://github.com/owowagency/gsap-motion/blob/09e273a/lib/Motion.ts#L92)
-
-___
-
-### observeMedia
-
-▸ `Private` **observeMedia**(`queryString?`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `queryString?` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-[Motion.ts:59](https://github.com/owowagency/gsap-motion/blob/09e273a/lib/Motion.ts#L59)
-
-___
-
-### observeResize
-
-▸ `Private` **observeResize**(`target?`): `void`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `target?` | [`MotionWatchResizeTarget`](../wiki/Exports#motionwatchresizetarget) |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-[Motion.ts:69](https://github.com/owowagency/gsap-motion/blob/09e273a/lib/Motion.ts#L69)
-
-___
-
-### normalizeToDeltaRatio
-
-▸ `Static` **normalizeToDeltaRatio**(`value`): `number`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `value` | `number` |
-
-#### Returns
-
-`number`
-
-#### Defined in
-
-[Motion.ts:30](https://github.com/owowagency/gsap-motion/blob/09e273a/lib/Motion.ts#L30)
+[Motion.ts:13](https://github.com/owowagency/gsap-motion/blob/1912bb7/lib/Motion.ts#L13)

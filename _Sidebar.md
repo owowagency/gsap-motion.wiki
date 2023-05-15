@@ -1,4 +1,7 @@
 ## @owowagency/gsap-motion
 
-- [Home](../wiki/Home)
-- [Exports](../wiki/Exports)
+
+### Modules
+
+- [Motion](../wiki/Motion)
+- [Pointer](../wiki/Pointer)
