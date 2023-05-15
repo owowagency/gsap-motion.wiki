@@ -31,13 +31,19 @@
 
 #### Defined in
 
-[motion.ts:21](https://github.com/owowagency/gsap-motion/blob/6589434/lib/motion.ts#L21)
+[motion.ts:15](https://github.com/owowagency/gsap-motion/blob/0af5e81/lib/motion.ts#L15)
 
 ___
 
 ### MotionImplementation
 
-Ƭ **MotionImplementation**: (`self`: [`Motion`](../wiki/motion.Motion)) => [`MotionCleanup`](../wiki/motion#motioncleanup) \| `void` \| `undefined`
+Ƭ **MotionImplementation**<`T`\>: (`self`: [`Motion`](../wiki/motion.Motion)<`T`\>) => [`MotionCleanup`](../wiki/motion#motioncleanup) \| `void` \| `undefined`
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends `Record`<`string`, `any`\> = `Record`<`string`, `any`\> |
 
 #### Type declaration
 
@@ -47,7 +53,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `self` | [`Motion`](../wiki/motion.Motion) |
+| `self` | [`Motion`](../wiki/motion.Motion)<`T`\> |
 
 ##### Returns
 
@@ -55,7 +61,7 @@ ___
 
 #### Defined in
 
-[motion.ts:22](https://github.com/owowagency/gsap-motion/blob/6589434/lib/motion.ts#L22)
+[motion.ts:16](https://github.com/owowagency/gsap-motion/blob/0af5e81/lib/motion.ts#L16)
 
 ___
 
@@ -73,7 +79,7 @@ ___
 
 #### Defined in
 
-[motion.ts:6](https://github.com/owowagency/gsap-motion/blob/6589434/lib/motion.ts#L6)
+[motion.ts:6](https://github.com/owowagency/gsap-motion/blob/0af5e81/lib/motion.ts#L6)
 
 ___
 
@@ -83,7 +89,7 @@ ___
 
 #### Defined in
 
-[motion.ts:12](https://github.com/owowagency/gsap-motion/blob/6589434/lib/motion.ts#L12)
+[motion.ts:12](https://github.com/owowagency/gsap-motion/blob/0af5e81/lib/motion.ts#L12)
 
 ___
 
@@ -93,7 +99,7 @@ ___
 
 #### Defined in
 
-[motion.ts:17](https://github.com/owowagency/gsap-motion/blob/6589434/lib/motion.ts#L17)
+[motion.ts:14](https://github.com/owowagency/gsap-motion/blob/0af5e81/lib/motion.ts#L14)
 
 ___
 
@@ -103,4 +109,4 @@ ___
 
 #### Defined in
 
-[motion.ts:13](https://github.com/owowagency/gsap-motion/blob/6589434/lib/motion.ts#L13)
+[motion.ts:13](https://github.com/owowagency/gsap-motion/blob/0af5e81/lib/motion.ts#L13)
