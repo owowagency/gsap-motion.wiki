@@ -4,5 +4,5 @@
 
 ### Modules
 
-- [Motion](../wiki/Motion)
-- [Pointer](../wiki/Pointer)
+- [motion](../wiki/motion)
+- [pointer](../wiki/pointer)
