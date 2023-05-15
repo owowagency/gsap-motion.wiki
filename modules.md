@@ -33,7 +33,7 @@
 
 #### Defined in
 
-[Motion.ts:21](https://github.com/owowagency/gsap-motion/blob/24f8468/lib/Motion.ts#L21)
+[Motion.ts:21](https://github.com/owowagency/gsap-motion/blob/9964c0f/lib/Motion.ts#L21)
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-[Motion.ts:22](https://github.com/owowagency/gsap-motion/blob/24f8468/lib/Motion.ts#L22)
+[Motion.ts:22](https://github.com/owowagency/gsap-motion/blob/9964c0f/lib/Motion.ts#L22)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[Motion.ts:6](https://github.com/owowagency/gsap-motion/blob/24f8468/lib/Motion.ts#L6)
+[Motion.ts:6](https://github.com/owowagency/gsap-motion/blob/9964c0f/lib/Motion.ts#L6)
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[Motion.ts:12](https://github.com/owowagency/gsap-motion/blob/24f8468/lib/Motion.ts#L12)
+[Motion.ts:12](https://github.com/owowagency/gsap-motion/blob/9964c0f/lib/Motion.ts#L12)
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 #### Defined in
 
-[Motion.ts:17](https://github.com/owowagency/gsap-motion/blob/24f8468/lib/Motion.ts#L17)
+[Motion.ts:17](https://github.com/owowagency/gsap-motion/blob/9964c0f/lib/Motion.ts#L17)
 
 ___
 
@@ -105,4 +105,4 @@ ___
 
 #### Defined in
 
-[Motion.ts:13](https://github.com/owowagency/gsap-motion/blob/24f8468/lib/Motion.ts#L13)
+[Motion.ts:13](https://github.com/owowagency/gsap-motion/blob/9964c0f/lib/Motion.ts#L13)
