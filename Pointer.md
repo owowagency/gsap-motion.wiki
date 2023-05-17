@@ -51,7 +51,7 @@ gsap.ticker.add(() => {
 
 #### Defined in
 
-[pointer/pointer.ts:24](https://github.com/owowagency/gsap-motion/blob/493409c/lib/pointer/pointer.ts#L24)
+[pointer/pointer.ts:24](https://github.com/owowagency/gsap-motion/blob/24e29b2/lib/pointer/pointer.ts#L24)
 
 ## Properties
 
@@ -63,7 +63,7 @@ Pointer absolute x position
 
 #### Defined in
 
-[pointer/pointer.ts:39](https://github.com/owowagency/gsap-motion/blob/493409c/lib/pointer/pointer.ts#L39)
+[pointer/pointer.ts:39](https://github.com/owowagency/gsap-motion/blob/24e29b2/lib/pointer/pointer.ts#L39)
 
 ___
 
@@ -75,7 +75,7 @@ Pointer absolute y position
 
 #### Defined in
 
-[pointer/pointer.ts:41](https://github.com/owowagency/gsap-motion/blob/493409c/lib/pointer/pointer.ts#L41)
+[pointer/pointer.ts:41](https://github.com/owowagency/gsap-motion/blob/24e29b2/lib/pointer/pointer.ts#L41)
 
 ___
 
@@ -87,7 +87,7 @@ Internal motion instance
 
 #### Defined in
 
-[pointer/pointer.ts:53](https://github.com/owowagency/gsap-motion/blob/493409c/lib/pointer/pointer.ts#L53)
+[pointer/pointer.ts:53](https://github.com/owowagency/gsap-motion/blob/24e29b2/lib/pointer/pointer.ts#L53)
 
 ___
 
@@ -99,7 +99,7 @@ Pointer normalized x position (0 to 1)
 
 #### Defined in
 
-[pointer/pointer.ts:44](https://github.com/owowagency/gsap-motion/blob/493409c/lib/pointer/pointer.ts#L44)
+[pointer/pointer.ts:44](https://github.com/owowagency/gsap-motion/blob/24e29b2/lib/pointer/pointer.ts#L44)
 
 ___
 
@@ -111,7 +111,7 @@ Pointer normalized y position (0 to 1)
 
 #### Defined in
 
-[pointer/pointer.ts:46](https://github.com/owowagency/gsap-motion/blob/493409c/lib/pointer/pointer.ts#L46)
+[pointer/pointer.ts:46](https://github.com/owowagency/gsap-motion/blob/24e29b2/lib/pointer/pointer.ts#L46)
 
 ___
 
@@ -121,7 +121,7 @@ ___
 
 #### Defined in
 
-[pointer/pointer.ts:48](https://github.com/owowagency/gsap-motion/blob/493409c/lib/pointer/pointer.ts#L48)
+[pointer/pointer.ts:48](https://github.com/owowagency/gsap-motion/blob/24e29b2/lib/pointer/pointer.ts#L48)
 
 ___
 
@@ -133,7 +133,7 @@ Window inner height
 
 #### Defined in
 
-[pointer/pointer.ts:36](https://github.com/owowagency/gsap-motion/blob/493409c/lib/pointer/pointer.ts#L36)
+[pointer/pointer.ts:36](https://github.com/owowagency/gsap-motion/blob/24e29b2/lib/pointer/pointer.ts#L36)
 
 ___
 
@@ -145,7 +145,7 @@ Window inner width
 
 #### Defined in
 
-[pointer/pointer.ts:34](https://github.com/owowagency/gsap-motion/blob/493409c/lib/pointer/pointer.ts#L34)
+[pointer/pointer.ts:34](https://github.com/owowagency/gsap-motion/blob/24e29b2/lib/pointer/pointer.ts#L34)
 
 ___
 
@@ -155,7 +155,7 @@ ___
 
 #### Defined in
 
-[pointer/pointer.ts:7](https://github.com/owowagency/gsap-motion/blob/493409c/lib/pointer/pointer.ts#L7)
+[pointer/pointer.ts:7](https://github.com/owowagency/gsap-motion/blob/24e29b2/lib/pointer/pointer.ts#L7)
 
 ## Accessors
 
@@ -171,7 +171,7 @@ Get the current singleton Pointer instance.
 
 #### Defined in
 
-[pointer/pointer.ts:29](https://github.com/owowagency/gsap-motion/blob/493409c/lib/pointer/pointer.ts#L29)
+[pointer/pointer.ts:29](https://github.com/owowagency/gsap-motion/blob/24e29b2/lib/pointer/pointer.ts#L29)
 
 ## Methods
 
@@ -188,4 +188,4 @@ Note that referencing `Pointer.instance` will create a new instance.
 
 #### Defined in
 
-[pointer/pointer.ts:80](https://github.com/owowagency/gsap-motion/blob/493409c/lib/pointer/pointer.ts#L80)
+[pointer/pointer.ts:80](https://github.com/owowagency/gsap-motion/blob/24e29b2/lib/pointer/pointer.ts#L80)
