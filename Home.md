@@ -4,11 +4,17 @@
 
 ### Classes
 
+- [Marquee](../wiki/Marquee)
 - [Motion](../wiki/Motion)
 - [Pointer](../wiki/Pointer)
 
+### Interfaces
+
+- [MarqueeSettings](../wiki/MarqueeSettings)
+
 ### Type Aliases
 
+- [MarqueeDirection](../wiki/Home#marqueedirection)
 - [MotionCleanup](../wiki/Home#motioncleanup)
 - [MotionImplementation](../wiki/Home#motionimplementation)
 - [MotionParams](../wiki/Home#motionparams)
@@ -18,21 +24,31 @@
 
 ## Type Aliases
 
-### MotionCleanup
+### MarqueeDirection
 
-Ƭ **MotionCleanup**: () => `any`
-
-#### Type declaration
-
-▸ (): `any`
-
-##### Returns
-
-`any`
+Ƭ **MarqueeDirection**: typeof `MARQUEE_DIRECTION`[`number`]
 
 #### Defined in
 
-[motion.ts:15](https://github.com/owowagency/gsap-motion/blob/2a1a3f3/src/motion.ts#L15)
+[marquee/marquee.ts:8](https://github.com/owowagency/gsap-motion/blob/608f6f7/lib/marquee/marquee.ts#L8)
+
+___
+
+### MotionCleanup
+
+Ƭ **MotionCleanup**: () => `void`
+
+#### Type declaration
+
+▸ (): `void`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[motion/motion.ts:15](https://github.com/owowagency/gsap-motion/blob/608f6f7/lib/motion/motion.ts#L15)
 
 ___
 
@@ -44,7 +60,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends `Record`<`string`, `any`\> = `Record`<`string`, `any`\> |
+| `T` | extends `Record`<`string`, `unknown`\> = `Record`<`string`, `unknown`\> |
 
 #### Type declaration
 
@@ -62,7 +78,7 @@ ___
 
 #### Defined in
 
-[motion.ts:16](https://github.com/owowagency/gsap-motion/blob/2a1a3f3/src/motion.ts#L16)
+[motion/motion.ts:16](https://github.com/owowagency/gsap-motion/blob/608f6f7/lib/motion/motion.ts#L16)
 
 ___
 
@@ -80,7 +96,7 @@ ___
 
 #### Defined in
 
-[motion.ts:6](https://github.com/owowagency/gsap-motion/blob/2a1a3f3/src/motion.ts#L6)
+[motion/motion.ts:6](https://github.com/owowagency/gsap-motion/blob/608f6f7/lib/motion/motion.ts#L6)
 
 ___
 
@@ -90,7 +106,7 @@ ___
 
 #### Defined in
 
-[motion.ts:12](https://github.com/owowagency/gsap-motion/blob/2a1a3f3/src/motion.ts#L12)
+[motion/motion.ts:12](https://github.com/owowagency/gsap-motion/blob/608f6f7/lib/motion/motion.ts#L12)
 
 ___
 
@@ -100,7 +116,7 @@ ___
 
 #### Defined in
 
-[motion.ts:14](https://github.com/owowagency/gsap-motion/blob/2a1a3f3/src/motion.ts#L14)
+[motion/motion.ts:14](https://github.com/owowagency/gsap-motion/blob/608f6f7/lib/motion/motion.ts#L14)
 
 ___
 
@@ -110,4 +126,4 @@ ___
 
 #### Defined in
 
-[motion.ts:13](https://github.com/owowagency/gsap-motion/blob/2a1a3f3/src/motion.ts#L13)
+[motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/608f6f7/lib/motion/motion.ts#L13)
