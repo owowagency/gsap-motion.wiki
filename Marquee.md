@@ -29,7 +29,7 @@
 
 ### constructor
 
-• **new Marquee**(`target`, `settings?`)
+• **new Marquee**(`target`, `settings?`, `motionParams?`)
 
 #### Parameters
 
@@ -37,10 +37,11 @@
 | :------ | :------ |
 | `target` | `DOMTarget` \| () => `DOMTarget` |
 | `settings` | [`MarqueeSettings`](../wiki/MarqueeSettings) |
+| `motionParams` | [`MotionParams`](../wiki/Home#motionparams) |
 
 #### Defined in
 
-[marquee/marquee.ts:32](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L32)
+[marquee/marquee.ts:37](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L37)
 
 ## Properties
 
@@ -54,7 +55,7 @@
 
 #### Defined in
 
-[marquee/marquee.ts:27](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L27)
+[marquee/marquee.ts:32](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L32)
 
 ___
 
@@ -64,7 +65,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:24](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L24)
+[marquee/marquee.ts:29](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L29)
 
 ___
 
@@ -74,7 +75,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:28](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L28)
+[marquee/marquee.ts:33](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L33)
 
 ___
 
@@ -88,7 +89,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:25](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L25)
+[marquee/marquee.ts:30](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L30)
 
 ___
 
@@ -98,7 +99,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:23](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L23)
+[marquee/marquee.ts:28](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L28)
 
 ___
 
@@ -112,7 +113,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:26](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L26)
+[marquee/marquee.ts:31](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L31)
 
 ## Methods
 
@@ -130,7 +131,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:30](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L30)
+[marquee/marquee.ts:35](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L35)
 
 ___
 
@@ -154,13 +155,13 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:29](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L29)
+[marquee/marquee.ts:34](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L34)
 
 ___
 
 ### create
 
-▸ `Static` **create**(`target`, `settings?`): [`Marquee`](../wiki/Marquee)
+▸ `Static` **create**(`target`, `settings?`, `motionParams?`): [`Marquee`](../wiki/Marquee)
 
 #### Parameters
 
@@ -168,6 +169,7 @@ ___
 | :------ | :------ |
 | `target` | `DOMTarget` \| () => `DOMTarget` |
 | `settings` | [`MarqueeSettings`](../wiki/MarqueeSettings) |
+| `motionParams` | [`MotionParams`](../wiki/Home#motionparams) |
 
 #### Returns
 
@@ -175,4 +177,4 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:19](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L19)
+[marquee/marquee.ts:20](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L20)

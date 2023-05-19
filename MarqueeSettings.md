@@ -8,6 +8,7 @@
 
 ### Properties
 
+- [createDOMContainers](../wiki/MarqueeSettings#createdomcontainers)
 - [direction](../wiki/MarqueeSettings#direction)
 - [speed](../wiki/MarqueeSettings#speed)
 - [velocity](../wiki/MarqueeSettings#velocity)
@@ -19,13 +20,23 @@
 
 ## Properties
 
+### createDOMContainers
+
+• `Optional` **createDOMContainers**: `boolean`
+
+#### Defined in
+
+[marquee/marquee.ts:14](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L14)
+
+___
+
 ### direction
 
 • `Optional` **direction**: ``"scroll"`` \| ``"ltr"`` \| ``"rtl"`` \| ``"scroll-reverse"``
 
 #### Defined in
 
-[marquee/marquee.ts:13](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L13)
+[marquee/marquee.ts:13](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L13)
 
 ___
 
@@ -35,7 +46,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:11](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L11)
+[marquee/marquee.ts:11](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L11)
 
 ___
 
@@ -45,7 +56,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:12](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L12)
+[marquee/marquee.ts:12](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L12)
 
 ## Methods
 
@@ -59,7 +70,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:15](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L15)
+[marquee/marquee.ts:16](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L16)
 
 ___
 
@@ -79,4 +90,4 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:14](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L14)
+[marquee/marquee.ts:15](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L15)
