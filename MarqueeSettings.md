@@ -25,7 +25,7 @@
 
 #### Defined in
 
-[marquee/marquee.ts:13](https://github.com/owowagency/gsap-motion/blob/ebc22e9/lib/marquee/marquee.ts#L13)
+[marquee/marquee.ts:13](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L13)
 
 ___
 
@@ -35,17 +35,17 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:11](https://github.com/owowagency/gsap-motion/blob/ebc22e9/lib/marquee/marquee.ts#L11)
+[marquee/marquee.ts:11](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L11)
 
 ___
 
 ### velocity
 
-• `Optional` **velocity**: `number`
+• `Optional` **velocity**: `number` \| (`velocity`: `number`) => `number`
 
 #### Defined in
 
-[marquee/marquee.ts:12](https://github.com/owowagency/gsap-motion/blob/ebc22e9/lib/marquee/marquee.ts#L12)
+[marquee/marquee.ts:12](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L12)
 
 ## Methods
 
@@ -59,7 +59,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:15](https://github.com/owowagency/gsap-motion/blob/ebc22e9/lib/marquee/marquee.ts#L15)
+[marquee/marquee.ts:15](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L15)
 
 ___
 
@@ -79,4 +79,4 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:14](https://github.com/owowagency/gsap-motion/blob/ebc22e9/lib/marquee/marquee.ts#L14)
+[marquee/marquee.ts:14](https://github.com/owowagency/gsap-motion/blob/d1dc84f/lib/marquee/marquee.ts#L14)
