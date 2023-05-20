@@ -1,9 +1,5 @@
 # Interface: MarqueeSettings
 
-## Implemented by
-
-- [`Marquee`](../wiki/Marquee)
-
 ## Table of contents
 
 ### Properties
@@ -26,7 +22,7 @@
 
 #### Defined in
 
-[marquee/marquee.ts:14](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L14)
+[marquee/marquee.ts:14](https://github.com/owowagency/gsap-motion/blob/7ea28c8/lib/marquee/marquee.ts#L14)
 
 ___
 
@@ -36,7 +32,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:13](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L13)
+[marquee/marquee.ts:13](https://github.com/owowagency/gsap-motion/blob/7ea28c8/lib/marquee/marquee.ts#L13)
 
 ___
 
@@ -46,17 +42,17 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:11](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L11)
+[marquee/marquee.ts:11](https://github.com/owowagency/gsap-motion/blob/7ea28c8/lib/marquee/marquee.ts#L11)
 
 ___
 
 ### velocity
 
-• `Optional` **velocity**: `number` \| (`velocity`: `number`) => `number`
+• `Optional` **velocity**: `number`
 
 #### Defined in
 
-[marquee/marquee.ts:12](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L12)
+[marquee/marquee.ts:12](https://github.com/owowagency/gsap-motion/blob/7ea28c8/lib/marquee/marquee.ts#L12)
 
 ## Methods
 
@@ -70,7 +66,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:16](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L16)
+[marquee/marquee.ts:16](https://github.com/owowagency/gsap-motion/blob/7ea28c8/lib/marquee/marquee.ts#L16)
 
 ___
 
@@ -90,4 +86,4 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:15](https://github.com/owowagency/gsap-motion/blob/396f889/lib/marquee/marquee.ts#L15)
+[marquee/marquee.ts:15](https://github.com/owowagency/gsap-motion/blob/7ea28c8/lib/marquee/marquee.ts#L15)
