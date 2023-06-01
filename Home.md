@@ -30,7 +30,7 @@
 
 #### Defined in
 
-[marquee/marquee.ts:8](https://github.com/owowagency/gsap-motion/blob/1f63f28/lib/marquee/marquee.ts#L8)
+[marquee/marquee.ts:8](https://github.com/owowagency/gsap-motion/blob/51bd3bb/lib/marquee/marquee.ts#L8)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[motion/motion.ts:15](https://github.com/owowagency/gsap-motion/blob/1f63f28/lib/motion/motion.ts#L15)
+[motion/motion.ts:15](https://github.com/owowagency/gsap-motion/blob/51bd3bb/lib/motion/motion.ts#L15)
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 #### Defined in
 
-[motion/motion.ts:16](https://github.com/owowagency/gsap-motion/blob/1f63f28/lib/motion/motion.ts#L16)
+[motion/motion.ts:16](https://github.com/owowagency/gsap-motion/blob/51bd3bb/lib/motion/motion.ts#L16)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 #### Defined in
 
-[motion/motion.ts:6](https://github.com/owowagency/gsap-motion/blob/1f63f28/lib/motion/motion.ts#L6)
+[motion/motion.ts:6](https://github.com/owowagency/gsap-motion/blob/51bd3bb/lib/motion/motion.ts#L6)
 
 ___
 
@@ -106,7 +106,7 @@ ___
 
 #### Defined in
 
-[motion/motion.ts:12](https://github.com/owowagency/gsap-motion/blob/1f63f28/lib/motion/motion.ts#L12)
+[motion/motion.ts:12](https://github.com/owowagency/gsap-motion/blob/51bd3bb/lib/motion/motion.ts#L12)
 
 ___
 
@@ -116,7 +116,7 @@ ___
 
 #### Defined in
 
-[motion/motion.ts:14](https://github.com/owowagency/gsap-motion/blob/1f63f28/lib/motion/motion.ts#L14)
+[motion/motion.ts:14](https://github.com/owowagency/gsap-motion/blob/51bd3bb/lib/motion/motion.ts#L14)
 
 ___
 
@@ -126,4 +126,4 @@ ___
 
 #### Defined in
 
-[motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/1f63f28/lib/motion/motion.ts#L13)
+[motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/51bd3bb/lib/motion/motion.ts#L13)
