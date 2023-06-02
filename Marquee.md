@@ -55,7 +55,7 @@
 
 #### Defined in
 
-[marquee/marquee.ts:58](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/marquee/marquee.ts#L58)
+[presets/marquee/marquee.ts:59](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/presets/marquee/marquee.ts#L59)
 
 ## Properties
 
@@ -69,7 +69,7 @@
 
 #### Defined in
 
-[motion/motion.ts:50](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/motion/motion.ts#L50)
+[utilities/motion/motion.ts:52](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L52)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[motion/motion.ts:49](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/motion/motion.ts#L49)
+[utilities/motion/motion.ts:51](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L51)
 
 ___
 
@@ -99,7 +99,7 @@ Runs the cleanup function and resets this Motion instance.
 
 #### Defined in
 
-[motion/motion.ts:111](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/motion/motion.ts#L111)
+[utilities/motion/motion.ts:118](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L118)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[motion/motion.ts:51](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/motion/motion.ts#L51)
+[utilities/motion/motion.ts:53](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L53)
 
 ___
 
@@ -129,7 +129,7 @@ Target framerate
 
 #### Defined in
 
-[motion/motion.ts:24](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/motion/motion.ts#L24)
+[utilities/motion/motion.ts:25](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L25)
 
 ___
 
@@ -143,7 +143,7 @@ ___
 
 #### Defined in
 
-[motion/motion.ts:21](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/motion/motion.ts#L21)
+[utilities/motion/motion.ts:22](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L22)
 
 ## Accessors
 
@@ -157,7 +157,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:50](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/marquee/marquee.ts#L50)
+[presets/marquee/marquee.ts:51](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/presets/marquee/marquee.ts#L51)
 
 • `set` **direction**(`d`): `void`
 
@@ -173,7 +173,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:54](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/marquee/marquee.ts#L54)
+[presets/marquee/marquee.ts:55](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/presets/marquee/marquee.ts#L55)
 
 ___
 
@@ -187,7 +187,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:34](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/marquee/marquee.ts#L34)
+[presets/marquee/marquee.ts:35](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/presets/marquee/marquee.ts#L35)
 
 • `set` **speed**(`n`): `void`
 
@@ -203,7 +203,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:38](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/marquee/marquee.ts#L38)
+[presets/marquee/marquee.ts:39](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/presets/marquee/marquee.ts#L39)
 
 ___
 
@@ -217,7 +217,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:30](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/marquee/marquee.ts#L30)
+[presets/marquee/marquee.ts:31](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/presets/marquee/marquee.ts#L31)
 
 ___
 
@@ -231,7 +231,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:42](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/marquee/marquee.ts#L42)
+[presets/marquee/marquee.ts:43](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/presets/marquee/marquee.ts#L43)
 
 • `set` **velocity**(`n`): `void`
 
@@ -247,7 +247,7 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:46](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/marquee/marquee.ts#L46)
+[presets/marquee/marquee.ts:47](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/presets/marquee/marquee.ts#L47)
 
 ___
 
@@ -267,7 +267,7 @@ Motion.referenceFrameTime
 
 #### Defined in
 
-[motion/motion.ts:29](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/motion/motion.ts#L29)
+[utilities/motion/motion.ts:30](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L30)
 
 ## Methods
 
@@ -287,7 +287,7 @@ Runs the cleanup function and makes this instance elegible for garbage collectio
 
 #### Defined in
 
-[motion/motion.ts:125](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/motion/motion.ts#L125)
+[utilities/motion/motion.ts:132](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L132)
 
 ___
 
@@ -323,7 +323,7 @@ myObject.x += Motion.applyDeltaRatio(3);
 
 #### Defined in
 
-[motion/motion.ts:44](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/motion/motion.ts#L44)
+[utilities/motion/motion.ts:45](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L45)
 
 ___
 
@@ -345,4 +345,4 @@ ___
 
 #### Defined in
 
-[marquee/marquee.ts:22](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/marquee/marquee.ts#L22)
+[presets/marquee/marquee.ts:23](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/presets/marquee/marquee.ts#L23)

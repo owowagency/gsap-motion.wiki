@@ -30,17 +30,23 @@
 
 #### Defined in
 
-[marquee/marquee.ts:8](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/marquee/marquee.ts#L8)
+[presets/marquee/marquee.ts:8](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/presets/marquee/marquee.ts#L8)
 
 ___
 
 ### MotionCleanup
 
-Ƭ **MotionCleanup**: () => `void`
+Ƭ **MotionCleanup**: (`context`: `gsap.Context`) => `void`
 
 #### Type declaration
 
-▸ (): `void`
+▸ (`context`): `void`
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `context` | `gsap.Context` |
 
 ##### Returns
 
@@ -48,13 +54,13 @@ ___
 
 #### Defined in
 
-[motion/motion.ts:15](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/motion/motion.ts#L15)
+[utilities/motion/motion.ts:15](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L15)
 
 ___
 
 ### MotionImplementation
 
-Ƭ **MotionImplementation**<`T`\>: (`self`: [`Motion`](../wiki/Motion)<`T`\>) => [`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined`
+Ƭ **MotionImplementation**<`T`\>: (`self`: [`Motion`](../wiki/Motion)<`T`\>, `context`: `gsap.Context`) => [`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined`
 
 #### Type parameters
 
@@ -64,13 +70,14 @@ ___
 
 #### Type declaration
 
-▸ (`self`): [`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined`
+▸ (`self`, `context`): [`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined`
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `self` | [`Motion`](../wiki/Motion)<`T`\> |
+| `context` | `gsap.Context` |
 
 ##### Returns
 
@@ -78,7 +85,7 @@ ___
 
 #### Defined in
 
-[motion/motion.ts:16](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/motion/motion.ts#L16)
+[utilities/motion/motion.ts:16](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L16)
 
 ___
 
@@ -90,13 +97,13 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `enable?` | () => `boolean` |
-| `shouldResetOnResize?` | [`MotionWatchResizeTarget`](../wiki/Home#motionwatchresizetarget) |
-| `watchMedia?` | `string` |
+| `enable?` | `boolean` \| () => `boolean` |
+| `shouldResetOnResize?` | [`MotionWatchResizeTarget`](../wiki/Home#motionwatchresizetarget) \| () => [`MotionWatchResizeTarget`](../wiki/Home#motionwatchresizetarget) |
+| `watchMedia?` | `string` \| () => `string` |
 
 #### Defined in
 
-[motion/motion.ts:6](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/motion/motion.ts#L6)
+[utilities/motion/motion.ts:6](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L6)
 
 ___
 
@@ -106,7 +113,7 @@ ___
 
 #### Defined in
 
-[motion/motion.ts:12](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/motion/motion.ts#L12)
+[utilities/motion/motion.ts:12](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L12)
 
 ___
 
@@ -116,7 +123,7 @@ ___
 
 #### Defined in
 
-[motion/motion.ts:14](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/motion/motion.ts#L14)
+[utilities/motion/motion.ts:14](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L14)
 
 ___
 
@@ -126,4 +133,4 @@ ___
 
 #### Defined in
 
-[motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/motion/motion.ts#L13)
+[utilities/motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L13)

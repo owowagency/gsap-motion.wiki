@@ -1,5 +1,11 @@
 # Class: Pointer
 
+## Hierarchy
+
+- [`Motion`](../wiki/Motion)<{ `observable?`: `Observable`<`MouseEvent`\>  }\>
+
+  ↳ **`Pointer`**
+
 ## Table of contents
 
 ### Constructors
@@ -10,21 +16,28 @@
 
 - [clientX](../wiki/Pointer#clientx)
 - [clientY](../wiki/Pointer#clienty)
-- [motion](../wiki/Pointer#motion)
+- [meta](../wiki/Pointer#meta)
+- [motionResizeObserver](../wiki/Pointer#motionresizeobserver)
 - [normalX](../wiki/Pointer#normalx)
 - [normalY](../wiki/Pointer#normaly)
-- [observable](../wiki/Pointer#observable)
+- [reset](../wiki/Pointer#reset)
+- [subscriptions](../wiki/Pointer#subscriptions)
 - [viewHeight](../wiki/Pointer#viewheight)
 - [viewWidth](../wiki/Pointer#viewwidth)
 - [\_instance](../wiki/Pointer#_instance)
+- [referenceFramerate](../wiki/Pointer#referenceframerate)
+- [resetDebounceTime](../wiki/Pointer#resetdebouncetime)
 
 ### Accessors
 
+- [observable](../wiki/Pointer#observable)
 - [instance](../wiki/Pointer#instance)
+- [referenceFrameTime](../wiki/Pointer#referenceframetime)
 
 ### Methods
 
 - [destroy](../wiki/Pointer#destroy)
+- [applyDeltaRatio](../wiki/Pointer#applydeltaratio)
 
 ## Constructors
 
@@ -49,9 +62,13 @@ gsap.ticker.add(() => {
 })
 ```
 
+#### Overrides
+
+[Motion](../wiki/Motion).[constructor](../wiki/Motion#constructor)
+
 #### Defined in
 
-[pointer/pointer.ts:24](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/pointer/pointer.ts#L24)
+[utilities/pointer/pointer.ts:24](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/pointer/pointer.ts#L24)
 
 ## Properties
 
@@ -63,7 +80,7 @@ Pointer absolute x position
 
 #### Defined in
 
-[pointer/pointer.ts:39](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/pointer/pointer.ts#L39)
+[utilities/pointer/pointer.ts:64](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/pointer/pointer.ts#L64)
 
 ___
 
@@ -75,19 +92,35 @@ Pointer absolute y position
 
 #### Defined in
 
-[pointer/pointer.ts:41](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/pointer/pointer.ts#L41)
+[utilities/pointer/pointer.ts:66](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/pointer/pointer.ts#L66)
 
 ___
 
-### motion
+### meta
 
-• `Readonly` **motion**: [`Motion`](../wiki/Motion)<{ `label`: `string`  }\>
+• **meta**: { `observable?`: `Observable`<`MouseEvent`\>  } & `Record`<`string`, `unknown`\>
 
-Internal motion instance
+#### Inherited from
+
+[Motion](../wiki/Motion).[meta](../wiki/Motion#meta)
 
 #### Defined in
 
-[pointer/pointer.ts:53](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/pointer/pointer.ts#L53)
+[utilities/motion/motion.ts:52](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L52)
+
+___
+
+### motionResizeObserver
+
+• `Optional` **motionResizeObserver**: `MotionResizeObserver`
+
+#### Inherited from
+
+[Motion](../wiki/Motion).[motionResizeObserver](../wiki/Motion#motionresizeobserver)
+
+#### Defined in
+
+[utilities/motion/motion.ts:51](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L51)
 
 ___
 
@@ -99,7 +132,7 @@ Pointer normalized x position (0 to 1)
 
 #### Defined in
 
-[pointer/pointer.ts:44](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/pointer/pointer.ts#L44)
+[utilities/pointer/pointer.ts:69](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/pointer/pointer.ts#L69)
 
 ___
 
@@ -111,17 +144,37 @@ Pointer normalized y position (0 to 1)
 
 #### Defined in
 
-[pointer/pointer.ts:46](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/pointer/pointer.ts#L46)
+[utilities/pointer/pointer.ts:71](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/pointer/pointer.ts#L71)
 
 ___
 
-### observable
+### reset
 
-• `Readonly` **observable**: `Observable`<`MouseEvent`\>
+• **reset**: `DebouncedFuncLeading`<() => `void`\>
+
+Runs the cleanup function and resets this Motion instance.
+
+#### Inherited from
+
+[Motion](../wiki/Motion).[reset](../wiki/Motion#reset)
 
 #### Defined in
 
-[pointer/pointer.ts:48](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/pointer/pointer.ts#L48)
+[utilities/motion/motion.ts:118](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L118)
+
+___
+
+### subscriptions
+
+• **subscriptions**: `Subscription`[] = `[]`
+
+#### Inherited from
+
+[Motion](../wiki/Motion).[subscriptions](../wiki/Motion#subscriptions)
+
+#### Defined in
+
+[utilities/motion/motion.ts:53](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L53)
 
 ___
 
@@ -133,7 +186,7 @@ Window inner height
 
 #### Defined in
 
-[pointer/pointer.ts:36](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/pointer/pointer.ts#L36)
+[utilities/pointer/pointer.ts:61](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/pointer/pointer.ts#L61)
 
 ___
 
@@ -145,7 +198,7 @@ Window inner width
 
 #### Defined in
 
-[pointer/pointer.ts:34](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/pointer/pointer.ts#L34)
+[utilities/pointer/pointer.ts:59](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/pointer/pointer.ts#L59)
 
 ___
 
@@ -155,9 +208,53 @@ ___
 
 #### Defined in
 
-[pointer/pointer.ts:7](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/pointer/pointer.ts#L7)
+[utilities/pointer/pointer.ts:7](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/pointer/pointer.ts#L7)
+
+___
+
+### referenceFramerate
+
+▪ `Static` `Readonly` **referenceFramerate**: ``60``
+
+Target framerate
+
+#### Inherited from
+
+[Motion](../wiki/Motion).[referenceFramerate](../wiki/Motion#referenceframerate)
+
+#### Defined in
+
+[utilities/motion/motion.ts:25](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L25)
+
+___
+
+### resetDebounceTime
+
+▪ `Static` `Readonly` **resetDebounceTime**: ``100``
+
+#### Inherited from
+
+[Motion](../wiki/Motion).[resetDebounceTime](../wiki/Motion#resetdebouncetime)
+
+#### Defined in
+
+[utilities/motion/motion.ts:22](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L22)
 
 ## Accessors
+
+### observable
+
+• `get` **observable**(): `undefined` \| `Observable`<`MouseEvent`\>
+
+#### Returns
+
+`undefined` \| `Observable`<`MouseEvent`\>
+
+#### Defined in
+
+[utilities/pointer/pointer.ts:73](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/pointer/pointer.ts#L73)
+
+___
 
 ### instance
 
@@ -171,7 +268,27 @@ Get the current singleton Pointer instance.
 
 #### Defined in
 
-[pointer/pointer.ts:29](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/pointer/pointer.ts#L29)
+[utilities/pointer/pointer.ts:54](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/pointer/pointer.ts#L54)
+
+___
+
+### referenceFrameTime
+
+• `Static` `get` **referenceFrameTime**(): `number`
+
+Time between frames in milliseconds based on `Motion.referenceFrameRate`.
+
+#### Returns
+
+`number`
+
+#### Inherited from
+
+Motion.referenceFrameTime
+
+#### Defined in
+
+[utilities/motion/motion.ts:30](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L30)
 
 ## Methods
 
@@ -179,13 +296,52 @@ Get the current singleton Pointer instance.
 
 ▸ **destroy**(): `void`
 
-Destroys this instance, clearing any subscriptions and making it eligible for garbage collection.
-Note that referencing `Pointer.instance` will create a new instance.
+Runs the cleanup function and makes this instance elegible for garbage collection.
 
 #### Returns
 
 `void`
 
+#### Inherited from
+
+[Motion](../wiki/Motion).[destroy](../wiki/Motion#destroy)
+
 #### Defined in
 
-[pointer/pointer.ts:80](https://github.com/owowagency/gsap-motion/blob/208f7a6/lib/pointer/pointer.ts#L80)
+[utilities/motion/motion.ts:132](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L132)
+
+___
+
+### applyDeltaRatio
+
+▸ `Static` **applyDeltaRatio**(`value`): `number`
+
+Multiplies a given `value` by the current gsap ticker's delta ratio,
+so the rate of change will always be consistent even if the frame rate fluctuates.
+
+Implements `gsap.ticker.deltaRatio()`
+
+**`Example`**
+
+```ts
+// move `myObject` by 3 points on every tick.
+myObject.x += Motion.applyDeltaRatio(3);
+```
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `value` | `number` | Value to multiply by delta ratio. |
+
+#### Returns
+
+`number`
+
+#### Inherited from
+
+[Motion](../wiki/Motion).[applyDeltaRatio](../wiki/Motion#applydeltaratio)
+
+#### Defined in
+
+[utilities/motion/motion.ts:45](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L45)
