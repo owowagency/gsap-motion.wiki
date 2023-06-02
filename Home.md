@@ -30,7 +30,7 @@
 
 #### Defined in
 
-[presets/marquee/marquee.ts:8](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/presets/marquee/marquee.ts#L8)
+[presets/marquee/marquee.ts:8](https://github.com/owowagency/gsap-motion/blob/8c00e51/lib/presets/marquee/marquee.ts#L8)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:15](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L15)
+[utilities/motion/motion.ts:15](https://github.com/owowagency/gsap-motion/blob/8c00e51/lib/utilities/motion/motion.ts#L15)
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:16](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L16)
+[utilities/motion/motion.ts:16](https://github.com/owowagency/gsap-motion/blob/8c00e51/lib/utilities/motion/motion.ts#L16)
 
 ___
 
@@ -103,7 +103,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:6](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L6)
+[utilities/motion/motion.ts:6](https://github.com/owowagency/gsap-motion/blob/8c00e51/lib/utilities/motion/motion.ts#L6)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:12](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L12)
+[utilities/motion/motion.ts:12](https://github.com/owowagency/gsap-motion/blob/8c00e51/lib/utilities/motion/motion.ts#L12)
 
 ___
 
@@ -123,7 +123,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:14](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L14)
+[utilities/motion/motion.ts:14](https://github.com/owowagency/gsap-motion/blob/8c00e51/lib/utilities/motion/motion.ts#L14)
 
 ___
 
@@ -133,4 +133,4 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/3af7b18/lib/utilities/motion/motion.ts#L13)
+[utilities/motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/8c00e51/lib/utilities/motion/motion.ts#L13)
