@@ -68,7 +68,7 @@ gsap.ticker.add(() => {
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:24](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/pointer/pointer.ts#L24)
+[utilities/pointer/pointer.ts:24](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/pointer/pointer.ts#L24)
 
 ## Properties
 
@@ -80,7 +80,7 @@ Pointer absolute x position
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:64](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/pointer/pointer.ts#L64)
+[utilities/pointer/pointer.ts:64](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/pointer/pointer.ts#L64)
 
 ___
 
@@ -92,7 +92,7 @@ Pointer absolute y position
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:66](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/pointer/pointer.ts#L66)
+[utilities/pointer/pointer.ts:66](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/pointer/pointer.ts#L66)
 
 ___
 
@@ -106,7 +106,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:53](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L53)
+[utilities/motion/motion.ts:53](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L53)
 
 ___
 
@@ -120,7 +120,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:52](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L52)
+[utilities/motion/motion.ts:52](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L52)
 
 ___
 
@@ -132,7 +132,7 @@ Pointer normalized x position (0 to 1)
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:69](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/pointer/pointer.ts#L69)
+[utilities/pointer/pointer.ts:69](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/pointer/pointer.ts#L69)
 
 ___
 
@@ -144,7 +144,7 @@ Pointer normalized y position (0 to 1)
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:71](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/pointer/pointer.ts#L71)
+[utilities/pointer/pointer.ts:71](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/pointer/pointer.ts#L71)
 
 ___
 
@@ -160,7 +160,7 @@ Runs the cleanup function and resets this Motion instance.
 
 #### Defined in
 
-[utilities/motion/motion.ts:129](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L129)
+[utilities/motion/motion.ts:129](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L129)
 
 ___
 
@@ -174,7 +174,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:54](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L54)
+[utilities/motion/motion.ts:54](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L54)
 
 ___
 
@@ -186,7 +186,7 @@ Window inner height
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:61](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/pointer/pointer.ts#L61)
+[utilities/pointer/pointer.ts:61](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/pointer/pointer.ts#L61)
 
 ___
 
@@ -198,7 +198,7 @@ Window inner width
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:59](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/pointer/pointer.ts#L59)
+[utilities/pointer/pointer.ts:59](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/pointer/pointer.ts#L59)
 
 ___
 
@@ -208,7 +208,7 @@ ___
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:7](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/pointer/pointer.ts#L7)
+[utilities/pointer/pointer.ts:7](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/pointer/pointer.ts#L7)
 
 ___
 
@@ -224,7 +224,7 @@ Target framerate
 
 #### Defined in
 
-[utilities/motion/motion.ts:26](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L26)
+[utilities/motion/motion.ts:26](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L26)
 
 ___
 
@@ -238,7 +238,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:23](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L23)
+[utilities/motion/motion.ts:23](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L23)
 
 ## Accessors
 
@@ -252,7 +252,7 @@ ___
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:73](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/pointer/pointer.ts#L73)
+[utilities/pointer/pointer.ts:73](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/pointer/pointer.ts#L73)
 
 ___
 
@@ -268,7 +268,7 @@ Get the current singleton Pointer instance.
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:54](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/pointer/pointer.ts#L54)
+[utilities/pointer/pointer.ts:54](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/pointer/pointer.ts#L54)
 
 ___
 
@@ -288,7 +288,7 @@ Motion.referenceFrameTime
 
 #### Defined in
 
-[utilities/motion/motion.ts:31](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L31)
+[utilities/motion/motion.ts:31](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L31)
 
 ## Methods
 
@@ -308,7 +308,7 @@ Runs the cleanup function and makes this instance elegible for garbage collectio
 
 #### Defined in
 
-[utilities/motion/motion.ts:141](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L141)
+[utilities/motion/motion.ts:141](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L141)
 
 ___
 
@@ -344,4 +344,4 @@ myObject.x += Motion.applyDeltaRatio(3);
 
 #### Defined in
 
-[utilities/motion/motion.ts:46](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L46)
+[utilities/motion/motion.ts:46](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L46)

@@ -8,6 +8,7 @@
 - [Marquee](../wiki/Marquee)
 - [Motion](../wiki/Motion)
 - [Pointer](../wiki/Pointer)
+- [TextClipReveal](../wiki/TextClipReveal)
 
 ### Interfaces
 
@@ -22,6 +23,7 @@
 - [MotionWatchResizeAxis](../wiki/Home#motionwatchresizeaxis)
 - [MotionWatchResizeTarget](../wiki/Home#motionwatchresizetarget)
 - [MotionWatchResizeTargetWithAxis](../wiki/Home#motionwatchresizetargetwithaxis)
+- [TextClipRevealSettings](../wiki/Home#textcliprevealsettings)
 
 ## Type Aliases
 
@@ -31,7 +33,7 @@
 
 #### Defined in
 
-[presets/marquee/marquee.ts:8](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/presets/marquee/marquee.ts#L8)
+[presets/marquee/marquee.ts:8](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/presets/marquee/marquee.ts#L8)
 
 ___
 
@@ -55,7 +57,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:16](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L16)
+[utilities/motion/motion.ts:16](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L16)
 
 ___
 
@@ -86,7 +88,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:17](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L17)
+[utilities/motion/motion.ts:17](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L17)
 
 ___
 
@@ -104,7 +106,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:7](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L7)
+[utilities/motion/motion.ts:7](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L7)
 
 ___
 
@@ -114,7 +116,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L13)
+[utilities/motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L13)
 
 ___
 
@@ -124,7 +126,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:15](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L15)
+[utilities/motion/motion.ts:15](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L15)
 
 ___
 
@@ -134,4 +136,23 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:14](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L14)
+[utilities/motion/motion.ts:14](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L14)
+
+___
+
+### TextClipRevealSettings
+
+Ƭ **TextClipRevealSettings**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `childSplitVars?` | `SplitText.Vars` \| () => `SplitText.Vars` |
+| `fromVars?` | `gsap.TweenVars` \| () => `gsap.TweenVars` |
+| `parentSplitVars?` | `SplitText.Vars` \| () => `SplitText.Vars` |
+| `toVars?` | `gsap.TweenVars` \| () => `gsap.TweenVars` |
+
+#### Defined in
+
+[presets/textClipReveal/textClipReveal.ts:6](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/presets/textClipReveal/textClipReveal.ts#L6)

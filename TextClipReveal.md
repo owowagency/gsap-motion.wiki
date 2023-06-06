@@ -1,0 +1,216 @@
+# Class: TextClipReveal
+
+## Hierarchy
+
+- [`Motion`](../wiki/Motion)<{ `childSplit?`: `SplitText` ; `parentSplit?`: `SplitText` ; `setup?`: `gsap.core.Tween` ; `tween?`: `gsap.core.Tween`  }\>
+
+  ↳ **`TextClipReveal`**
+
+## Table of contents
+
+### Constructors
+
+- [constructor](../wiki/TextClipReveal#constructor)
+
+### Properties
+
+- [meta](../wiki/TextClipReveal#meta)
+- [motionResizeObserver](../wiki/TextClipReveal#motionresizeobserver)
+- [reset](../wiki/TextClipReveal#reset)
+- [subscriptions](../wiki/TextClipReveal#subscriptions)
+- [referenceFramerate](../wiki/TextClipReveal#referenceframerate)
+- [resetDebounceTime](../wiki/TextClipReveal#resetdebouncetime)
+
+### Accessors
+
+- [referenceFrameTime](../wiki/TextClipReveal#referenceframetime)
+
+### Methods
+
+- [destroy](../wiki/TextClipReveal#destroy)
+- [applyDeltaRatio](../wiki/TextClipReveal#applydeltaratio)
+
+## Constructors
+
+### constructor
+
+• **new TextClipReveal**(`target`, `settings?`)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `target` | `DOMTarget` |
+| `settings` | [`TextClipRevealSettings`](../wiki/Home#textcliprevealsettings) |
+
+#### Overrides
+
+[Motion](../wiki/Motion).[constructor](../wiki/Motion#constructor)
+
+#### Defined in
+
+[presets/textClipReveal/textClipReveal.ts:19](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/presets/textClipReveal/textClipReveal.ts#L19)
+
+## Properties
+
+### meta
+
+• **meta**: { `childSplit?`: `_SplitText` ; `parentSplit?`: `_SplitText` ; `setup?`: `Tween` ; `tween?`: `Tween`  } & `Record`<`string`, `unknown`\>
+
+#### Inherited from
+
+[Motion](../wiki/Motion).[meta](../wiki/Motion#meta)
+
+#### Defined in
+
+[utilities/motion/motion.ts:53](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L53)
+
+___
+
+### motionResizeObserver
+
+• `Optional` **motionResizeObserver**: `MotionResizeObserver`
+
+#### Inherited from
+
+[Motion](../wiki/Motion).[motionResizeObserver](../wiki/Motion#motionresizeobserver)
+
+#### Defined in
+
+[utilities/motion/motion.ts:52](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L52)
+
+___
+
+### reset
+
+• **reset**: `DebouncedFuncLeading`<() => `void`\>
+
+Runs the cleanup function and resets this Motion instance.
+
+#### Inherited from
+
+[Motion](../wiki/Motion).[reset](../wiki/Motion#reset)
+
+#### Defined in
+
+[utilities/motion/motion.ts:129](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L129)
+
+___
+
+### subscriptions
+
+• **subscriptions**: `Subscription`[] = `[]`
+
+#### Inherited from
+
+[Motion](../wiki/Motion).[subscriptions](../wiki/Motion#subscriptions)
+
+#### Defined in
+
+[utilities/motion/motion.ts:54](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L54)
+
+___
+
+### referenceFramerate
+
+▪ `Static` `Readonly` **referenceFramerate**: ``60``
+
+Target framerate
+
+#### Inherited from
+
+[Motion](../wiki/Motion).[referenceFramerate](../wiki/Motion#referenceframerate)
+
+#### Defined in
+
+[utilities/motion/motion.ts:26](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L26)
+
+___
+
+### resetDebounceTime
+
+▪ `Static` `Readonly` **resetDebounceTime**: ``100``
+
+#### Inherited from
+
+[Motion](../wiki/Motion).[resetDebounceTime](../wiki/Motion#resetdebouncetime)
+
+#### Defined in
+
+[utilities/motion/motion.ts:23](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L23)
+
+## Accessors
+
+### referenceFrameTime
+
+• `Static` `get` **referenceFrameTime**(): `number`
+
+Time between frames in milliseconds based on `Motion.referenceFrameRate`.
+
+#### Returns
+
+`number`
+
+#### Inherited from
+
+Motion.referenceFrameTime
+
+#### Defined in
+
+[utilities/motion/motion.ts:31](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L31)
+
+## Methods
+
+### destroy
+
+▸ **destroy**(): `void`
+
+Runs the cleanup function and makes this instance elegible for garbage collection.
+
+#### Returns
+
+`void`
+
+#### Inherited from
+
+[Motion](../wiki/Motion).[destroy](../wiki/Motion#destroy)
+
+#### Defined in
+
+[utilities/motion/motion.ts:141](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L141)
+
+___
+
+### applyDeltaRatio
+
+▸ `Static` **applyDeltaRatio**(`value`): `number`
+
+Multiplies a given `value` by the current gsap ticker's delta ratio,
+so the rate of change will always be consistent even if the frame rate fluctuates.
+
+Implements `gsap.ticker.deltaRatio()`
+
+**`Example`**
+
+```ts
+// move `myObject` by 3 points on every tick.
+myObject.x += Motion.applyDeltaRatio(3);
+```
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `value` | `number` | Value to multiply by delta ratio. |
+
+#### Returns
+
+`number`
+
+#### Inherited from
+
+[Motion](../wiki/Motion).[applyDeltaRatio](../wiki/Motion#applydeltaratio)
+
+#### Defined in
+
+[utilities/motion/motion.ts:46](https://github.com/owowagency/gsap-motion/blob/18ec042/lib/utilities/motion/motion.ts#L46)
