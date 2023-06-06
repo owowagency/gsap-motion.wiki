@@ -61,7 +61,7 @@
 
 #### Defined in
 
-[utilities/easing/easing.ts:42](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L42)
+[utilities/easing/easing.ts:42](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L42)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:35](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L35)
+[utilities/easing/easing.ts:35](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L35)
 
 ___
 
@@ -101,7 +101,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:13](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L13)
+[utilities/easing/easing.ts:13](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L13)
 
 ___
 
@@ -122,7 +122,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:55](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L55)
+[utilities/easing/easing.ts:55](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L55)
 
 ___
 
@@ -142,7 +142,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:27](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L27)
+[utilities/easing/easing.ts:27](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L27)
 
 ___
 
@@ -163,7 +163,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:47](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L47)
+[utilities/easing/easing.ts:47](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L47)
 
 ___
 
@@ -183,7 +183,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:37](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L37)
+[utilities/easing/easing.ts:37](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L37)
 
 ___
 
@@ -203,7 +203,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:15](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L15)
+[utilities/easing/easing.ts:15](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L15)
 
 ___
 
@@ -224,7 +224,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:70](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L70)
+[utilities/easing/easing.ts:70](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L70)
 
 ___
 
@@ -244,7 +244,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:29](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L29)
+[utilities/easing/easing.ts:29](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L29)
 
 ___
 
@@ -264,7 +264,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:11](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L11)
+[utilities/easing/easing.ts:11](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L11)
 
 ___
 
@@ -284,7 +284,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:20](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L20)
+[utilities/easing/easing.ts:20](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L20)
 
 ___
 
@@ -304,7 +304,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:24](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L24)
+[utilities/easing/easing.ts:24](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L24)
 
 ___
 
@@ -324,7 +324,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:7](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L7)
+[utilities/easing/easing.ts:7](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L7)
 
 ___
 
@@ -344,7 +344,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:9](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L9)
+[utilities/easing/easing.ts:9](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L9)
 
 ___
 
@@ -364,7 +364,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:18](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L18)
+[utilities/easing/easing.ts:18](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L18)
 
 ___
 
@@ -384,7 +384,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:22](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L22)
+[utilities/easing/easing.ts:22](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L22)
 
 ___
 
@@ -404,7 +404,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:5](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L5)
+[utilities/easing/easing.ts:5](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L5)
 
 ___
 
@@ -425,7 +425,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:43](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L43)
+[utilities/easing/easing.ts:43](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L43)
 
 ___
 
@@ -445,7 +445,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:36](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L36)
+[utilities/easing/easing.ts:36](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L36)
 
 ___
 
@@ -465,7 +465,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:14](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L14)
+[utilities/easing/easing.ts:14](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L14)
 
 ___
 
@@ -486,7 +486,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:63](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L63)
+[utilities/easing/easing.ts:63](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L63)
 
 ___
 
@@ -506,7 +506,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:28](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L28)
+[utilities/easing/easing.ts:28](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L28)
 
 ___
 
@@ -526,7 +526,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:10](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L10)
+[utilities/easing/easing.ts:10](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L10)
 
 ___
 
@@ -546,7 +546,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:19](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L19)
+[utilities/easing/easing.ts:19](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L19)
 
 ___
 
@@ -566,7 +566,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:23](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L23)
+[utilities/easing/easing.ts:23](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L23)
 
 ___
 
@@ -586,4 +586,4 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:6](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/easing/easing.ts#L6)
+[utilities/easing/easing.ts:6](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/easing/easing.ts#L6)

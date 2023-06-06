@@ -31,7 +31,7 @@
 
 #### Defined in
 
-[presets/marquee/marquee.ts:8](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/presets/marquee/marquee.ts#L8)
+[presets/marquee/marquee.ts:8](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/presets/marquee/marquee.ts#L8)
 
 ___
 
@@ -55,13 +55,13 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:16](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L16)
+[utilities/motion/motion.ts:16](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L16)
 
 ___
 
 ### MotionImplementation
 
-Ƭ **MotionImplementation**<`T`\>: (`self`: [`Motion`](../wiki/Motion)<`T`\>, `context`: `gsap.Context`) => [`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined`
+Ƭ **MotionImplementation**<`T`\>: (`self`: [`Motion`](../wiki/Motion)<`T`\>, `context`: `gsap.Context`) => [`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined` \| `Promise`<[`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined`\>
 
 #### Type parameters
 
@@ -71,7 +71,7 @@ ___
 
 #### Type declaration
 
-▸ (`self`, `context`): [`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined`
+▸ (`self`, `context`): [`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined` \| `Promise`<[`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined`\>
 
 ##### Parameters
 
@@ -82,11 +82,11 @@ ___
 
 ##### Returns
 
-[`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined`
+[`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined` \| `Promise`<[`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined`\>
 
 #### Defined in
 
-[utilities/motion/motion.ts:17](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L17)
+[utilities/motion/motion.ts:17](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L17)
 
 ___
 
@@ -104,7 +104,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:7](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L7)
+[utilities/motion/motion.ts:7](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L7)
 
 ___
 
@@ -114,7 +114,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L13)
+[utilities/motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L13)
 
 ___
 
@@ -124,7 +124,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:15](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L15)
+[utilities/motion/motion.ts:15](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L15)
 
 ___
 
@@ -134,4 +134,4 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:14](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L14)
+[utilities/motion/motion.ts:14](https://github.com/owowagency/gsap-motion/blob/d798af2/lib/utilities/motion/motion.ts#L14)
