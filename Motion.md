@@ -86,7 +86,7 @@ const splitTextMotion = new Motion(
 
 #### Defined in
 
-[utilities/motion/motion.ts:77](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/utilities/motion/motion.ts#L77)
+[utilities/motion/motion.ts:78](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L78)
 
 ## Properties
 
@@ -96,7 +96,7 @@ const splitTextMotion = new Motion(
 
 #### Defined in
 
-[utilities/motion/motion.ts:56](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/utilities/motion/motion.ts#L56)
+[utilities/motion/motion.ts:57](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L57)
 
 ___
 
@@ -106,7 +106,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:49](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/utilities/motion/motion.ts#L49)
+[utilities/motion/motion.ts:50](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L50)
 
 ___
 
@@ -116,7 +116,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:55](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/utilities/motion/motion.ts#L55)
+[utilities/motion/motion.ts:56](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L56)
 
 ___
 
@@ -126,7 +126,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:50](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/utilities/motion/motion.ts#L50)
+[utilities/motion/motion.ts:51](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L51)
 
 ___
 
@@ -136,7 +136,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:52](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/utilities/motion/motion.ts#L52)
+[utilities/motion/motion.ts:53](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L53)
 
 ___
 
@@ -146,7 +146,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:51](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/utilities/motion/motion.ts#L51)
+[utilities/motion/motion.ts:52](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L52)
 
 ___
 
@@ -158,7 +158,7 @@ Runs the cleanup function and resets this Motion instance.
 
 #### Defined in
 
-[utilities/motion/motion.ts:118](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/utilities/motion/motion.ts#L118)
+[utilities/motion/motion.ts:119](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L119)
 
 ___
 
@@ -168,7 +168,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:53](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/utilities/motion/motion.ts#L53)
+[utilities/motion/motion.ts:54](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L54)
 
 ___
 
@@ -180,7 +180,7 @@ Target framerate
 
 #### Defined in
 
-[utilities/motion/motion.ts:25](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/utilities/motion/motion.ts#L25)
+[utilities/motion/motion.ts:26](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L26)
 
 ___
 
@@ -190,7 +190,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:22](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/utilities/motion/motion.ts#L22)
+[utilities/motion/motion.ts:23](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L23)
 
 ## Accessors
 
@@ -206,7 +206,7 @@ Time between frames in milliseconds based on `Motion.referenceFrameRate`.
 
 #### Defined in
 
-[utilities/motion/motion.ts:30](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/utilities/motion/motion.ts#L30)
+[utilities/motion/motion.ts:31](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L31)
 
 ## Methods
 
@@ -222,7 +222,7 @@ Runs the cleanup function and makes this instance elegible for garbage collectio
 
 #### Defined in
 
-[utilities/motion/motion.ts:132](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/utilities/motion/motion.ts#L132)
+[utilities/motion/motion.ts:133](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L133)
 
 ___
 
@@ -242,7 +242,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:97](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/utilities/motion/motion.ts#L97)
+[utilities/motion/motion.ts:98](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L98)
 
 ___
 
@@ -262,7 +262,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:105](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/utilities/motion/motion.ts#L105)
+[utilities/motion/motion.ts:106](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L106)
 
 ___
 
@@ -294,4 +294,4 @@ myObject.x += Motion.applyDeltaRatio(3);
 
 #### Defined in
 
-[utilities/motion/motion.ts:45](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/utilities/motion/motion.ts#L45)
+[utilities/motion/motion.ts:46](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/utilities/motion/motion.ts#L46)

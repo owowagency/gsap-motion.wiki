@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[presets/marquee/marquee.ts:14](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/presets/marquee/marquee.ts#L14)
+[presets/marquee/marquee.ts:14](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/presets/marquee/marquee.ts#L14)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[presets/marquee/marquee.ts:13](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/presets/marquee/marquee.ts#L13)
+[presets/marquee/marquee.ts:13](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/presets/marquee/marquee.ts#L13)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[presets/marquee/marquee.ts:15](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/presets/marquee/marquee.ts#L15)
+[presets/marquee/marquee.ts:15](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/presets/marquee/marquee.ts#L15)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[presets/marquee/marquee.ts:11](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/presets/marquee/marquee.ts#L11)
+[presets/marquee/marquee.ts:11](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/presets/marquee/marquee.ts#L11)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[presets/marquee/marquee.ts:12](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/presets/marquee/marquee.ts#L12)
+[presets/marquee/marquee.ts:12](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/presets/marquee/marquee.ts#L12)
 
 ## Methods
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[presets/marquee/marquee.ts:17](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/presets/marquee/marquee.ts#L17)
+[presets/marquee/marquee.ts:17](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/presets/marquee/marquee.ts#L17)
 
 ___
 
@@ -97,4 +97,4 @@ ___
 
 #### Defined in
 
-[presets/marquee/marquee.ts:16](https://github.com/owowagency/gsap-motion/blob/d6969b6/lib/presets/marquee/marquee.ts#L16)
+[presets/marquee/marquee.ts:16](https://github.com/owowagency/gsap-motion/blob/bc769b0/lib/presets/marquee/marquee.ts#L16)
