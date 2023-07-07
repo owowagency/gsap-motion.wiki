@@ -51,7 +51,7 @@
 
 #### Defined in
 
-[presets/textClipReveal/textClipReveal.ts:21](https://github.com/owowagency/gsap-motion/blob/b8de57b/lib/presets/textClipReveal/textClipReveal.ts#L21)
+[presets/textClipReveal/textClipReveal.ts:21](https://github.com/owowagency/gsap-motion/blob/e678542/lib/presets/textClipReveal/textClipReveal.ts#L21)
 
 ## Properties
 
@@ -65,7 +65,7 @@
 
 #### Defined in
 
-[utilities/motion/motion.ts:53](https://github.com/owowagency/gsap-motion/blob/b8de57b/lib/utilities/motion/motion.ts#L53)
+[utilities/motion/motion.ts:53](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/motion/motion.ts#L53)
 
 ___
 
@@ -79,7 +79,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:52](https://github.com/owowagency/gsap-motion/blob/b8de57b/lib/utilities/motion/motion.ts#L52)
+[utilities/motion/motion.ts:52](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/motion/motion.ts#L52)
 
 ___
 
@@ -95,7 +95,7 @@ Runs the cleanup function and resets this Motion instance.
 
 #### Defined in
 
-[utilities/motion/motion.ts:129](https://github.com/owowagency/gsap-motion/blob/b8de57b/lib/utilities/motion/motion.ts#L129)
+[utilities/motion/motion.ts:129](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/motion/motion.ts#L129)
 
 ___
 
@@ -109,7 +109,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:54](https://github.com/owowagency/gsap-motion/blob/b8de57b/lib/utilities/motion/motion.ts#L54)
+[utilities/motion/motion.ts:54](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/motion/motion.ts#L54)
 
 ___
 
@@ -119,7 +119,7 @@ ___
 
 #### Defined in
 
-[presets/textClipReveal/textClipReveal.ts:19](https://github.com/owowagency/gsap-motion/blob/b8de57b/lib/presets/textClipReveal/textClipReveal.ts#L19)
+[presets/textClipReveal/textClipReveal.ts:19](https://github.com/owowagency/gsap-motion/blob/e678542/lib/presets/textClipReveal/textClipReveal.ts#L19)
 
 ___
 
@@ -135,7 +135,7 @@ Target framerate
 
 #### Defined in
 
-[utilities/motion/motion.ts:26](https://github.com/owowagency/gsap-motion/blob/b8de57b/lib/utilities/motion/motion.ts#L26)
+[utilities/motion/motion.ts:26](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/motion/motion.ts#L26)
 
 ___
 
@@ -149,7 +149,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:23](https://github.com/owowagency/gsap-motion/blob/b8de57b/lib/utilities/motion/motion.ts#L23)
+[utilities/motion/motion.ts:23](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/motion/motion.ts#L23)
 
 ## Accessors
 
@@ -169,7 +169,7 @@ Motion.referenceFrameTime
 
 #### Defined in
 
-[utilities/motion/motion.ts:31](https://github.com/owowagency/gsap-motion/blob/b8de57b/lib/utilities/motion/motion.ts#L31)
+[utilities/motion/motion.ts:31](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/motion/motion.ts#L31)
 
 ## Methods
 
@@ -189,7 +189,7 @@ Runs the cleanup function and makes this instance elegible for garbage collectio
 
 #### Defined in
 
-[utilities/motion/motion.ts:141](https://github.com/owowagency/gsap-motion/blob/b8de57b/lib/utilities/motion/motion.ts#L141)
+[utilities/motion/motion.ts:141](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/motion/motion.ts#L141)
 
 ___
 
@@ -225,4 +225,4 @@ myObject.x += Motion.applyDeltaRatio(3);
 
 #### Defined in
 
-[utilities/motion/motion.ts:46](https://github.com/owowagency/gsap-motion/blob/b8de57b/lib/utilities/motion/motion.ts#L46)
+[utilities/motion/motion.ts:46](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/motion/motion.ts#L46)
