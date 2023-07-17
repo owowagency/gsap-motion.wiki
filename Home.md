@@ -34,7 +34,7 @@
 
 #### Defined in
 
-[presets/marquee/marquee.ts:8](https://github.com/owowagency/gsap-motion/blob/e678542/lib/presets/marquee/marquee.ts#L8)
+[presets/marquee/marquee.ts:8](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/presets/marquee/marquee.ts#L8)
 
 ___
 
@@ -58,7 +58,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:16](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/motion/motion.ts#L16)
+[utilities/motion/motion.ts:23](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L23)
 
 ___
 
@@ -89,7 +89,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:17](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/motion/motion.ts#L17)
+[utilities/motion/motion.ts:24](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L24)
 
 ___
 
@@ -107,7 +107,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:7](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/motion/motion.ts#L7)
+[utilities/motion/motion.ts:7](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L7)
 
 ___
 
@@ -117,27 +117,27 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/motion/motion.ts#L13)
+[utilities/motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L13)
 
 ___
 
 ### MotionWatchResizeTarget
 
-Ƭ **MotionWatchResizeTarget**: `HTMLElement` \| `string` \| [`MotionWatchResizeTargetWithAxis`](../wiki/Home#motionwatchresizetargetwithaxis)
+Ƭ **MotionWatchResizeTarget**: `Window` \| `HTMLElement` \| `string` \| [`MotionWatchResizeTargetWithAxis`](../wiki/Home#motionwatchresizetargetwithaxis)
 
 #### Defined in
 
-[utilities/motion/motion.ts:15](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/motion/motion.ts#L15)
+[utilities/motion/motion.ts:18](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L18)
 
 ___
 
 ### MotionWatchResizeTargetWithAxis
 
-Ƭ **MotionWatchResizeTargetWithAxis**: [`HTMLElement` \| `string`, [`MotionWatchResizeAxis`](../wiki/Home#motionwatchresizeaxis)]
+Ƭ **MotionWatchResizeTargetWithAxis**: [`Window` \| `HTMLElement` \| `string`, [`MotionWatchResizeAxis`](../wiki/Home#motionwatchresizeaxis)]
 
 #### Defined in
 
-[utilities/motion/motion.ts:14](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/motion/motion.ts#L14)
+[utilities/motion/motion.ts:14](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L14)
 
 ___
 
@@ -156,4 +156,4 @@ ___
 
 #### Defined in
 
-[presets/textClipReveal/textClipReveal.ts:6](https://github.com/owowagency/gsap-motion/blob/e678542/lib/presets/textClipReveal/textClipReveal.ts#L6)
+[presets/textClipReveal/textClipReveal.ts:6](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/presets/textClipReveal/textClipReveal.ts#L6)

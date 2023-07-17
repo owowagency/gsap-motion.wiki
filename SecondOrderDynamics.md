@@ -38,7 +38,7 @@ Second Order Dynamics is a mathematical model that simulates object behavior by 
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:16](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L16)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:16](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L16)
 
 ## Properties
 
@@ -48,7 +48,7 @@ Second Order Dynamics is a mathematical model that simulates object behavior by 
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:5](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L5)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:5](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L5)
 
 ___
 
@@ -58,7 +58,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:6](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L6)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:6](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L6)
 
 ___
 
@@ -68,7 +68,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:7](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L7)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:7](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L7)
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:2](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L2)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:2](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L2)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:3](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L3)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:3](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L3)
 
 ___
 
@@ -98,7 +98,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:4](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L4)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:4](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L4)
 
 ## Methods
 
@@ -122,4 +122,4 @@ Calculate and apply next position
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:35](https://github.com/owowagency/gsap-motion/blob/e678542/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L35)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:35](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L35)
