@@ -25,20 +25,21 @@
 
 • **new SecondOrderDynamics**(`speed?`, `damping?`, `response?`, `x0`)
 
-Second Order Dynamics is a mathematical model that simulates object behavior by considering forces, acceleration, velocity, and position. It enables realistic animations by accurately representing movement and forces acting on objects.
+Second Order Dynamics are a mathematical model that simulates the behavior of an object by considering forces, acceleration, velocity, and position.
+It is used to create realistic animations by accurately representing the movement and forces acting on objects.
 
 #### Parameters
 
 | Name | Type | Default value | Description |
 | :------ | :------ | :------ | :------ |
-| `speed` | `number` | `1` | Shape of the motion |
-| `damping` | `number` | `1` | Shape of settling of motion |
-| `response` | `number` | `0` | Acceleration of the motion |
-| `x0` | `number` | `undefined` | Initial value |
+| `speed` | `number` | `1` | Defines the shape of the motion |
+| `damping` | `number` | `1` | Defines how the motion settles over time |
+| `response` | `number` | `0` | Defines the acceleration of the motion |
+| `x0` | `number` | `undefined` | The initial value or starting point of the motion |
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:16](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L16)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:17](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L17)
 
 ## Properties
 
@@ -48,7 +49,7 @@ Second Order Dynamics is a mathematical model that simulates object behavior by 
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:5](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L5)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:5](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L5)
 
 ___
 
@@ -58,7 +59,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:6](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L6)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:6](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L6)
 
 ___
 
@@ -68,7 +69,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:7](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L7)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:7](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L7)
 
 ___
 
@@ -78,7 +79,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:2](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L2)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:2](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L2)
 
 ___
 
@@ -88,7 +89,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:3](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L3)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:3](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L3)
 
 ___
 
@@ -98,7 +99,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:4](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L4)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:4](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L4)
 
 ## Methods
 
@@ -106,20 +107,22 @@ ___
 
 ▸ **update**(`step`, `x`, `xd?`): `number`
 
-Calculate and apply next position
+Calculates and applies the next position of the object based on the provided step and value.
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `step` | `number` | Step to calculate next position. For example; delta time. |
-| `x` | `number` | Next value |
-| `xd?` | `number` | Optional velocity |
+| `step` | `number` | The step size used to calculate the next position. Typically, this is the delta time. |
+| `x` | `number` | The next value or target of the motion |
+| `xd?` | `number` | Optional parameter to provide the velocity |
 
 #### Returns
 
 `number`
 
+The updated position of the object
+
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:35](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L35)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:36](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L36)

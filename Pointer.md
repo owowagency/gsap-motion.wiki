@@ -45,15 +45,16 @@
 
 • `Private` **new Pointer**()
 
-Utility for doing stuff with the mouse/pointer.
+The Pointer class is a utility for interacting with the mouse/pointer.
+It extends the Motion class and provides an observable for mouse events.
 
-_This class exposes a static singleton `instance`,
-and does **not** have to be created using `new Pointer();`_
+This class is implemented as a singleton, meaning only one instance of it exists.
+Therefore, it does not need to be instantiated using `new Pointer();`. Instead, use `Pointer.instance`.
 
 **`Example`**
 
 ```ts
-// Make a custom cursor that copies the current pointer position.
+// Create a custom cursor that mirrors the current pointer position.
 gsap.ticker.add(() => {
    gsap.set("#custom-cursor", {
      x: Pointer.instance.clientX,
@@ -68,7 +69,7 @@ gsap.ticker.add(() => {
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:24](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/pointer/pointer.ts#L24)
+[utilities/pointer/pointer.ts:25](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/pointer/pointer.ts#L25)
 
 ## Properties
 
@@ -76,11 +77,11 @@ gsap.ticker.add(() => {
 
 • **clientX**: `number`
 
-Pointer absolute x position
+The pointer's absolute x-coordinate within the viewport
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:64](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/pointer/pointer.ts#L64)
+[utilities/pointer/pointer.ts:69](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/pointer/pointer.ts#L69)
 
 ___
 
@@ -88,11 +89,11 @@ ___
 
 • **clientY**: `number`
 
-Pointer absolute y position
+The pointer's absolute y-coordinate within the viewport
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:66](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/pointer/pointer.ts#L66)
+[utilities/pointer/pointer.ts:71](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/pointer/pointer.ts#L71)
 
 ___
 
@@ -106,7 +107,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:60](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L60)
+[utilities/motion/motion.ts:60](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/motion/motion.ts#L60)
 
 ___
 
@@ -120,7 +121,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:59](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L59)
+[utilities/motion/motion.ts:59](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/motion/motion.ts#L59)
 
 ___
 
@@ -128,11 +129,11 @@ ___
 
 • **normalX**: `number` = `0.5`
 
-Pointer normalized x position (0 to 1)
+The pointer's x-coordinate normalized to a range of 0 to 1
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:69](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/pointer/pointer.ts#L69)
+[utilities/pointer/pointer.ts:74](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/pointer/pointer.ts#L74)
 
 ___
 
@@ -140,11 +141,11 @@ ___
 
 • **normalY**: `number` = `0.5`
 
-Pointer normalized y position (0 to 1)
+The pointer's y-coordinate normalized to a range of 0 to 1
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:71](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/pointer/pointer.ts#L71)
+[utilities/pointer/pointer.ts:76](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/pointer/pointer.ts#L76)
 
 ___
 
@@ -160,7 +161,7 @@ Runs the cleanup function and resets this Motion instance.
 
 #### Defined in
 
-[utilities/motion/motion.ts:136](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L136)
+[utilities/motion/motion.ts:136](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/motion/motion.ts#L136)
 
 ___
 
@@ -174,7 +175,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:61](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L61)
+[utilities/motion/motion.ts:61](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/motion/motion.ts#L61)
 
 ___
 
@@ -182,11 +183,11 @@ ___
 
 • **viewHeight**: `number` = `window.innerHeight`
 
-Window inner height
+The height of the window's inner viewport
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:61](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/pointer/pointer.ts#L61)
+[utilities/pointer/pointer.ts:66](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/pointer/pointer.ts#L66)
 
 ___
 
@@ -194,11 +195,11 @@ ___
 
 • **viewWidth**: `number` = `window.innerWidth`
 
-Window inner width
+The width of the window's inner viewport
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:59](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/pointer/pointer.ts#L59)
+[utilities/pointer/pointer.ts:64](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/pointer/pointer.ts#L64)
 
 ___
 
@@ -208,7 +209,7 @@ ___
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:7](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/pointer/pointer.ts#L7)
+[utilities/pointer/pointer.ts:7](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/pointer/pointer.ts#L7)
 
 ___
 
@@ -224,7 +225,7 @@ Target framerate
 
 #### Defined in
 
-[utilities/motion/motion.ts:33](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L33)
+[utilities/motion/motion.ts:33](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/motion/motion.ts#L33)
 
 ___
 
@@ -238,7 +239,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:30](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L30)
+[utilities/motion/motion.ts:30](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/motion/motion.ts#L30)
 
 ## Accessors
 
@@ -246,13 +247,15 @@ ___
 
 • `get` **observable**(): `undefined` \| `Observable`<`MouseEvent`\>
 
+Returns the observable for mouse events.
+
 #### Returns
 
 `undefined` \| `Observable`<`MouseEvent`\>
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:73](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/pointer/pointer.ts#L73)
+[utilities/pointer/pointer.ts:81](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/pointer/pointer.ts#L81)
 
 ___
 
@@ -260,7 +263,8 @@ ___
 
 • `Static` `get` **instance**(): [`Pointer`](../wiki/Pointer)
 
-Get the current singleton Pointer instance.
+Returns the singleton instance of the Pointer class.
+If the instance does not exist, it is created.
 
 #### Returns
 
@@ -268,7 +272,7 @@ Get the current singleton Pointer instance.
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:54](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/pointer/pointer.ts#L54)
+[utilities/pointer/pointer.ts:59](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/pointer/pointer.ts#L59)
 
 ___
 
@@ -288,7 +292,7 @@ Motion.referenceFrameTime
 
 #### Defined in
 
-[utilities/motion/motion.ts:38](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L38)
+[utilities/motion/motion.ts:38](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/motion/motion.ts#L38)
 
 ## Methods
 
@@ -308,7 +312,7 @@ Runs the cleanup function and makes this instance elegible for garbage collectio
 
 #### Defined in
 
-[utilities/motion/motion.ts:148](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L148)
+[utilities/motion/motion.ts:148](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/motion/motion.ts#L148)
 
 ___
 
@@ -344,4 +348,4 @@ myObject.x += Motion.applyDeltaRatio(3);
 
 #### Defined in
 
-[utilities/motion/motion.ts:53](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L53)
+[utilities/motion/motion.ts:53](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/motion/motion.ts#L53)

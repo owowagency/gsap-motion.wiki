@@ -1,5 +1,7 @@
 # Class: Ease
 
+Class representing easing functions.
+
 ## Table of contents
 
 ### Constructors
@@ -48,12 +50,14 @@
 
 ▸ `Static` **inBack**(`t`, `m?`): `number`
 
+Easing function that starts slow, accelerates beyond the destination and then settles back to the destination.
+
 #### Parameters
 
-| Name | Type | Default value |
-| :------ | :------ | :------ |
-| `t` | `number` | `undefined` |
-| `m` | `number` | `MAGNITUDE_BACK` |
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `t` | `number` | `undefined` | The time parameter, a value between 0 and 1. |
+| `m` | `number` | `MAGNITUDE_BACK` | The magnitude parameter. |
 
 #### Returns
 
@@ -61,7 +65,7 @@
 
 #### Defined in
 
-[utilities/easing/easing.ts:42](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L42)
+[utilities/easing/easing.ts:148](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L148)
 
 ___
 
@@ -69,11 +73,13 @@ ___
 
 ▸ `Static` **inCirc**(`t`): `number`
 
+Easing function that starts slow, accelerates and then decelerates to a stop.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -81,7 +87,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:35](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L35)
+[utilities/easing/easing.ts:126](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L126)
 
 ___
 
@@ -89,11 +95,13 @@ ___
 
 ▸ `Static` **inCubic**(`t`): `number`
 
+Easing function that accelerates from zero velocity faster than inQuad.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -101,7 +109,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:13](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L13)
+[utilities/easing/easing.ts:48](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L48)
 
 ___
 
@@ -109,12 +117,14 @@ ___
 
 ▸ `Static` **inElastic**(`t`, `m?`): `number`
 
+Easing function that starts slow, accelerates, overshoots the destination and then oscillates to a stop.
+
 #### Parameters
 
-| Name | Type | Default value |
-| :------ | :------ | :------ |
-| `t` | `number` | `undefined` |
-| `m` | `number` | `MAGNITUDE_ELASTIC` |
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `t` | `number` | `undefined` | The time parameter, a value between 0 and 1. |
+| `m` | `number` | `MAGNITUDE_ELASTIC` | The magnitude parameter. |
 
 #### Returns
 
@@ -122,7 +132,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:55](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L55)
+[utilities/easing/easing.ts:178](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L178)
 
 ___
 
@@ -130,11 +140,13 @@ ___
 
 ▸ `Static` **inExpo**(`t`): `number`
 
+Easing function that starts slow, accelerates rapidly and then slows down to a stop.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -142,7 +154,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:27](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L27)
+[utilities/easing/easing.ts:104](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L104)
 
 ___
 
@@ -150,12 +162,14 @@ ___
 
 ▸ `Static` **inOutBack**(`t`, `m?`): `number`
 
+Easing function that combines inBack and outBack, creating a start and end beyond the destination with a fast middle.
+
 #### Parameters
 
-| Name | Type | Default value |
-| :------ | :------ | :------ |
-| `t` | `number` | `undefined` |
-| `m` | `number` | `MAGNITUDE_BACK` |
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `t` | `number` | `undefined` | The time parameter, a value between 0 and 1. |
+| `m` | `number` | `MAGNITUDE_BACK` | The magnitude parameter. |
 
 #### Returns
 
@@ -163,7 +177,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:47](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L47)
+[utilities/easing/easing.ts:165](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L165)
 
 ___
 
@@ -171,11 +185,13 @@ ___
 
 ▸ `Static` **inOutCirc**(`t`): `number`
 
+Easing function that combines inCirc and outCirc, creating an acceleration and deceleration with a fast start and end.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -183,7 +199,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:37](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L37)
+[utilities/easing/easing.ts:138](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L138)
 
 ___
 
@@ -191,11 +207,13 @@ ___
 
 ▸ `Static` **inOutCubic**(`t`): `number`
 
+Easing function that combines inCubic and outCubic, creating a faster acceleration from and deceleration to zero velocity.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -203,7 +221,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:15](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L15)
+[utilities/easing/easing.ts:60](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L60)
 
 ___
 
@@ -211,12 +229,14 @@ ___
 
 ▸ `Static` **inOutElastic**(`t`, `m?`): `number`
 
+Easing function that combines inElastic and outElastic, creating an overshoot at both the start and end with a fast middle.
+
 #### Parameters
 
-| Name | Type | Default value |
-| :------ | :------ | :------ |
-| `t` | `number` | `undefined` |
-| `m` | `number` | `MAGNITUDE_ELASTIC` |
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `t` | `number` | `undefined` | The time parameter, a value between 0 and 1. |
+| `m` | `number` | `MAGNITUDE_ELASTIC` | The magnitude parameter. |
 
 #### Returns
 
@@ -224,7 +244,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:70](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L70)
+[utilities/easing/easing.ts:205](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L205)
 
 ___
 
@@ -232,11 +252,13 @@ ___
 
 ▸ `Static` **inOutExpo**(`t`): `number`
 
+Easing function that combines inExpo and outExpo, creating a rapid acceleration and deceleration with a slow start and end.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -244,7 +266,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:29](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L29)
+[utilities/easing/easing.ts:116](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L116)
 
 ___
 
@@ -252,11 +274,13 @@ ___
 
 ▸ `Static` **inOutQuad**(`t`): `number`
 
+Easing function that combines inQuad and outQuad, creating an acceleration from and deceleration to zero velocity.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -264,7 +288,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:11](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L11)
+[utilities/easing/easing.ts:42](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L42)
 
 ___
 
@@ -272,11 +296,13 @@ ___
 
 ▸ `Static` **inOutQuart**(`t`): `number`
 
+Easing function that combines inQuart and outQuart, creating an even faster acceleration from and deceleration to zero velocity.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -284,7 +310,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:20](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L20)
+[utilities/easing/easing.ts:79](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L79)
 
 ___
 
@@ -292,11 +318,13 @@ ___
 
 ▸ `Static` **inOutQuint**(`t`): `number`
 
+Easing function that combines inQuint and outQuint, creating the fastest acceleration from and deceleration to zero velocity.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -304,7 +332,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:24](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L24)
+[utilities/easing/easing.ts:97](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L97)
 
 ___
 
@@ -312,11 +340,13 @@ ___
 
 ▸ `Static` **inOutSine**(`t`): `number`
 
+Easing function that combines inSine and outSine, creating a slow start and end with a fast middle.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -324,7 +354,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:7](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L7)
+[utilities/easing/easing.ts:24](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L24)
 
 ___
 
@@ -332,11 +362,13 @@ ___
 
 ▸ `Static` **inQuad**(`t`): `number`
 
+Easing function that accelerates from zero velocity.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -344,7 +376,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:9](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L9)
+[utilities/easing/easing.ts:30](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L30)
 
 ___
 
@@ -352,11 +384,13 @@ ___
 
 ▸ `Static` **inQuart**(`t`): `number`
 
+Easing function that accelerates from zero velocity even faster than inCubic.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -364,7 +398,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:18](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L18)
+[utilities/easing/easing.ts:67](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L67)
 
 ___
 
@@ -372,11 +406,13 @@ ___
 
 ▸ `Static` **inQuint**(`t`): `number`
 
+Easing function that accelerates from zero velocity at the fastest rate.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -384,7 +420,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:22](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L22)
+[utilities/easing/easing.ts:85](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L85)
 
 ___
 
@@ -392,11 +428,13 @@ ___
 
 ▸ `Static` **inSine**(`t`): `number`
 
+Easing function that starts slow, accelerates and then slows down.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -404,7 +442,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:5](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L5)
+[utilities/easing/easing.ts:12](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L12)
 
 ___
 
@@ -412,12 +450,14 @@ ___
 
 ▸ `Static` **outBack**(`t`, `m?`): `number`
 
+Easing function that starts fast, decelerates beyond the destination and then settles back to the destination.
+
 #### Parameters
 
-| Name | Type | Default value |
-| :------ | :------ | :------ |
-| `t` | `number` | `undefined` |
-| `m` | `number` | `MAGNITUDE_BACK` |
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `t` | `number` | `undefined` | The time parameter, a value between 0 and 1. |
+| `m` | `number` | `MAGNITUDE_BACK` | The magnitude parameter. |
 
 #### Returns
 
@@ -425,7 +465,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:43](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L43)
+[utilities/easing/easing.ts:155](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L155)
 
 ___
 
@@ -433,11 +473,13 @@ ___
 
 ▸ `Static` **outCirc**(`t`): `number`
 
+Easing function that starts fast, decelerates and then accelerates to a stop.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -445,7 +487,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:36](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L36)
+[utilities/easing/easing.ts:132](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L132)
 
 ___
 
@@ -453,11 +495,13 @@ ___
 
 ▸ `Static` **outCubic**(`t`): `number`
 
+Easing function that decelerates to zero velocity faster than outQuad.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -465,7 +509,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:14](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L14)
+[utilities/easing/easing.ts:54](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L54)
 
 ___
 
@@ -473,12 +517,14 @@ ___
 
 ▸ `Static` **outElastic**(`t`, `m?`): `number`
 
+Easing function that starts fast, decelerates, overshoots the destination and then oscillates to a stop.
+
 #### Parameters
 
-| Name | Type | Default value |
-| :------ | :------ | :------ |
-| `t` | `number` | `undefined` |
-| `m` | `number` | `MAGNITUDE_ELASTIC` |
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `t` | `number` | `undefined` | The time parameter, a value between 0 and 1. |
+| `m` | `number` | `MAGNITUDE_ELASTIC` | The magnitude parameter. |
 
 #### Returns
 
@@ -486,7 +532,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:63](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L63)
+[utilities/easing/easing.ts:192](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L192)
 
 ___
 
@@ -494,11 +540,13 @@ ___
 
 ▸ `Static` **outExpo**(`t`): `number`
 
+Easing function that starts fast, decelerates rapidly and then speeds up to a stop.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -506,7 +554,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:28](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L28)
+[utilities/easing/easing.ts:110](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L110)
 
 ___
 
@@ -514,11 +562,13 @@ ___
 
 ▸ `Static` **outQuad**(`t`): `number`
 
+Easing function that decelerates to zero velocity.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -526,7 +576,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:10](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L10)
+[utilities/easing/easing.ts:36](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L36)
 
 ___
 
@@ -534,11 +584,13 @@ ___
 
 ▸ `Static` **outQuart**(`t`): `number`
 
+Easing function that decelerates to zero velocity even faster than outCubic.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -546,7 +598,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:19](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L19)
+[utilities/easing/easing.ts:73](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L73)
 
 ___
 
@@ -554,11 +606,13 @@ ___
 
 ▸ `Static` **outQuint**(`t`): `number`
 
+Easing function that decelerates to zero velocity at the fastest rate.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -566,7 +620,7 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:23](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L23)
+[utilities/easing/easing.ts:91](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L91)
 
 ___
 
@@ -574,11 +628,13 @@ ___
 
 ▸ `Static` **outSine**(`t`): `number`
 
+Easing function that starts fast, decelerates and then speeds up.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `t` | `number` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `t` | `number` | The time parameter, a value between 0 and 1. |
 
 #### Returns
 
@@ -586,4 +642,4 @@ ___
 
 #### Defined in
 
-[utilities/easing/easing.ts:6](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/easing/easing.ts#L6)
+[utilities/easing/easing.ts:18](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/easing/easing.ts#L18)

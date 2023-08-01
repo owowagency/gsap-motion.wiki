@@ -34,7 +34,7 @@
 
 #### Defined in
 
-[presets/marquee/marquee.ts:8](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/presets/marquee/marquee.ts#L8)
+[presets/marquee/marquee.ts:8](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/presets/marquee/marquee.ts#L8)
 
 ___
 
@@ -58,7 +58,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:23](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L23)
+[utilities/motion/motion.ts:23](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/motion/motion.ts#L23)
 
 ___
 
@@ -89,7 +89,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:24](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L24)
+[utilities/motion/motion.ts:24](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/motion/motion.ts#L24)
 
 ___
 
@@ -107,7 +107,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:7](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L7)
+[utilities/motion/motion.ts:7](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/motion/motion.ts#L7)
 
 ___
 
@@ -117,7 +117,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L13)
+[utilities/motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/motion/motion.ts#L13)
 
 ___
 
@@ -127,7 +127,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:18](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L18)
+[utilities/motion/motion.ts:18](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/motion/motion.ts#L18)
 
 ___
 
@@ -137,7 +137,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:14](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/utilities/motion/motion.ts#L14)
+[utilities/motion/motion.ts:14](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/motion/motion.ts#L14)
 
 ___
 
@@ -156,4 +156,4 @@ ___
 
 #### Defined in
 
-[presets/textClipReveal/textClipReveal.ts:6](https://github.com/owowagency/gsap-motion/blob/fafc77c/lib/presets/textClipReveal/textClipReveal.ts#L6)
+[presets/textClipReveal/textClipReveal.ts:6](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/presets/textClipReveal/textClipReveal.ts#L6)
