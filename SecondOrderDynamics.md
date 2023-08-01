@@ -39,7 +39,7 @@ It is used to create realistic animations by accurately representing the movemen
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:17](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L17)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:17](https://github.com/owowagency/gsap-motion/blob/bb4504b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L17)
 
 ## Properties
 
@@ -49,7 +49,7 @@ It is used to create realistic animations by accurately representing the movemen
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:5](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L5)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:5](https://github.com/owowagency/gsap-motion/blob/bb4504b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L5)
 
 ___
 
@@ -59,7 +59,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:6](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L6)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:6](https://github.com/owowagency/gsap-motion/blob/bb4504b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L6)
 
 ___
 
@@ -69,7 +69,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:7](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L7)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:7](https://github.com/owowagency/gsap-motion/blob/bb4504b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L7)
 
 ___
 
@@ -79,7 +79,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:2](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L2)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:2](https://github.com/owowagency/gsap-motion/blob/bb4504b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L2)
 
 ___
 
@@ -89,7 +89,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:3](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L3)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:3](https://github.com/owowagency/gsap-motion/blob/bb4504b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L3)
 
 ___
 
@@ -99,7 +99,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:4](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L4)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:4](https://github.com/owowagency/gsap-motion/blob/bb4504b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L4)
 
 ## Methods
 
@@ -125,4 +125,4 @@ The updated position of the object
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:36](https://github.com/owowagency/gsap-motion/blob/6cf2707/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L36)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:36](https://github.com/owowagency/gsap-motion/blob/bb4504b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L36)
