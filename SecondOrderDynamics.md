@@ -23,7 +23,7 @@
 
 ### constructor
 
-• **new SecondOrderDynamics**(`speed?`, `damping?`, `response?`, `x0`)
+• **new SecondOrderDynamics**(`speed?`, `damping?`, `response?`, `x0?`)
 
 Second Order Dynamics are a mathematical model that simulates the behavior of an object by considering forces, acceleration, velocity, and position.
 It is used to create realistic animations by accurately representing the movement and forces acting on objects.
@@ -35,11 +35,11 @@ It is used to create realistic animations by accurately representing the movemen
 | `speed` | `number` | `1` | Defines the shape of the motion |
 | `damping` | `number` | `1` | Defines how the motion settles over time |
 | `response` | `number` | `0` | Defines the acceleration of the motion |
-| `x0` | `number` | `undefined` | The initial value or starting point of the motion |
+| `x0` | `number` | `0` | The initial value or starting point of the motion |
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:17](https://github.com/owowagency/gsap-motion/blob/bb4504b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L17)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:17](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L17)
 
 ## Properties
 
@@ -49,7 +49,7 @@ It is used to create realistic animations by accurately representing the movemen
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:5](https://github.com/owowagency/gsap-motion/blob/bb4504b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L5)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:5](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L5)
 
 ___
 
@@ -59,7 +59,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:6](https://github.com/owowagency/gsap-motion/blob/bb4504b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L6)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:6](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L6)
 
 ___
 
@@ -69,7 +69,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:7](https://github.com/owowagency/gsap-motion/blob/bb4504b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L7)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:7](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L7)
 
 ___
 
@@ -79,7 +79,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:2](https://github.com/owowagency/gsap-motion/blob/bb4504b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L2)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:2](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L2)
 
 ___
 
@@ -89,7 +89,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:3](https://github.com/owowagency/gsap-motion/blob/bb4504b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L3)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:3](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L3)
 
 ___
 
@@ -99,7 +99,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:4](https://github.com/owowagency/gsap-motion/blob/bb4504b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L4)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:4](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L4)
 
 ## Methods
 
@@ -125,4 +125,4 @@ The updated position of the object
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:36](https://github.com/owowagency/gsap-motion/blob/bb4504b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L36)
+[utilities/secondOrderDynamics/secondOrderDynamics.ts:36](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L36)
