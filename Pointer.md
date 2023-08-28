@@ -69,7 +69,7 @@ gsap.ticker.add(() => {
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:25](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/pointer/pointer.ts#L25)
+[utilities/pointer/pointer.ts:25](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/pointer/pointer.ts#L25)
 
 ## Properties
 
@@ -81,7 +81,7 @@ The pointer's absolute x-coordinate within the viewport
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:69](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/pointer/pointer.ts#L69)
+[utilities/pointer/pointer.ts:69](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/pointer/pointer.ts#L69)
 
 ___
 
@@ -93,7 +93,7 @@ The pointer's absolute y-coordinate within the viewport
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:71](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/pointer/pointer.ts#L71)
+[utilities/pointer/pointer.ts:71](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/pointer/pointer.ts#L71)
 
 ___
 
@@ -107,7 +107,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:60](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/motion/motion.ts#L60)
+[utilities/motion/motion.ts:60](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/motion/motion.ts#L60)
 
 ___
 
@@ -121,7 +121,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:59](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/motion/motion.ts#L59)
+[utilities/motion/motion.ts:59](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/motion/motion.ts#L59)
 
 ___
 
@@ -133,7 +133,7 @@ The pointer's x-coordinate normalized to a range of 0 to 1
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:74](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/pointer/pointer.ts#L74)
+[utilities/pointer/pointer.ts:74](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/pointer/pointer.ts#L74)
 
 ___
 
@@ -145,7 +145,7 @@ The pointer's y-coordinate normalized to a range of 0 to 1
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:76](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/pointer/pointer.ts#L76)
+[utilities/pointer/pointer.ts:76](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/pointer/pointer.ts#L76)
 
 ___
 
@@ -161,7 +161,7 @@ Runs the cleanup function and resets this Motion instance.
 
 #### Defined in
 
-[utilities/motion/motion.ts:136](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/motion/motion.ts#L136)
+[utilities/motion/motion.ts:136](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/motion/motion.ts#L136)
 
 ___
 
@@ -175,7 +175,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:61](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/motion/motion.ts#L61)
+[utilities/motion/motion.ts:61](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/motion/motion.ts#L61)
 
 ___
 
@@ -187,7 +187,7 @@ The height of the window's inner viewport
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:66](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/pointer/pointer.ts#L66)
+[utilities/pointer/pointer.ts:66](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/pointer/pointer.ts#L66)
 
 ___
 
@@ -199,7 +199,7 @@ The width of the window's inner viewport
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:64](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/pointer/pointer.ts#L64)
+[utilities/pointer/pointer.ts:64](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/pointer/pointer.ts#L64)
 
 ___
 
@@ -209,7 +209,7 @@ ___
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:7](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/pointer/pointer.ts#L7)
+[utilities/pointer/pointer.ts:7](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/pointer/pointer.ts#L7)
 
 ___
 
@@ -225,7 +225,7 @@ Target framerate
 
 #### Defined in
 
-[utilities/motion/motion.ts:33](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/motion/motion.ts#L33)
+[utilities/motion/motion.ts:33](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/motion/motion.ts#L33)
 
 ___
 
@@ -239,7 +239,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:30](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/motion/motion.ts#L30)
+[utilities/motion/motion.ts:30](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/motion/motion.ts#L30)
 
 ## Accessors
 
@@ -255,7 +255,7 @@ Returns the observable for mouse events.
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:81](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/pointer/pointer.ts#L81)
+[utilities/pointer/pointer.ts:81](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/pointer/pointer.ts#L81)
 
 ___
 
@@ -272,7 +272,7 @@ If the instance does not exist, it is created.
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:59](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/pointer/pointer.ts#L59)
+[utilities/pointer/pointer.ts:59](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/pointer/pointer.ts#L59)
 
 ___
 
@@ -292,7 +292,7 @@ Motion.referenceFrameTime
 
 #### Defined in
 
-[utilities/motion/motion.ts:38](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/motion/motion.ts#L38)
+[utilities/motion/motion.ts:38](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/motion/motion.ts#L38)
 
 ## Methods
 
@@ -312,7 +312,7 @@ Runs the cleanup function and makes this instance elegible for garbage collectio
 
 #### Defined in
 
-[utilities/motion/motion.ts:148](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/motion/motion.ts#L148)
+[utilities/motion/motion.ts:148](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/motion/motion.ts#L148)
 
 ___
 
@@ -348,4 +348,4 @@ myObject.x += Motion.applyDeltaRatio(3);
 
 #### Defined in
 
-[utilities/motion/motion.ts:53](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/motion/motion.ts#L53)
+[utilities/motion/motion.ts:53](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/motion/motion.ts#L53)

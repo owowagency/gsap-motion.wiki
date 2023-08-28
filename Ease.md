@@ -65,7 +65,7 @@ Easing function that starts slow, accelerates beyond the destination and then se
 
 #### Defined in
 
-[utilities/easing/easing.ts:148](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L148)
+[utilities/easing/easing.ts:148](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L148)
 
 ___
 
@@ -87,7 +87,7 @@ Easing function that starts slow, accelerates and then decelerates to a stop.
 
 #### Defined in
 
-[utilities/easing/easing.ts:126](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L126)
+[utilities/easing/easing.ts:126](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L126)
 
 ___
 
@@ -109,7 +109,7 @@ Easing function that accelerates from zero velocity faster than inQuad.
 
 #### Defined in
 
-[utilities/easing/easing.ts:48](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L48)
+[utilities/easing/easing.ts:48](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L48)
 
 ___
 
@@ -132,7 +132,7 @@ Easing function that starts slow, accelerates, overshoots the destination and th
 
 #### Defined in
 
-[utilities/easing/easing.ts:178](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L178)
+[utilities/easing/easing.ts:178](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L178)
 
 ___
 
@@ -154,7 +154,7 @@ Easing function that starts slow, accelerates rapidly and then slows down to a s
 
 #### Defined in
 
-[utilities/easing/easing.ts:104](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L104)
+[utilities/easing/easing.ts:104](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L104)
 
 ___
 
@@ -177,7 +177,7 @@ Easing function that combines inBack and outBack, creating a start and end beyon
 
 #### Defined in
 
-[utilities/easing/easing.ts:165](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L165)
+[utilities/easing/easing.ts:165](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L165)
 
 ___
 
@@ -199,7 +199,7 @@ Easing function that combines inCirc and outCirc, creating an acceleration and d
 
 #### Defined in
 
-[utilities/easing/easing.ts:138](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L138)
+[utilities/easing/easing.ts:138](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L138)
 
 ___
 
@@ -221,7 +221,7 @@ Easing function that combines inCubic and outCubic, creating a faster accelerati
 
 #### Defined in
 
-[utilities/easing/easing.ts:60](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L60)
+[utilities/easing/easing.ts:60](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L60)
 
 ___
 
@@ -244,7 +244,7 @@ Easing function that combines inElastic and outElastic, creating an overshoot at
 
 #### Defined in
 
-[utilities/easing/easing.ts:205](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L205)
+[utilities/easing/easing.ts:205](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L205)
 
 ___
 
@@ -266,7 +266,7 @@ Easing function that combines inExpo and outExpo, creating a rapid acceleration 
 
 #### Defined in
 
-[utilities/easing/easing.ts:116](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L116)
+[utilities/easing/easing.ts:116](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L116)
 
 ___
 
@@ -288,7 +288,7 @@ Easing function that combines inQuad and outQuad, creating an acceleration from 
 
 #### Defined in
 
-[utilities/easing/easing.ts:42](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L42)
+[utilities/easing/easing.ts:42](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L42)
 
 ___
 
@@ -310,7 +310,7 @@ Easing function that combines inQuart and outQuart, creating an even faster acce
 
 #### Defined in
 
-[utilities/easing/easing.ts:79](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L79)
+[utilities/easing/easing.ts:79](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L79)
 
 ___
 
@@ -332,7 +332,7 @@ Easing function that combines inQuint and outQuint, creating the fastest acceler
 
 #### Defined in
 
-[utilities/easing/easing.ts:97](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L97)
+[utilities/easing/easing.ts:97](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L97)
 
 ___
 
@@ -354,7 +354,7 @@ Easing function that combines inSine and outSine, creating a slow start and end 
 
 #### Defined in
 
-[utilities/easing/easing.ts:24](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L24)
+[utilities/easing/easing.ts:24](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L24)
 
 ___
 
@@ -376,7 +376,7 @@ Easing function that accelerates from zero velocity.
 
 #### Defined in
 
-[utilities/easing/easing.ts:30](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L30)
+[utilities/easing/easing.ts:30](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L30)
 
 ___
 
@@ -398,7 +398,7 @@ Easing function that accelerates from zero velocity even faster than inCubic.
 
 #### Defined in
 
-[utilities/easing/easing.ts:67](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L67)
+[utilities/easing/easing.ts:67](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L67)
 
 ___
 
@@ -420,7 +420,7 @@ Easing function that accelerates from zero velocity at the fastest rate.
 
 #### Defined in
 
-[utilities/easing/easing.ts:85](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L85)
+[utilities/easing/easing.ts:85](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L85)
 
 ___
 
@@ -442,7 +442,7 @@ Easing function that starts slow, accelerates and then slows down.
 
 #### Defined in
 
-[utilities/easing/easing.ts:12](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L12)
+[utilities/easing/easing.ts:12](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L12)
 
 ___
 
@@ -465,7 +465,7 @@ Easing function that starts fast, decelerates beyond the destination and then se
 
 #### Defined in
 
-[utilities/easing/easing.ts:155](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L155)
+[utilities/easing/easing.ts:155](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L155)
 
 ___
 
@@ -487,7 +487,7 @@ Easing function that starts fast, decelerates and then accelerates to a stop.
 
 #### Defined in
 
-[utilities/easing/easing.ts:132](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L132)
+[utilities/easing/easing.ts:132](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L132)
 
 ___
 
@@ -509,7 +509,7 @@ Easing function that decelerates to zero velocity faster than outQuad.
 
 #### Defined in
 
-[utilities/easing/easing.ts:54](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L54)
+[utilities/easing/easing.ts:54](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L54)
 
 ___
 
@@ -532,7 +532,7 @@ Easing function that starts fast, decelerates, overshoots the destination and th
 
 #### Defined in
 
-[utilities/easing/easing.ts:192](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L192)
+[utilities/easing/easing.ts:192](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L192)
 
 ___
 
@@ -554,7 +554,7 @@ Easing function that starts fast, decelerates rapidly and then speeds up to a st
 
 #### Defined in
 
-[utilities/easing/easing.ts:110](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L110)
+[utilities/easing/easing.ts:110](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L110)
 
 ___
 
@@ -576,7 +576,7 @@ Easing function that decelerates to zero velocity.
 
 #### Defined in
 
-[utilities/easing/easing.ts:36](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L36)
+[utilities/easing/easing.ts:36](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L36)
 
 ___
 
@@ -598,7 +598,7 @@ Easing function that decelerates to zero velocity even faster than outCubic.
 
 #### Defined in
 
-[utilities/easing/easing.ts:73](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L73)
+[utilities/easing/easing.ts:73](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L73)
 
 ___
 
@@ -620,7 +620,7 @@ Easing function that decelerates to zero velocity at the fastest rate.
 
 #### Defined in
 
-[utilities/easing/easing.ts:91](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L91)
+[utilities/easing/easing.ts:91](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L91)
 
 ___
 
@@ -642,4 +642,4 @@ Easing function that starts fast, decelerates and then speeds up.
 
 #### Defined in
 
-[utilities/easing/easing.ts:18](https://github.com/owowagency/gsap-motion/blob/96a7d2b/lib/utilities/easing/easing.ts#L18)
+[utilities/easing/easing.ts:18](https://github.com/owowagency/gsap-motion/blob/3b36ecc/lib/utilities/easing/easing.ts#L18)
