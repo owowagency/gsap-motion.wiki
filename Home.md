@@ -56,7 +56,7 @@
 
 #### Defined in
 
-[lib/presets/diorama/diorama.ts:8](https://github.com/owowagency/gsap-motion/blob/b39827f/lib/presets/diorama/diorama.ts#L8)
+[lib/presets/diorama/diorama.ts:8](https://github.com/owowagency/gsap-motion/blob/ae7a6fb/lib/presets/diorama/diorama.ts#L8)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[lib/presets/marquee/marquee.ts:22](https://github.com/owowagency/gsap-motion/blob/b39827f/lib/presets/marquee/marquee.ts#L22)
+[lib/presets/marquee/marquee.ts:22](https://github.com/owowagency/gsap-motion/blob/ae7a6fb/lib/presets/marquee/marquee.ts#L22)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[lib/presets/marquee/marquee.ts:24](https://github.com/owowagency/gsap-motion/blob/b39827f/lib/presets/marquee/marquee.ts#L24)
+[lib/presets/marquee/marquee.ts:24](https://github.com/owowagency/gsap-motion/blob/ae7a6fb/lib/presets/marquee/marquee.ts#L24)
 
 ___
 
@@ -107,7 +107,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:19](https://github.com/owowagency/gsap-motion/blob/b39827f/lib/utilities/motion/motion.ts#L19)
+[lib/utilities/motion/motion.ts:19](https://github.com/owowagency/gsap-motion/blob/ae7a6fb/lib/utilities/motion/motion.ts#L19)
 
 ___
 
@@ -126,7 +126,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:12](https://github.com/owowagency/gsap-motion/blob/b39827f/lib/utilities/motion/motion.ts#L12)
+[lib/utilities/motion/motion.ts:12](https://github.com/owowagency/gsap-motion/blob/ae7a6fb/lib/utilities/motion/motion.ts#L12)
 
 ___
 
@@ -145,7 +145,7 @@ ___
 
 #### Defined in
 
-[lib/presets/parallax/parallax.ts:8](https://github.com/owowagency/gsap-motion/blob/b39827f/lib/presets/parallax/parallax.ts#L8)
+[lib/presets/parallax/parallax.ts:8](https://github.com/owowagency/gsap-motion/blob/ae7a6fb/lib/presets/parallax/parallax.ts#L8)
 
 ___
 
@@ -165,7 +165,7 @@ ___
 
 #### Defined in
 
-[lib/presets/textClipReveal/textClipReveal.ts:9](https://github.com/owowagency/gsap-motion/blob/b39827f/lib/presets/textClipReveal/textClipReveal.ts#L9)
+[lib/presets/textClipReveal/textClipReveal.ts:9](https://github.com/owowagency/gsap-motion/blob/ae7a6fb/lib/presets/textClipReveal/textClipReveal.ts#L9)
 
 ## Variables
 
@@ -209,7 +209,7 @@ Easing functions.
 
 #### Defined in
 
-[lib/utilities/easing/easing.ts:7](https://github.com/owowagency/gsap-motion/blob/b39827f/lib/utilities/easing/easing.ts#L7)
+[lib/utilities/easing/easing.ts:7](https://github.com/owowagency/gsap-motion/blob/ae7a6fb/lib/utilities/easing/easing.ts#L7)
 
 ## Functions
 
@@ -237,7 +237,7 @@ A `destroy` function to manually stop and clean up the diorama effect.
 
 #### Defined in
 
-[lib/presets/diorama/diorama.ts:37](https://github.com/owowagency/gsap-motion/blob/b39827f/lib/presets/diorama/diorama.ts#L37)
+[lib/presets/diorama/diorama.ts:37](https://github.com/owowagency/gsap-motion/blob/ae7a6fb/lib/presets/diorama/diorama.ts#L37)
 
 ___
 
@@ -265,7 +265,7 @@ A `destroy` function to manually stop and clean up the marquee effect.
 
 #### Defined in
 
-[lib/presets/marquee/marquee.ts:79](https://github.com/owowagency/gsap-motion/blob/b39827f/lib/presets/marquee/marquee.ts#L79)
+[lib/presets/marquee/marquee.ts:79](https://github.com/owowagency/gsap-motion/blob/ae7a6fb/lib/presets/marquee/marquee.ts#L79)
 
 ___
 
@@ -293,7 +293,7 @@ A `destroy` function to manually stop and clean up the motion effect.
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:49](https://github.com/owowagency/gsap-motion/blob/b39827f/lib/utilities/motion/motion.ts#L49)
+[lib/utilities/motion/motion.ts:49](https://github.com/owowagency/gsap-motion/blob/ae7a6fb/lib/utilities/motion/motion.ts#L49)
 
 ___
 
@@ -321,7 +321,7 @@ A `destroy` function to manually stop and clean up the parallax effect.
 
 #### Defined in
 
-[lib/presets/parallax/parallax.ts:34](https://github.com/owowagency/gsap-motion/blob/b39827f/lib/presets/parallax/parallax.ts#L34)
+[lib/presets/parallax/parallax.ts:34](https://github.com/owowagency/gsap-motion/blob/ae7a6fb/lib/presets/parallax/parallax.ts#L34)
 
 ___
 
@@ -349,7 +349,7 @@ A `destroy` function to manually stop and clean up the text clip reveal effect.
 
 #### Defined in
 
-[lib/presets/textClipReveal/textClipReveal.ts:36](https://github.com/owowagency/gsap-motion/blob/b39827f/lib/presets/textClipReveal/textClipReveal.ts#L36)
+[lib/presets/textClipReveal/textClipReveal.ts:36](https://github.com/owowagency/gsap-motion/blob/ae7a6fb/lib/presets/textClipReveal/textClipReveal.ts#L36)
 
 ___
 
@@ -405,4 +405,4 @@ It is used to create realistic animations by accurately representing the movemen
 
 #### Defined in
 
-[lib/utilities/secondOrderDynamics/secondOrderDynamics.ts:10](https://github.com/owowagency/gsap-motion/blob/b39827f/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L10)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.ts:10](https://github.com/owowagency/gsap-motion/blob/ae7a6fb/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L10)
