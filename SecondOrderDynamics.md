@@ -1,5 +1,27 @@
 # Class: SecondOrderDynamics
 
+**`Deprecated`**
+
+Deprecated in favour of `physicsBasedMotion`
+Second Order Dynamics are a mathematical model that simulates the behavior of an object by considering forces, acceleration, velocity, and position.
+It is used to create realistic animations by accurately representing the movement and forces acting on objects.
+
+**`Param`**
+
+Defines the shape of the motion
+
+**`Param`**
+
+Defines how the motion settles over time
+
+**`Param`**
+
+Defines the acceleration of the motion
+
+**`Param`**
+
+The initial value or starting point of the motion
+
 ## Table of contents
 
 ### Constructors
@@ -25,21 +47,18 @@
 
 • **new SecondOrderDynamics**(`speed?`, `damping?`, `response?`, `x0?`)
 
-Second Order Dynamics are a mathematical model that simulates the behavior of an object by considering forces, acceleration, velocity, and position.
-It is used to create realistic animations by accurately representing the movement and forces acting on objects.
-
 #### Parameters
 
-| Name | Type | Default value | Description |
-| :------ | :------ | :------ | :------ |
-| `speed` | `number` | `1` | Defines the shape of the motion |
-| `damping` | `number` | `1` | Defines how the motion settles over time |
-| `response` | `number` | `0` | Defines the acceleration of the motion |
-| `x0` | `number` | `0` | The initial value or starting point of the motion |
+| Name | Type | Default value |
+| :------ | :------ | :------ |
+| `speed` | `number` | `1` |
+| `damping` | `number` | `1` |
+| `response` | `number` | `0` |
+| `x0` | `number` | `0` |
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:17](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L17)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:18](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L18)
 
 ## Properties
 
@@ -49,7 +68,7 @@ It is used to create realistic animations by accurately representing the movemen
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:5](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L5)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:14](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L14)
 
 ___
 
@@ -59,7 +78,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:6](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L6)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:15](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L15)
 
 ___
 
@@ -69,7 +88,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:7](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L7)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:16](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L16)
 
 ___
 
@@ -79,7 +98,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:2](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L2)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:11](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L11)
 
 ___
 
@@ -89,7 +108,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:3](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L3)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:12](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L12)
 
 ___
 
@@ -99,7 +118,7 @@ ___
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:4](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L4)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:13](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L13)
 
 ## Methods
 
@@ -125,4 +144,4 @@ The updated position of the object
 
 #### Defined in
 
-[utilities/secondOrderDynamics/secondOrderDynamics.ts:36](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L36)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:37](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L37)

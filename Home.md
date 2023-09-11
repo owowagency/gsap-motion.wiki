@@ -4,7 +4,6 @@
 
 ### Classes
 
-- [Ease](../wiki/Ease)
 - [Marquee](../wiki/Marquee)
 - [Motion](../wiki/Motion)
 - [Pointer](../wiki/Pointer)
@@ -13,20 +12,53 @@
 
 ### Interfaces
 
-- [MarqueeSettings](../wiki/MarqueeSettings)
+- [MotionCleanup](../wiki/MotionCleanup)
+- [MotionDestroy](../wiki/MotionDestroy)
+- [MotionEffect](../wiki/MotionEffect)
 
 ### Type Aliases
 
+- [DioramaParams](../wiki/Home#dioramaparams)
 - [MarqueeDirection](../wiki/Home#marqueedirection)
-- [MotionCleanup](../wiki/Home#motioncleanup)
-- [MotionImplementation](../wiki/Home#motionimplementation)
+- [MarqueeParams](../wiki/Home#marqueeparams)
+- [MotionConfig](../wiki/Home#motionconfig)
 - [MotionParams](../wiki/Home#motionparams)
-- [MotionWatchResizeAxis](../wiki/Home#motionwatchresizeaxis)
-- [MotionWatchResizeTarget](../wiki/Home#motionwatchresizetarget)
-- [MotionWatchResizeTargetWithAxis](../wiki/Home#motionwatchresizetargetwithaxis)
-- [TextClipRevealSettings](../wiki/Home#textcliprevealsettings)
+- [ParallaxParams](../wiki/Home#parallaxparams)
+- [TextClipRevealParams](../wiki/Home#textcliprevealparams)
+
+### Variables
+
+- [Ease](../wiki/Home#ease)
+
+### Functions
+
+- [createDiorama](../wiki/Home#creatediorama)
+- [createMarquee](../wiki/Home#createmarquee)
+- [createMotion](../wiki/Home#createmotion)
+- [createParallax](../wiki/Home#createparallax)
+- [createTextClipReveal](../wiki/Home#createtextclipreveal)
+- [mousePosition](../wiki/Home#mouseposition)
+- [physicsBasedMotion](../wiki/Home#physicsbasedmotion)
 
 ## Type Aliases
+
+### DioramaParams
+
+Ƭ **DioramaParams**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `createDOM?` | `ValueOrGetter`<`boolean`\> |
+| `parallaxParams?` | `ValueOrGetter`<[`ParallaxParams`](../wiki/Home#parallaxparams)\> |
+| `size?` | `ValueOrGetter`<`number`\> |
+
+#### Defined in
+
+[lib/presets/diorama/diorama.ts:8](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/presets/diorama/diorama.ts#L8)
+
+___
 
 ### MarqueeDirection
 
@@ -34,62 +66,48 @@
 
 #### Defined in
 
-[presets/marquee/marquee.ts:8](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/presets/marquee/marquee.ts#L8)
+[lib/presets/marquee/marquee.ts:22](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/presets/marquee/marquee.ts#L22)
 
 ___
 
-### MotionCleanup
+### MarqueeParams
 
-Ƭ **MotionCleanup**: (`context`: `gsap.Context`) => `void`
+Ƭ **MarqueeParams**: `Object`
 
 #### Type declaration
 
-▸ (`context`): `void`
-
-##### Parameters
-
 | Name | Type |
 | :------ | :------ |
-| `context` | `gsap.Context` |
-
-##### Returns
-
-`void`
+| `createDOM?` | `ValueOrGetter`<`boolean`\> |
+| `direction?` | `ValueOrGetter`<[`MarqueeDirection`](../wiki/Home#marqueedirection)\> |
+| `onCreated?` | () => `void` |
+| `onUpdate?` | (`progress`: `number`) => `void` |
+| `scrollTriggerVars?` | `ValueOrGetter`<`ScrollTrigger.Vars`\> |
+| `scrollVelocity?` | `ValueOrGetter`<`number`\> |
+| `speed?` | `ValueOrGetter`<`number`\> |
 
 #### Defined in
 
-[utilities/motion/motion.ts:23](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L23)
+[lib/presets/marquee/marquee.ts:24](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/presets/marquee/marquee.ts#L24)
 
 ___
 
-### MotionImplementation
+### MotionConfig
 
-Ƭ **MotionImplementation**<`T`\>: (`self`: [`Motion`](../wiki/Motion)<`T`\>, `context`: `gsap.Context`) => [`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined` \| `Promise`<[`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined`\>
-
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `T` | extends `Record`<`string`, `unknown`\> = `Record`<`string`, `unknown`\> |
+Ƭ **MotionConfig**: `Object`
 
 #### Type declaration
 
-▸ (`self`, `context`): [`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined` \| `Promise`<[`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined`\>
-
-##### Parameters
-
 | Name | Type |
 | :------ | :------ |
-| `self` | [`Motion`](../wiki/Motion)<`T`\> |
-| `context` | `gsap.Context` |
-
-##### Returns
-
-[`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined` \| `Promise`<[`MotionCleanup`](../wiki/Home#motioncleanup) \| `void` \| `undefined`\>
+| `debounceTime?` | `number` |
+| `enable?` | `boolean` |
+| `observeElementResize?` | `MotionTarget` \| `ReadonlyArray`<`MotionTarget`\> |
+| `observeWindowResize?` | `boolean` |
 
 #### Defined in
 
-[utilities/motion/motion.ts:24](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L24)
+[lib/utilities/motion/motion.ts:19](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.ts#L19)
 
 ___
 
@@ -101,59 +119,290 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `enable?` | `boolean` \| () => `boolean` |
-| `shouldResetOnResize?` | [`MotionWatchResizeTarget`](../wiki/Home#motionwatchresizetarget) \| () => [`MotionWatchResizeTarget`](../wiki/Home#motionwatchresizetarget) |
-| `watchMedia?` | `string` \| () => `string` |
+| `debounceTime?` | `ValueOrGetter`<`number`\> |
+| `enable?` | `ValueOrGetter`<`boolean`\> |
+| `observeElementResize?` | `ValueOrGetter`<`MotionTarget` \| readonly `MotionTarget`[]\> |
+| `observeWindowResize?` | `ValueOrGetter`<`boolean`\> |
 
 #### Defined in
 
-[utilities/motion/motion.ts:7](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L7)
+[lib/utilities/motion/motion.ts:12](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.ts#L12)
 
 ___
 
-### MotionWatchResizeAxis
+### ParallaxParams
 
-Ƭ **MotionWatchResizeAxis**: ``"vertical"`` \| ``"horizontal"``
-
-#### Defined in
-
-[utilities/motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L13)
-
-___
-
-### MotionWatchResizeTarget
-
-Ƭ **MotionWatchResizeTarget**: `Window` \| `HTMLElement` \| `string` \| [`MotionWatchResizeTargetWithAxis`](../wiki/Home#motionwatchresizetargetwithaxis)
-
-#### Defined in
-
-[utilities/motion/motion.ts:18](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L18)
-
-___
-
-### MotionWatchResizeTargetWithAxis
-
-Ƭ **MotionWatchResizeTargetWithAxis**: [`Window` \| `HTMLElement` \| `string`, [`MotionWatchResizeAxis`](../wiki/Home#motionwatchresizeaxis)]
-
-#### Defined in
-
-[utilities/motion/motion.ts:14](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L14)
-
-___
-
-### TextClipRevealSettings
-
-Ƭ **TextClipRevealSettings**: `Object`
+Ƭ **ParallaxParams**: `Object`
 
 #### Type declaration
 
 | Name | Type |
 | :------ | :------ |
-| `childSplitVars?` | `SplitText.Vars` \| () => `SplitText.Vars` |
-| `fromVars?` | `gsap.TweenVars` \| () => `gsap.TweenVars` |
-| `parentSplitVars?` | `SplitText.Vars` \| () => `SplitText.Vars` |
-| `toVars?` | `gsap.TweenVars` \| () => `gsap.TweenVars` |
+| `cssUnit?` | `ValueOrGetter`<`string`\> |
+| `scrollTriggerVars?` | `ValueOrGetter`<`ScrollTrigger.Vars`\> |
+| `speed?` | `ValueOrGetter`<`number`\> |
+| `updater?` | (`progress`: `number`, `speed`: `number`) => `number` |
 
 #### Defined in
 
-[presets/textClipReveal/textClipReveal.ts:6](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/presets/textClipReveal/textClipReveal.ts#L6)
+[lib/presets/parallax/parallax.ts:8](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/presets/parallax/parallax.ts#L8)
+
+___
+
+### TextClipRevealParams
+
+Ƭ **TextClipRevealParams**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `SplitText` | typeof `SplitText` |
+| `childSplitVars?` | `ValueOrGetter`<`SplitText.Vars`\> |
+| `fromVars?` | `ValueOrGetter`<`gsap.TweenVars`\> |
+| `parentSplitVars?` | `ValueOrGetter`<`SplitText.Vars`\> |
+| `toVars?` | `ValueOrGetter`<`gsap.TweenVars`\> |
+
+#### Defined in
+
+[lib/presets/textClipReveal/textClipReveal.ts:9](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/presets/textClipReveal/textClipReveal.ts#L9)
+
+## Variables
+
+### Ease
+
+• `Const` **Ease**: `Object`
+
+Easing functions.
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `inBack` | (`t`: `number`, `m`: `number`) => `number` |
+| `inCirc` | (`t`: `number`) => `number` |
+| `inCubic` | (`t`: `number`) => `number` |
+| `inElastic` | (`t`: `number`, `m`: `number`) => `number` |
+| `inExpo` | (`t`: `number`) => `number` |
+| `inOutBack` | (`t`: `number`, `m`: `number`) => `number` |
+| `inOutCirc` | (`t`: `number`) => `number` |
+| `inOutCubic` | (`t`: `number`) => `number` |
+| `inOutElastic` | (`t`: `number`, `m`: `number`) => `number` |
+| `inOutExpo` | (`t`: `number`) => `number` |
+| `inOutQuad` | (`t`: `number`) => `number` |
+| `inOutQuart` | (`t`: `number`) => `number` |
+| `inOutQuint` | (`t`: `number`) => `number` |
+| `inOutSine` | (`t`: `number`) => `number` |
+| `inQuad` | (`t`: `number`) => `number` |
+| `inQuart` | (`t`: `number`) => `number` |
+| `inQuint` | (`t`: `number`) => `number` |
+| `inSine` | (`t`: `number`) => `number` |
+| `outBack` | (`t`: `number`, `m`: `number`) => `number` |
+| `outCirc` | (`t`: `number`) => `number` |
+| `outCubic` | (`t`: `number`) => `number` |
+| `outElastic` | (`t`: `number`, `m`: `number`) => `number` |
+| `outExpo` | (`t`: `number`) => `number` |
+| `outQuad` | (`t`: `number`) => `number` |
+| `outQuart` | (`t`: `number`) => `number` |
+| `outQuint` | (`t`: `number`) => `number` |
+| `outSine` | (`t`: `number`) => `number` |
+
+#### Defined in
+
+[lib/utilities/easing/easing.ts:7](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/easing/easing.ts#L7)
+
+## Functions
+
+### createDiorama
+
+▸ **createDiorama**(`target`, `dioramaParams?`, `motionParams?`): [`MotionDestroy`](../wiki/MotionDestroy)
+
+Creates a diorama animation effect on the target elements. The diorama effect involves moving the inner contents of the target elements with a delayed, parallax movement, giving a sense of depth and motion.
+
+This function leverages the `createMotion` and `createParallax` functions to achieve this effect.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `target` | `ValueOrGetter`<`MotionTarget` \| readonly `MotionTarget`[]\> | The target elements to apply the diorama effect to. Can be a single MotionTarget or an array of MotionTargets. |
+| `dioramaParams` | `ValueOrGetter`<[`DioramaParams`](../wiki/Home#dioramaparams)\> | Optional parameters for the diorama effect, including whether to create a DOM, parallax parameters, and size. |
+| `motionParams` | `ValueOrGetter`<[`MotionParams`](../wiki/Home#motionparams)\> | Optional parameters for the motion effect, including triggers and behavior settings. |
+
+#### Returns
+
+[`MotionDestroy`](../wiki/MotionDestroy)
+
+A `destroy` function to manually stop and clean up the diorama effect.
+
+#### Defined in
+
+[lib/presets/diorama/diorama.ts:37](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/presets/diorama/diorama.ts#L37)
+
+___
+
+### createMarquee
+
+▸ **createMarquee**(`target`, `marqueeParams?`, `motionParams?`): [`MotionDestroy`](../wiki/MotionDestroy)
+
+Creates a marquee animation effect on the target elements. The marquee effect involves moving the content of the target elements horizontally, either to the left or right, in a continuous loop.
+
+This function leverages the `createMotion` function to achieve this effect.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `target` | `ValueOrGetter`<`MotionTarget` \| readonly `MotionTarget`[]\> | The target elements to apply the marquee effect to. Can be a single MotionTarget or an array of MotionTargets. |
+| `marqueeParams` | `ValueOrGetter`<[`MarqueeParams`](../wiki/Home#marqueeparams)\> | Optional parameters for the marquee effect, including speed, scroll velocity, direction, whether to create a DOM, scroll trigger variables, and callbacks for update and creation events. |
+| `motionParams` | `ValueOrGetter`<[`MotionParams`](../wiki/Home#motionparams)\> | Optional parameters for the motion effect, including triggers and behavior settings. |
+
+#### Returns
+
+[`MotionDestroy`](../wiki/MotionDestroy)
+
+A `destroy` function to manually stop and clean up the marquee effect.
+
+#### Defined in
+
+[lib/presets/marquee/marquee.ts:79](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/presets/marquee/marquee.ts#L79)
+
+___
+
+### createMotion
+
+▸ **createMotion**(`effect`, `params?`): [`MotionDestroy`](../wiki/MotionDestroy)
+
+Creates a motion effect with a managed lifecycle. This function initializes, runs, and cleans up the motion effect based on the provided parameters.
+It can respond to various triggers such as window resize, element resize, and media query changes.
+
+The motion effect can be enabled or disabled, and can be set to revert to its initial state upon destruction.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `effect` | [`MotionEffect`](../wiki/MotionEffect) | The motion effect to be created and managed. |
+| `params` | `ValueOrGetter`<[`MotionParams`](../wiki/Home#motionparams)\> | The parameters for the motion effect, including triggers and behavior settings. |
+
+#### Returns
+
+[`MotionDestroy`](../wiki/MotionDestroy)
+
+A `destroy` function to manually stop and clean up the motion effect.
+
+#### Defined in
+
+[lib/utilities/motion/motion.ts:49](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.ts#L49)
+
+___
+
+### createParallax
+
+▸ **createParallax**(`target`, `parallaxParams?`, `motionParams?`): [`MotionDestroy`](../wiki/MotionDestroy)
+
+Creates a parallax scrolling effect on the target elements. The parallax effect involves moving the background content at a slower rate than the foreground content, creating an illusion of depth.
+
+This function leverages the `createMotion` function to achieve this effect.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `target` | `ValueOrGetter`<`MotionTarget` \| readonly `MotionTarget`[]\> | The target elements to apply the parallax effect to. Can be a single MotionTarget or an array of MotionTargets. |
+| `parallaxParams` | `ValueOrGetter`<[`ParallaxParams`](../wiki/Home#parallaxparams)\> | Optional parameters for the parallax effect, including scroll trigger variables, speed, CSS unit for the parallax movement, and a custom updater function. |
+| `motionParams` | [`MotionParams`](../wiki/Home#motionparams) | Optional parameters for the motion effect, including triggers and behavior settings. |
+
+#### Returns
+
+[`MotionDestroy`](../wiki/MotionDestroy)
+
+A `destroy` function to manually stop and clean up the parallax effect.
+
+#### Defined in
+
+[lib/presets/parallax/parallax.ts:34](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/presets/parallax/parallax.ts#L34)
+
+___
+
+### createTextClipReveal
+
+▸ **createTextClipReveal**(`target`, `textClipRevealParams`, `motionParams?`): [`MotionDestroy`](../wiki/MotionDestroy)
+
+Creates a text clip reveal animation effect on the target elements. The text clip reveal effect involves splitting the text into lines and revealing them with a sliding animation.
+
+This function leverages the `createMotion` function to achieve this effect.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `target` | `ValueOrGetter`<`MotionTarget` \| readonly `MotionTarget`[]\> | The target elements to apply the text clip reveal effect to. Can be a single MotionTarget or an array of MotionTargets. |
+| `textClipRevealParams` | `ValueOrGetter`<[`TextClipRevealParams`](../wiki/Home#textcliprevealparams)\> | Optional parameters for the text clip reveal effect, including the SplitText GSAP plugin, split variables for child and parent elements, and tween variables for the from and to states of the animation. |
+| `motionParams` | `ValueOrGetter`<[`MotionParams`](../wiki/Home#motionparams)\> | Optional parameters for the motion effect, including triggers and behavior settings. |
+
+#### Returns
+
+[`MotionDestroy`](../wiki/MotionDestroy)
+
+A `destroy` function to manually stop and clean up the text clip reveal effect.
+
+#### Defined in
+
+[lib/presets/textClipReveal/textClipReveal.ts:36](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/presets/textClipReveal/textClipReveal.ts#L36)
+
+___
+
+### mousePosition
+
+▸ **mousePosition**(`...args`): `Object`
+
+Provides a utility for interacting with various types mouse positions; client (window), page and screen.
+Every type of mouse position also provides a normalized position between 0 and 1.
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `...args` | [] |
+
+#### Returns
+
+`Object`
+
+| Name | Type |
+| :------ | :------ |
+| `get client()` | `NormalizedVec2` |
+| `get page()` | `NormalizedVec2` |
+| `get screen()` | `NormalizedVec2` |
+
+#### Defined in
+
+node_modules/@mobily/ts-belt/dist/types/Function/index.d.ts:80
+
+___
+
+### physicsBasedMotion
+
+▸ **physicsBasedMotion**(`speed?`, `damping?`, `response?`, `x0?`): `Readonly`<{ `update`: (`step`: `number`, `x`: `number`) => `number`  }\>
+
+Function that implements physics based motion, using the Second Order Dynamics model.
+Second Order Dynamics are a mathematical model that simulates the behavior of an object by considering forces, acceleration, velocity, and position.
+It is used to create realistic animations by accurately representing the movement and forces acting on objects.
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `speed` | `number` | `1` | Defines the shape of the motion (default 1) |
+| `damping` | `number` | `1` | Defines how the motion settles over time (default 1) |
+| `response` | `number` | `0` | Defines the acceleration of the motion (default 0) |
+| `x0` | `number` | `0` | The initial value or starting point of the motion (default 0) |
+
+#### Returns
+
+`Readonly`<{ `update`: (`step`: `number`, `x`: `number`) => `number`  }\>
+
+#### Defined in
+
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.ts:10](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L10)

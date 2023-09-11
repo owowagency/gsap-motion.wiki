@@ -1,5 +1,26 @@
 # Class: Pointer
 
+**`Deprecated`**
+
+This class is deprecated in favour of `getPointer`.
+The Pointer class is a utility for interacting with the mouse/pointer.
+It extends the Motion class and provides an observable for mouse events.
+
+This class is implemented as a singleton, meaning only one instance of it exists.
+Therefore, it does not need to be instantiated using `new Pointer();`. Instead, use `Pointer.instance`.
+
+**`Example`**
+
+```ts
+// Create a custom cursor that mirrors the current pointer position.
+gsap.ticker.add(() => {
+   gsap.set("#custom-cursor", {
+     x: Pointer.instance.clientX,
+     y: Pointer.instance.clientY
+   })
+})
+```
+
 ## Hierarchy
 
 - [`Motion`](../wiki/Motion)<{ `observable?`: `Observable`<`MouseEvent`\>  }\>
@@ -45,31 +66,13 @@
 
 • `Private` **new Pointer**()
 
-The Pointer class is a utility for interacting with the mouse/pointer.
-It extends the Motion class and provides an observable for mouse events.
-
-This class is implemented as a singleton, meaning only one instance of it exists.
-Therefore, it does not need to be instantiated using `new Pointer();`. Instead, use `Pointer.instance`.
-
-**`Example`**
-
-```ts
-// Create a custom cursor that mirrors the current pointer position.
-gsap.ticker.add(() => {
-   gsap.set("#custom-cursor", {
-     x: Pointer.instance.clientX,
-     y: Pointer.instance.clientY
-   })
-})
-```
-
 #### Overrides
 
 [Motion](../wiki/Motion).[constructor](../wiki/Motion#constructor)
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:25](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/pointer/pointer.ts#L25)
+[lib/utilities/pointer/pointer.legacy.ts:26](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/pointer/pointer.legacy.ts#L26)
 
 ## Properties
 
@@ -81,7 +84,7 @@ The pointer's absolute x-coordinate within the viewport
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:69](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/pointer/pointer.ts#L69)
+[lib/utilities/pointer/pointer.legacy.ts:70](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/pointer/pointer.legacy.ts#L70)
 
 ___
 
@@ -93,7 +96,7 @@ The pointer's absolute y-coordinate within the viewport
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:71](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/pointer/pointer.ts#L71)
+[lib/utilities/pointer/pointer.legacy.ts:72](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/pointer/pointer.legacy.ts#L72)
 
 ___
 
@@ -107,7 +110,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:60](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L60)
+[lib/utilities/motion/motion.legacy.ts:73](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L73)
 
 ___
 
@@ -121,7 +124,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:59](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L59)
+[lib/utilities/motion/motion.legacy.ts:72](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L72)
 
 ___
 
@@ -133,7 +136,7 @@ The pointer's x-coordinate normalized to a range of 0 to 1
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:74](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/pointer/pointer.ts#L74)
+[lib/utilities/pointer/pointer.legacy.ts:75](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/pointer/pointer.legacy.ts#L75)
 
 ___
 
@@ -145,7 +148,7 @@ The pointer's y-coordinate normalized to a range of 0 to 1
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:76](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/pointer/pointer.ts#L76)
+[lib/utilities/pointer/pointer.legacy.ts:77](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/pointer/pointer.legacy.ts#L77)
 
 ___
 
@@ -161,7 +164,7 @@ Runs the cleanup function and resets this Motion instance.
 
 #### Defined in
 
-[utilities/motion/motion.ts:136](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L136)
+[lib/utilities/motion/motion.legacy.ts:130](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L130)
 
 ___
 
@@ -175,7 +178,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:61](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L61)
+[lib/utilities/motion/motion.legacy.ts:74](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L74)
 
 ___
 
@@ -187,7 +190,7 @@ The height of the window's inner viewport
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:66](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/pointer/pointer.ts#L66)
+[lib/utilities/pointer/pointer.legacy.ts:67](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/pointer/pointer.legacy.ts#L67)
 
 ___
 
@@ -199,7 +202,7 @@ The width of the window's inner viewport
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:64](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/pointer/pointer.ts#L64)
+[lib/utilities/pointer/pointer.legacy.ts:65](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/pointer/pointer.legacy.ts#L65)
 
 ___
 
@@ -209,7 +212,7 @@ ___
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:7](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/pointer/pointer.ts#L7)
+[lib/utilities/pointer/pointer.legacy.ts:24](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/pointer/pointer.legacy.ts#L24)
 
 ___
 
@@ -225,7 +228,7 @@ Target framerate
 
 #### Defined in
 
-[utilities/motion/motion.ts:33](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L33)
+[lib/utilities/motion/motion.legacy.ts:46](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L46)
 
 ___
 
@@ -239,7 +242,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:30](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L30)
+[lib/utilities/motion/motion.legacy.ts:43](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L43)
 
 ## Accessors
 
@@ -255,7 +258,7 @@ Returns the observable for mouse events.
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:81](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/pointer/pointer.ts#L81)
+[lib/utilities/pointer/pointer.legacy.ts:82](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/pointer/pointer.legacy.ts#L82)
 
 ___
 
@@ -272,7 +275,7 @@ If the instance does not exist, it is created.
 
 #### Defined in
 
-[utilities/pointer/pointer.ts:59](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/pointer/pointer.ts#L59)
+[lib/utilities/pointer/pointer.legacy.ts:60](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/pointer/pointer.legacy.ts#L60)
 
 ___
 
@@ -292,7 +295,7 @@ Motion.referenceFrameTime
 
 #### Defined in
 
-[utilities/motion/motion.ts:38](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L38)
+[lib/utilities/motion/motion.legacy.ts:51](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L51)
 
 ## Methods
 
@@ -312,7 +315,7 @@ Runs the cleanup function and makes this instance elegible for garbage collectio
 
 #### Defined in
 
-[utilities/motion/motion.ts:148](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L148)
+[lib/utilities/motion/motion.legacy.ts:142](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L142)
 
 ___
 
@@ -348,4 +351,4 @@ myObject.x += Motion.applyDeltaRatio(3);
 
 #### Defined in
 
-[utilities/motion/motion.ts:53](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L53)
+[lib/utilities/motion/motion.legacy.ts:66](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L66)

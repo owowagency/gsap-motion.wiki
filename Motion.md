@@ -1,5 +1,30 @@
 # Class: Motion<Meta\>
 
+**`Deprecated`**
+
+This class is deprecated in favour of `createMotion`.
+
+**`Example`**
+
+```ts
+// create a motion controller for a staggered text lines animation
+const splitTextMotion = new Motion(
+ () => {
+   const splitText = new SplitText("my-text", { type: "lines" });
+   const tween = gsap.fromTo(splitText.lines, { opacity: 0 }, { opacity: 1, stagger: 0.1 });
+
+   // return a cleanup function
+   return () => {
+     tween.revert().kill();
+     splitText.revert();
+   }
+ },
+ {
+   shouldResetOnResize: [document.body, "horizontal"]
+ }
+)
+```
+
 ## Type parameters
 
 | Name | Type |
@@ -53,27 +78,6 @@
 
 • **new Motion**<`Meta`\>(`create`, `params?`)
 
-**`Example`**
-
-```ts
-// create a motion controller for a staggered text lines animation
-const splitTextMotion = new Motion(
- () => {
-   const splitText = new SplitText("my-text", { type: "lines" });
-   const tween = gsap.fromTo(splitText.lines, { opacity: 0 }, { opacity: 1, stagger: 0.1 });
-
-   // return a cleanup function
-   return () => {
-     tween.revert().kill();
-     splitText.revert();
-   }
- },
- {
-   shouldResetOnResize: [document.body, "horizontal"]
- }
-)
-```
-
 #### Type parameters
 
 | Name | Type |
@@ -84,22 +88,22 @@ const splitTextMotion = new Motion(
 
 | Name | Type |
 | :------ | :------ |
-| `create` | [`MotionImplementation`](../wiki/Home#motionimplementation)<`Meta`\> |
-| `params` | [`MotionParams`](../wiki/Home#motionparams) |
+| `create` | `MotionImplementation`<`Meta`\> |
+| `params` | `MotionParams` |
 
 #### Defined in
 
-[utilities/motion/motion.ts:85](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L85)
+[lib/utilities/motion/motion.legacy.ts:79](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L79)
 
 ## Properties
 
 ### cleanup
 
-• `Private` `Optional` **cleanup**: [`MotionCleanup`](../wiki/Home#motioncleanup)
+• `Private` `Optional` **cleanup**: `MotionCleanup`
 
 #### Defined in
 
-[utilities/motion/motion.ts:64](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L64)
+[lib/utilities/motion/motion.legacy.ts:77](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L77)
 
 ___
 
@@ -109,17 +113,17 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:57](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L57)
+[lib/utilities/motion/motion.legacy.ts:70](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L70)
 
 ___
 
 ### create
 
-• `Private` `Optional` **create**: [`MotionImplementation`](../wiki/Home#motionimplementation)<`Record`<`string`, `unknown`\>\>
+• `Private` `Optional` **create**: `MotionImplementation`<`Record`<`string`, `unknown`\>\>
 
 #### Defined in
 
-[utilities/motion/motion.ts:63](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L63)
+[lib/utilities/motion/motion.legacy.ts:76](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L76)
 
 ___
 
@@ -129,7 +133,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:58](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L58)
+[lib/utilities/motion/motion.legacy.ts:71](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L71)
 
 ___
 
@@ -139,7 +143,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:60](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L60)
+[lib/utilities/motion/motion.legacy.ts:73](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L73)
 
 ___
 
@@ -149,7 +153,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:59](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L59)
+[lib/utilities/motion/motion.legacy.ts:72](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L72)
 
 ___
 
@@ -161,7 +165,7 @@ Runs the cleanup function and resets this Motion instance.
 
 #### Defined in
 
-[utilities/motion/motion.ts:136](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L136)
+[lib/utilities/motion/motion.legacy.ts:130](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L130)
 
 ___
 
@@ -171,7 +175,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:61](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L61)
+[lib/utilities/motion/motion.legacy.ts:74](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L74)
 
 ___
 
@@ -183,7 +187,7 @@ Target framerate
 
 #### Defined in
 
-[utilities/motion/motion.ts:33](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L33)
+[lib/utilities/motion/motion.legacy.ts:46](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L46)
 
 ___
 
@@ -193,7 +197,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:30](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L30)
+[lib/utilities/motion/motion.legacy.ts:43](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L43)
 
 ## Accessors
 
@@ -209,7 +213,7 @@ Time between frames in milliseconds based on `Motion.referenceFrameRate`.
 
 #### Defined in
 
-[utilities/motion/motion.ts:38](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L38)
+[lib/utilities/motion/motion.legacy.ts:51](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L51)
 
 ## Methods
 
@@ -223,7 +227,7 @@ Time between frames in milliseconds based on `Motion.referenceFrameRate`.
 
 #### Defined in
 
-[utilities/motion/motion.ts:105](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L105)
+[lib/utilities/motion/motion.legacy.ts:99](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L99)
 
 ___
 
@@ -239,7 +243,7 @@ Runs the cleanup function and makes this instance elegible for garbage collectio
 
 #### Defined in
 
-[utilities/motion/motion.ts:148](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L148)
+[lib/utilities/motion/motion.legacy.ts:142](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L142)
 
 ___
 
@@ -259,7 +263,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:115](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L115)
+[lib/utilities/motion/motion.legacy.ts:109](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L109)
 
 ___
 
@@ -271,7 +275,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `target?` | [`MotionWatchResizeTarget`](../wiki/Home#motionwatchresizetarget) |
+| `target?` | `MotionWatchResizeTarget` |
 
 #### Returns
 
@@ -279,7 +283,7 @@ ___
 
 #### Defined in
 
-[utilities/motion/motion.ts:123](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L123)
+[lib/utilities/motion/motion.legacy.ts:117](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L117)
 
 ___
 
@@ -311,4 +315,4 @@ myObject.x += Motion.applyDeltaRatio(3);
 
 #### Defined in
 
-[utilities/motion/motion.ts:53](https://github.com/owowagency/gsap-motion/blob/bae9998/lib/utilities/motion/motion.ts#L53)
+[lib/utilities/motion/motion.legacy.ts:66](https://github.com/owowagency/gsap-motion/blob/c9ede2a/lib/utilities/motion/motion.legacy.ts#L66)
