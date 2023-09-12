@@ -80,7 +80,7 @@ const splitTextMotion = new Motion(
 
 #### Defined in
 
-[lib/presets/marquee/marquee.legacy.ts:59](https://github.com/owowagency/gsap-motion/blob/1406070/lib/presets/marquee/marquee.legacy.ts#L59)
+[lib/presets/marquee/marquee.legacy.ts:59](https://github.com/owowagency/gsap-motion/blob/f17bffc/lib/presets/marquee/marquee.legacy.ts#L59)
 
 ## Properties
 
@@ -94,7 +94,7 @@ const splitTextMotion = new Motion(
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:73](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/motion/motion.legacy.ts#L73)
+[lib/utilities/motion/motion.legacy.ts:73](https://github.com/owowagency/gsap-motion/blob/f17bffc/lib/utilities/motion/motion.legacy.ts#L73)
 
 ___
 
@@ -108,7 +108,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:72](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/motion/motion.legacy.ts#L72)
+[lib/utilities/motion/motion.legacy.ts:72](https://github.com/owowagency/gsap-motion/blob/f17bffc/lib/utilities/motion/motion.legacy.ts#L72)
 
 ___
 
@@ -124,7 +124,7 @@ Runs the cleanup function and resets this Motion instance.
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:130](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/motion/motion.legacy.ts#L130)
+[lib/utilities/motion/motion.legacy.ts:130](https://github.com/owowagency/gsap-motion/blob/f17bffc/lib/utilities/motion/motion.legacy.ts#L130)
 
 ___
 
@@ -138,7 +138,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:74](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/motion/motion.legacy.ts#L74)
+[lib/utilities/motion/motion.legacy.ts:74](https://github.com/owowagency/gsap-motion/blob/f17bffc/lib/utilities/motion/motion.legacy.ts#L74)
 
 ___
 
@@ -154,7 +154,7 @@ Target framerate
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:46](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/motion/motion.legacy.ts#L46)
+[lib/utilities/motion/motion.legacy.ts:46](https://github.com/owowagency/gsap-motion/blob/f17bffc/lib/utilities/motion/motion.legacy.ts#L46)
 
 ___
 
@@ -168,7 +168,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:43](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/motion/motion.legacy.ts#L43)
+[lib/utilities/motion/motion.legacy.ts:43](https://github.com/owowagency/gsap-motion/blob/f17bffc/lib/utilities/motion/motion.legacy.ts#L43)
 
 ## Accessors
 
@@ -182,7 +182,7 @@ ___
 
 #### Defined in
 
-[lib/presets/marquee/marquee.legacy.ts:51](https://github.com/owowagency/gsap-motion/blob/1406070/lib/presets/marquee/marquee.legacy.ts#L51)
+[lib/presets/marquee/marquee.legacy.ts:51](https://github.com/owowagency/gsap-motion/blob/f17bffc/lib/presets/marquee/marquee.legacy.ts#L51)
 
 • `set` **direction**(`d`): `void`
 
@@ -198,7 +198,7 @@ ___
 
 #### Defined in
 
-[lib/presets/marquee/marquee.legacy.ts:55](https://github.com/owowagency/gsap-motion/blob/1406070/lib/presets/marquee/marquee.legacy.ts#L55)
+[lib/presets/marquee/marquee.legacy.ts:55](https://github.com/owowagency/gsap-motion/blob/f17bffc/lib/presets/marquee/marquee.legacy.ts#L55)
 
 ___
 
@@ -212,7 +212,7 @@ ___
 
 #### Defined in
 
-[lib/presets/marquee/marquee.legacy.ts:35](https://github.com/owowagency/gsap-motion/blob/1406070/lib/presets/marquee/marquee.legacy.ts#L35)
+[lib/presets/marquee/marquee.legacy.ts:35](https://github.com/owowagency/gsap-motion/blob/f17bffc/lib/presets/marquee/marquee.legacy.ts#L35)
 
 • `set` **speed**(`n`): `void`
 
@@ -228,7 +228,7 @@ ___
 
 #### Defined in
 
-[lib/presets/marquee/marquee.legacy.ts:39](https://github.com/owowagency/gsap-motion/blob/1406070/lib/presets/marquee/marquee.legacy.ts#L39)
+[lib/presets/marquee/marquee.legacy.ts:39](https://github.com/owowagency/gsap-motion/blob/f17bffc/lib/presets/marquee/marquee.legacy.ts#L39)
 
 ___
 
@@ -242,7 +242,7 @@ ___
 
 #### Defined in
 
-[lib/presets/marquee/marquee.legacy.ts:31](https://github.com/owowagency/gsap-motion/blob/1406070/lib/presets/marquee/marquee.legacy.ts#L31)
+[lib/presets/marquee/marquee.legacy.ts:31](https://github.com/owowagency/gsap-motion/blob/f17bffc/lib/presets/marquee/marquee.legacy.ts#L31)
 
 ___
 
@@ -256,7 +256,7 @@ ___
 
 #### Defined in
 
-[lib/presets/marquee/marquee.legacy.ts:43](https://github.com/owowagency/gsap-motion/blob/1406070/lib/presets/marquee/marquee.legacy.ts#L43)
+[lib/presets/marquee/marquee.legacy.ts:43](https://github.com/owowagency/gsap-motion/blob/f17bffc/lib/presets/marquee/marquee.legacy.ts#L43)
 
 • `set` **velocity**(`n`): `void`
 
@@ -272,7 +272,7 @@ ___
 
 #### Defined in
 
-[lib/presets/marquee/marquee.legacy.ts:47](https://github.com/owowagency/gsap-motion/blob/1406070/lib/presets/marquee/marquee.legacy.ts#L47)
+[lib/presets/marquee/marquee.legacy.ts:47](https://github.com/owowagency/gsap-motion/blob/f17bffc/lib/presets/marquee/marquee.legacy.ts#L47)
 
 ___
 
@@ -292,7 +292,7 @@ Motion.referenceFrameTime
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:51](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/motion/motion.legacy.ts#L51)
+[lib/utilities/motion/motion.legacy.ts:51](https://github.com/owowagency/gsap-motion/blob/f17bffc/lib/utilities/motion/motion.legacy.ts#L51)
 
 ## Methods
 
@@ -312,7 +312,7 @@ Runs the cleanup function and makes this instance elegible for garbage collectio
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:142](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/motion/motion.legacy.ts#L142)
+[lib/utilities/motion/motion.legacy.ts:142](https://github.com/owowagency/gsap-motion/blob/f17bffc/lib/utilities/motion/motion.legacy.ts#L142)
 
 ___
 
@@ -348,7 +348,7 @@ myObject.x += Motion.applyDeltaRatio(3);
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:66](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/motion/motion.legacy.ts#L66)
+[lib/utilities/motion/motion.legacy.ts:66](https://github.com/owowagency/gsap-motion/blob/f17bffc/lib/utilities/motion/motion.legacy.ts#L66)
 
 ___
 
@@ -370,4 +370,4 @@ ___
 
 #### Defined in
 
-[lib/presets/marquee/marquee.legacy.ts:23](https://github.com/owowagency/gsap-motion/blob/1406070/lib/presets/marquee/marquee.legacy.ts#L23)
+[lib/presets/marquee/marquee.legacy.ts:23](https://github.com/owowagency/gsap-motion/blob/f17bffc/lib/presets/marquee/marquee.legacy.ts#L23)
