@@ -72,7 +72,7 @@ gsap.ticker.add(() => {
 
 #### Defined in
 
-[lib/utilities/pointer/pointer.legacy.ts:26](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/pointer/pointer.legacy.ts#L26)
+[lib/utilities/pointer/pointer.legacy.ts:26](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/pointer/pointer.legacy.ts#L26)
 
 ## Properties
 
@@ -84,7 +84,7 @@ The pointer's absolute x-coordinate within the viewport
 
 #### Defined in
 
-[lib/utilities/pointer/pointer.legacy.ts:70](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/pointer/pointer.legacy.ts#L70)
+[lib/utilities/pointer/pointer.legacy.ts:70](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/pointer/pointer.legacy.ts#L70)
 
 ___
 
@@ -96,7 +96,7 @@ The pointer's absolute y-coordinate within the viewport
 
 #### Defined in
 
-[lib/utilities/pointer/pointer.legacy.ts:72](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/pointer/pointer.legacy.ts#L72)
+[lib/utilities/pointer/pointer.legacy.ts:72](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/pointer/pointer.legacy.ts#L72)
 
 ___
 
@@ -110,7 +110,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:73](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/motion/motion.legacy.ts#L73)
+[lib/utilities/motion/motion.legacy.ts:73](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/motion/motion.legacy.ts#L73)
 
 ___
 
@@ -124,7 +124,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:72](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/motion/motion.legacy.ts#L72)
+[lib/utilities/motion/motion.legacy.ts:72](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/motion/motion.legacy.ts#L72)
 
 ___
 
@@ -136,7 +136,7 @@ The pointer's x-coordinate normalized to a range of 0 to 1
 
 #### Defined in
 
-[lib/utilities/pointer/pointer.legacy.ts:75](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/pointer/pointer.legacy.ts#L75)
+[lib/utilities/pointer/pointer.legacy.ts:75](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/pointer/pointer.legacy.ts#L75)
 
 ___
 
@@ -148,7 +148,7 @@ The pointer's y-coordinate normalized to a range of 0 to 1
 
 #### Defined in
 
-[lib/utilities/pointer/pointer.legacy.ts:77](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/pointer/pointer.legacy.ts#L77)
+[lib/utilities/pointer/pointer.legacy.ts:77](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/pointer/pointer.legacy.ts#L77)
 
 ___
 
@@ -164,7 +164,7 @@ Runs the cleanup function and resets this Motion instance.
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:130](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/motion/motion.legacy.ts#L130)
+[lib/utilities/motion/motion.legacy.ts:130](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/motion/motion.legacy.ts#L130)
 
 ___
 
@@ -178,7 +178,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:74](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/motion/motion.legacy.ts#L74)
+[lib/utilities/motion/motion.legacy.ts:74](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/motion/motion.legacy.ts#L74)
 
 ___
 
@@ -190,7 +190,7 @@ The height of the window's inner viewport
 
 #### Defined in
 
-[lib/utilities/pointer/pointer.legacy.ts:67](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/pointer/pointer.legacy.ts#L67)
+[lib/utilities/pointer/pointer.legacy.ts:67](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/pointer/pointer.legacy.ts#L67)
 
 ___
 
@@ -202,7 +202,7 @@ The width of the window's inner viewport
 
 #### Defined in
 
-[lib/utilities/pointer/pointer.legacy.ts:65](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/pointer/pointer.legacy.ts#L65)
+[lib/utilities/pointer/pointer.legacy.ts:65](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/pointer/pointer.legacy.ts#L65)
 
 ___
 
@@ -212,7 +212,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/pointer/pointer.legacy.ts:24](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/pointer/pointer.legacy.ts#L24)
+[lib/utilities/pointer/pointer.legacy.ts:24](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/pointer/pointer.legacy.ts#L24)
 
 ___
 
@@ -228,7 +228,7 @@ Target framerate
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:46](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/motion/motion.legacy.ts#L46)
+[lib/utilities/motion/motion.legacy.ts:46](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/motion/motion.legacy.ts#L46)
 
 ___
 
@@ -242,7 +242,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:43](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/motion/motion.legacy.ts#L43)
+[lib/utilities/motion/motion.legacy.ts:43](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/motion/motion.legacy.ts#L43)
 
 ## Accessors
 
@@ -258,7 +258,7 @@ Returns the observable for mouse events.
 
 #### Defined in
 
-[lib/utilities/pointer/pointer.legacy.ts:82](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/pointer/pointer.legacy.ts#L82)
+[lib/utilities/pointer/pointer.legacy.ts:82](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/pointer/pointer.legacy.ts#L82)
 
 ___
 
@@ -275,7 +275,7 @@ If the instance does not exist, it is created.
 
 #### Defined in
 
-[lib/utilities/pointer/pointer.legacy.ts:60](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/pointer/pointer.legacy.ts#L60)
+[lib/utilities/pointer/pointer.legacy.ts:60](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/pointer/pointer.legacy.ts#L60)
 
 ___
 
@@ -295,7 +295,7 @@ Motion.referenceFrameTime
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:51](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/motion/motion.legacy.ts#L51)
+[lib/utilities/motion/motion.legacy.ts:51](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/motion/motion.legacy.ts#L51)
 
 ## Methods
 
@@ -315,7 +315,7 @@ Runs the cleanup function and makes this instance elegible for garbage collectio
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:142](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/motion/motion.legacy.ts#L142)
+[lib/utilities/motion/motion.legacy.ts:142](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/motion/motion.legacy.ts#L142)
 
 ___
 
@@ -351,4 +351,4 @@ myObject.x += Motion.applyDeltaRatio(3);
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:66](https://github.com/owowagency/gsap-motion/blob/3f952bc/lib/utilities/motion/motion.legacy.ts#L66)
+[lib/utilities/motion/motion.legacy.ts:66](https://github.com/owowagency/gsap-motion/blob/1406070/lib/utilities/motion/motion.legacy.ts#L66)
