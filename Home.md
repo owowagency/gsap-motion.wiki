@@ -23,6 +23,7 @@
 - [MarqueeParams](../wiki/Home#marqueeparams)
 - [MotionConfig](../wiki/Home#motionconfig)
 - [MotionParams](../wiki/Home#motionparams)
+- [MotionTarget](../wiki/Home#motiontarget)
 - [ParallaxParams](../wiki/Home#parallaxparams)
 - [TextClipRevealParams](../wiki/Home#textcliprevealparams)
 
@@ -56,7 +57,7 @@
 
 #### Defined in
 
-[lib/presets/diorama/diorama.ts:8](https://github.com/owowagency/gsap-motion/blob/7d00d70/lib/presets/diorama/diorama.ts#L8)
+[lib/presets/diorama/diorama.ts:8](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/presets/diorama/diorama.ts#L8)
 
 ___
 
@@ -66,7 +67,7 @@ ___
 
 #### Defined in
 
-[lib/presets/marquee/marquee.ts:22](https://github.com/owowagency/gsap-motion/blob/7d00d70/lib/presets/marquee/marquee.ts#L22)
+[lib/presets/marquee/marquee.ts:22](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/presets/marquee/marquee.ts#L22)
 
 ___
 
@@ -88,7 +89,7 @@ ___
 
 #### Defined in
 
-[lib/presets/marquee/marquee.ts:24](https://github.com/owowagency/gsap-motion/blob/7d00d70/lib/presets/marquee/marquee.ts#L24)
+[lib/presets/marquee/marquee.ts:24](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/presets/marquee/marquee.ts#L24)
 
 ___
 
@@ -102,12 +103,12 @@ ___
 | :------ | :------ |
 | `debounceTime?` | `number` |
 | `enable?` | `boolean` |
-| `observeElementResize?` | `MotionTarget` \| `ReadonlyArray`<`MotionTarget`\> |
+| `observeElementResize?` | [`MotionTarget`](../wiki/Home#motiontarget) \| `ReadonlyArray`<[`MotionTarget`](../wiki/Home#motiontarget)\> |
 | `observeWindowResize?` | `boolean` |
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:19](https://github.com/owowagency/gsap-motion/blob/7d00d70/lib/utilities/motion/motion.ts#L19)
+[lib/utilities/motion/motion.ts:21](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/utilities/motion/motion.ts#L21)
 
 ___
 
@@ -121,12 +122,22 @@ ___
 | :------ | :------ |
 | `debounceTime?` | `ValueOrGetter`<`number`\> |
 | `enable?` | `ValueOrGetter`<`boolean`\> |
-| `observeElementResize?` | `ValueOrGetter`<`MotionTarget` \| readonly `MotionTarget`[]\> |
+| `observeElementResize?` | `ValueOrGetter`<[`MotionTarget`](../wiki/Home#motiontarget) \| readonly [`MotionTarget`](../wiki/Home#motiontarget)[]\> |
 | `observeWindowResize?` | `ValueOrGetter`<`boolean`\> |
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:12](https://github.com/owowagency/gsap-motion/blob/7d00d70/lib/utilities/motion/motion.ts#L12)
+[lib/utilities/motion/motion.ts:14](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/utilities/motion/motion.ts#L14)
+
+___
+
+### MotionTarget
+
+Ƭ **MotionTarget**: `string` \| `Element` \| ``null``
+
+#### Defined in
+
+[lib/utilities/motion/motion.ts:12](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/utilities/motion/motion.ts#L12)
 
 ___
 
@@ -145,7 +156,7 @@ ___
 
 #### Defined in
 
-[lib/presets/parallax/parallax.ts:8](https://github.com/owowagency/gsap-motion/blob/7d00d70/lib/presets/parallax/parallax.ts#L8)
+[lib/presets/parallax/parallax.ts:8](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/presets/parallax/parallax.ts#L8)
 
 ___
 
@@ -165,7 +176,7 @@ ___
 
 #### Defined in
 
-[lib/presets/textClipReveal/textClipReveal.ts:9](https://github.com/owowagency/gsap-motion/blob/7d00d70/lib/presets/textClipReveal/textClipReveal.ts#L9)
+[lib/presets/textClipReveal/textClipReveal.ts:9](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/presets/textClipReveal/textClipReveal.ts#L9)
 
 ## Variables
 
@@ -209,7 +220,7 @@ Easing functions.
 
 #### Defined in
 
-[lib/utilities/easing/easing.ts:7](https://github.com/owowagency/gsap-motion/blob/7d00d70/lib/utilities/easing/easing.ts#L7)
+[lib/utilities/easing/easing.ts:7](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/utilities/easing/easing.ts#L7)
 
 ## Functions
 
@@ -225,7 +236,7 @@ This function leverages the `createMotion` and `createParallax` functions to ach
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `target` | `ValueOrGetter`<`MotionTarget` \| readonly `MotionTarget`[]\> | The target elements to apply the diorama effect to. Can be a single MotionTarget or an array of MotionTargets. |
+| `target` | `ValueOrGetter`<[`MotionTarget`](../wiki/Home#motiontarget) \| readonly [`MotionTarget`](../wiki/Home#motiontarget)[]\> | The target elements to apply the diorama effect to. Can be a single MotionTarget or an array of MotionTargets. |
 | `dioramaParams` | `ValueOrGetter`<[`DioramaParams`](../wiki/Home#dioramaparams)\> | Optional parameters for the diorama effect, including whether to create a DOM, parallax parameters, and size. |
 | `motionParams` | `ValueOrGetter`<[`MotionParams`](../wiki/Home#motionparams)\> | Optional parameters for the motion effect, including triggers and behavior settings. |
 
@@ -237,7 +248,7 @@ A `destroy` function to manually stop and clean up the diorama effect.
 
 #### Defined in
 
-[lib/presets/diorama/diorama.ts:37](https://github.com/owowagency/gsap-motion/blob/7d00d70/lib/presets/diorama/diorama.ts#L37)
+[lib/presets/diorama/diorama.ts:37](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/presets/diorama/diorama.ts#L37)
 
 ___
 
@@ -253,7 +264,7 @@ This function leverages the `createMotion` function to achieve this effect.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `target` | `ValueOrGetter`<`MotionTarget` \| readonly `MotionTarget`[]\> | The target elements to apply the marquee effect to. Can be a single MotionTarget or an array of MotionTargets. |
+| `target` | `ValueOrGetter`<[`MotionTarget`](../wiki/Home#motiontarget) \| readonly [`MotionTarget`](../wiki/Home#motiontarget)[]\> | The target elements to apply the marquee effect to. Can be a single MotionTarget or an array of MotionTargets. |
 | `marqueeParams` | `ValueOrGetter`<[`MarqueeParams`](../wiki/Home#marqueeparams)\> | Optional parameters for the marquee effect, including speed, scroll velocity, direction, whether to create a DOM, scroll trigger variables, and callbacks for update and creation events. |
 | `motionParams` | `ValueOrGetter`<[`MotionParams`](../wiki/Home#motionparams)\> | Optional parameters for the motion effect, including triggers and behavior settings. |
 
@@ -265,7 +276,7 @@ A `destroy` function to manually stop and clean up the marquee effect.
 
 #### Defined in
 
-[lib/presets/marquee/marquee.ts:79](https://github.com/owowagency/gsap-motion/blob/7d00d70/lib/presets/marquee/marquee.ts#L79)
+[lib/presets/marquee/marquee.ts:79](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/presets/marquee/marquee.ts#L79)
 
 ___
 
@@ -293,7 +304,7 @@ A `destroy` function to manually stop and clean up the motion effect.
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:49](https://github.com/owowagency/gsap-motion/blob/7d00d70/lib/utilities/motion/motion.ts#L49)
+[lib/utilities/motion/motion.ts:51](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/utilities/motion/motion.ts#L51)
 
 ___
 
@@ -309,7 +320,7 @@ This function leverages the `createMotion` function to achieve this effect.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `target` | `ValueOrGetter`<`MotionTarget` \| readonly `MotionTarget`[]\> | The target elements to apply the parallax effect to. Can be a single MotionTarget or an array of MotionTargets. |
+| `target` | `ValueOrGetter`<[`MotionTarget`](../wiki/Home#motiontarget) \| readonly [`MotionTarget`](../wiki/Home#motiontarget)[]\> | The target elements to apply the parallax effect to. Can be a single MotionTarget or an array of MotionTargets. |
 | `parallaxParams` | `ValueOrGetter`<[`ParallaxParams`](../wiki/Home#parallaxparams)\> | Optional parameters for the parallax effect, including scroll trigger variables, speed, CSS unit for the parallax movement, and a custom updater function. |
 | `motionParams` | [`MotionParams`](../wiki/Home#motionparams) | Optional parameters for the motion effect, including triggers and behavior settings. |
 
@@ -321,7 +332,7 @@ A `destroy` function to manually stop and clean up the parallax effect.
 
 #### Defined in
 
-[lib/presets/parallax/parallax.ts:34](https://github.com/owowagency/gsap-motion/blob/7d00d70/lib/presets/parallax/parallax.ts#L34)
+[lib/presets/parallax/parallax.ts:34](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/presets/parallax/parallax.ts#L34)
 
 ___
 
@@ -337,7 +348,7 @@ This function leverages the `createMotion` function to achieve this effect.
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `target` | `ValueOrGetter`<`MotionTarget` \| readonly `MotionTarget`[]\> | The target elements to apply the text clip reveal effect to. Can be a single MotionTarget or an array of MotionTargets. |
+| `target` | `ValueOrGetter`<[`MotionTarget`](../wiki/Home#motiontarget) \| readonly [`MotionTarget`](../wiki/Home#motiontarget)[]\> | The target elements to apply the text clip reveal effect to. Can be a single MotionTarget or an array of MotionTargets. |
 | `textClipRevealParams` | `ValueOrGetter`<[`TextClipRevealParams`](../wiki/Home#textcliprevealparams)\> | Optional parameters for the text clip reveal effect, including the SplitText GSAP plugin, split variables for child and parent elements, and tween variables for the from and to states of the animation. |
 | `motionParams` | `ValueOrGetter`<[`MotionParams`](../wiki/Home#motionparams)\> | Optional parameters for the motion effect, including triggers and behavior settings. |
 
@@ -349,7 +360,7 @@ A `destroy` function to manually stop and clean up the text clip reveal effect.
 
 #### Defined in
 
-[lib/presets/textClipReveal/textClipReveal.ts:36](https://github.com/owowagency/gsap-motion/blob/7d00d70/lib/presets/textClipReveal/textClipReveal.ts#L36)
+[lib/presets/textClipReveal/textClipReveal.ts:36](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/presets/textClipReveal/textClipReveal.ts#L36)
 
 ___
 
@@ -405,4 +416,4 @@ It is used to create realistic animations by accurately representing the movemen
 
 #### Defined in
 
-[lib/utilities/secondOrderDynamics/secondOrderDynamics.ts:10](https://github.com/owowagency/gsap-motion/blob/7d00d70/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L10)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.ts:10](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L10)
