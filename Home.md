@@ -57,7 +57,7 @@
 
 #### Defined in
 
-[lib/presets/diorama/diorama.ts:8](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/presets/diorama/diorama.ts#L8)
+[lib/presets/diorama/diorama.ts:9](https://github.com/owowagency/gsap-motion/blob/d3a2497/lib/presets/diorama/diorama.ts#L9)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[lib/presets/marquee/marquee.ts:22](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/presets/marquee/marquee.ts#L22)
+[lib/presets/marquee/marquee.ts:23](https://github.com/owowagency/gsap-motion/blob/d3a2497/lib/presets/marquee/marquee.ts#L23)
 
 ___
 
@@ -89,7 +89,7 @@ ___
 
 #### Defined in
 
-[lib/presets/marquee/marquee.ts:24](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/presets/marquee/marquee.ts#L24)
+[lib/presets/marquee/marquee.ts:25](https://github.com/owowagency/gsap-motion/blob/d3a2497/lib/presets/marquee/marquee.ts#L25)
 
 ___
 
@@ -108,7 +108,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:21](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/utilities/motion/motion.ts#L21)
+[lib/utilities/motion/motion.ts:22](https://github.com/owowagency/gsap-motion/blob/d3a2497/lib/utilities/motion/motion.ts#L22)
 
 ___
 
@@ -127,7 +127,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:14](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/utilities/motion/motion.ts#L14)
+[lib/utilities/motion/motion.ts:15](https://github.com/owowagency/gsap-motion/blob/d3a2497/lib/utilities/motion/motion.ts#L15)
 
 ___
 
@@ -137,7 +137,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:12](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/utilities/motion/motion.ts#L12)
+[lib/utilities/motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/d3a2497/lib/utilities/motion/motion.ts#L13)
 
 ___
 
@@ -156,7 +156,7 @@ ___
 
 #### Defined in
 
-[lib/presets/parallax/parallax.ts:8](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/presets/parallax/parallax.ts#L8)
+[lib/presets/parallax/parallax.ts:9](https://github.com/owowagency/gsap-motion/blob/d3a2497/lib/presets/parallax/parallax.ts#L9)
 
 ___
 
@@ -176,7 +176,7 @@ ___
 
 #### Defined in
 
-[lib/presets/textClipReveal/textClipReveal.ts:9](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/presets/textClipReveal/textClipReveal.ts#L9)
+[lib/presets/textClipReveal/textClipReveal.ts:10](https://github.com/owowagency/gsap-motion/blob/d3a2497/lib/presets/textClipReveal/textClipReveal.ts#L10)
 
 ## Variables
 
@@ -220,7 +220,7 @@ Easing functions.
 
 #### Defined in
 
-[lib/utilities/easing/easing.ts:7](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/utilities/easing/easing.ts#L7)
+[lib/utilities/easing/easing.ts:7](https://github.com/owowagency/gsap-motion/blob/d3a2497/lib/utilities/easing/easing.ts#L7)
 
 ## Functions
 
@@ -248,7 +248,7 @@ A `destroy` function to manually stop and clean up the diorama effect.
 
 #### Defined in
 
-[lib/presets/diorama/diorama.ts:37](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/presets/diorama/diorama.ts#L37)
+[lib/presets/diorama/diorama.ts:38](https://github.com/owowagency/gsap-motion/blob/d3a2497/lib/presets/diorama/diorama.ts#L38)
 
 ___
 
@@ -276,7 +276,7 @@ A `destroy` function to manually stop and clean up the marquee effect.
 
 #### Defined in
 
-[lib/presets/marquee/marquee.ts:79](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/presets/marquee/marquee.ts#L79)
+[lib/presets/marquee/marquee.ts:80](https://github.com/owowagency/gsap-motion/blob/d3a2497/lib/presets/marquee/marquee.ts#L80)
 
 ___
 
@@ -304,7 +304,7 @@ A `destroy` function to manually stop and clean up the motion effect.
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:51](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/utilities/motion/motion.ts#L51)
+[lib/utilities/motion/motion.ts:52](https://github.com/owowagency/gsap-motion/blob/d3a2497/lib/utilities/motion/motion.ts#L52)
 
 ___
 
@@ -332,7 +332,7 @@ A `destroy` function to manually stop and clean up the parallax effect.
 
 #### Defined in
 
-[lib/presets/parallax/parallax.ts:34](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/presets/parallax/parallax.ts#L34)
+[lib/presets/parallax/parallax.ts:35](https://github.com/owowagency/gsap-motion/blob/d3a2497/lib/presets/parallax/parallax.ts#L35)
 
 ___
 
@@ -360,7 +360,7 @@ A `destroy` function to manually stop and clean up the text clip reveal effect.
 
 #### Defined in
 
-[lib/presets/textClipReveal/textClipReveal.ts:36](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/presets/textClipReveal/textClipReveal.ts#L36)
+[lib/presets/textClipReveal/textClipReveal.ts:37](https://github.com/owowagency/gsap-motion/blob/d3a2497/lib/presets/textClipReveal/textClipReveal.ts#L37)
 
 ___
 
@@ -416,4 +416,4 @@ It is used to create realistic animations by accurately representing the movemen
 
 #### Defined in
 
-[lib/utilities/secondOrderDynamics/secondOrderDynamics.ts:10](https://github.com/owowagency/gsap-motion/blob/29d9b02/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L10)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.ts:10](https://github.com/owowagency/gsap-motion/blob/d3a2497/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L10)
