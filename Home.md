@@ -24,9 +24,11 @@
 - [MotionConfig](../wiki/Home#motionconfig)
 - [MotionParams](../wiki/Home#motionparams)
 - [MotionTarget](../wiki/Home#motiontarget)
+- [NormalizedVec2](../wiki/Home#normalizedvec2)
 - [ParallaxParams](../wiki/Home#parallaxparams)
 - [TextClipRevealParams](../wiki/Home#textcliprevealparams)
 - [ValueOrGetter](../wiki/Home#valueorgetter)
+- [Vec2](../wiki/Home#vec2)
 
 ### Variables
 
@@ -58,7 +60,7 @@
 
 #### Defined in
 
-[lib/presets/diorama/diorama.ts:9](https://github.com/owowagency/gsap-motion/blob/9bbb0a4/lib/presets/diorama/diorama.ts#L9)
+[lib/presets/diorama/diorama.ts:9](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/presets/diorama/diorama.ts#L9)
 
 ___
 
@@ -68,7 +70,7 @@ ___
 
 #### Defined in
 
-[lib/presets/marquee/marquee.ts:22](https://github.com/owowagency/gsap-motion/blob/9bbb0a4/lib/presets/marquee/marquee.ts#L22)
+[lib/presets/marquee/marquee.ts:22](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/presets/marquee/marquee.ts#L22)
 
 ___
 
@@ -90,7 +92,7 @@ ___
 
 #### Defined in
 
-[lib/presets/marquee/marquee.ts:24](https://github.com/owowagency/gsap-motion/blob/9bbb0a4/lib/presets/marquee/marquee.ts#L24)
+[lib/presets/marquee/marquee.ts:24](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/presets/marquee/marquee.ts#L24)
 
 ___
 
@@ -109,7 +111,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:22](https://github.com/owowagency/gsap-motion/blob/9bbb0a4/lib/utilities/motion/motion.ts#L22)
+[lib/utilities/motion/motion.ts:22](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/utilities/motion/motion.ts#L22)
 
 ___
 
@@ -128,7 +130,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:15](https://github.com/owowagency/gsap-motion/blob/9bbb0a4/lib/utilities/motion/motion.ts#L15)
+[lib/utilities/motion/motion.ts:15](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/utilities/motion/motion.ts#L15)
 
 ___
 
@@ -138,7 +140,26 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/9bbb0a4/lib/utilities/motion/motion.ts#L13)
+[lib/utilities/motion/motion.ts:13](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/utilities/motion/motion.ts#L13)
+
+___
+
+### NormalizedVec2
+
+Ƭ **NormalizedVec2**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `nx` | `number` |
+| `ny` | `number` |
+| `x` | `number` |
+| `y` | `number` |
+
+#### Defined in
+
+[lib/core/vectors.ts:2](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/core/vectors.ts#L2)
 
 ___
 
@@ -157,7 +178,7 @@ ___
 
 #### Defined in
 
-[lib/presets/parallax/parallax.ts:9](https://github.com/owowagency/gsap-motion/blob/9bbb0a4/lib/presets/parallax/parallax.ts#L9)
+[lib/presets/parallax/parallax.ts:9](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/presets/parallax/parallax.ts#L9)
 
 ___
 
@@ -177,7 +198,7 @@ ___
 
 #### Defined in
 
-[lib/presets/textClipReveal/textClipReveal.ts:10](https://github.com/owowagency/gsap-motion/blob/9bbb0a4/lib/presets/textClipReveal/textClipReveal.ts#L10)
+[lib/presets/textClipReveal/textClipReveal.ts:10](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/presets/textClipReveal/textClipReveal.ts#L10)
 
 ___
 
@@ -193,7 +214,24 @@ ___
 
 #### Defined in
 
-[lib/core/valueOrGetterType.ts:1](https://github.com/owowagency/gsap-motion/blob/9bbb0a4/lib/core/valueOrGetterType.ts#L1)
+[lib/core/valueOrGetterType.ts:1](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/core/valueOrGetterType.ts#L1)
+
+___
+
+### Vec2
+
+Ƭ **Vec2**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `x` | `number` |
+| `y` | `number` |
+
+#### Defined in
+
+[lib/core/vectors.ts:1](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/core/vectors.ts#L1)
 
 ## Variables
 
@@ -237,7 +275,7 @@ Easing functions.
 
 #### Defined in
 
-[lib/utilities/easing/easing.ts:7](https://github.com/owowagency/gsap-motion/blob/9bbb0a4/lib/utilities/easing/easing.ts#L7)
+[lib/utilities/easing/easing.ts:7](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/utilities/easing/easing.ts#L7)
 
 ## Functions
 
@@ -265,7 +303,7 @@ A `destroy` function to manually stop and clean up the diorama effect.
 
 #### Defined in
 
-[lib/presets/diorama/diorama.ts:38](https://github.com/owowagency/gsap-motion/blob/9bbb0a4/lib/presets/diorama/diorama.ts#L38)
+[lib/presets/diorama/diorama.ts:38](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/presets/diorama/diorama.ts#L38)
 
 ___
 
@@ -293,7 +331,7 @@ A `destroy` function to manually stop and clean up the marquee effect.
 
 #### Defined in
 
-[lib/presets/marquee/marquee.ts:79](https://github.com/owowagency/gsap-motion/blob/9bbb0a4/lib/presets/marquee/marquee.ts#L79)
+[lib/presets/marquee/marquee.ts:79](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/presets/marquee/marquee.ts#L79)
 
 ___
 
@@ -321,7 +359,7 @@ A `destroy` function to manually stop and clean up the motion effect.
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:52](https://github.com/owowagency/gsap-motion/blob/9bbb0a4/lib/utilities/motion/motion.ts#L52)
+[lib/utilities/motion/motion.ts:52](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/utilities/motion/motion.ts#L52)
 
 ___
 
@@ -349,7 +387,7 @@ A `destroy` function to manually stop and clean up the parallax effect.
 
 #### Defined in
 
-[lib/presets/parallax/parallax.ts:33](https://github.com/owowagency/gsap-motion/blob/9bbb0a4/lib/presets/parallax/parallax.ts#L33)
+[lib/presets/parallax/parallax.ts:33](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/presets/parallax/parallax.ts#L33)
 
 ___
 
@@ -377,7 +415,7 @@ A `destroy` function to manually stop and clean up the text clip reveal effect.
 
 #### Defined in
 
-[lib/presets/textClipReveal/textClipReveal.ts:37](https://github.com/owowagency/gsap-motion/blob/9bbb0a4/lib/presets/textClipReveal/textClipReveal.ts#L37)
+[lib/presets/textClipReveal/textClipReveal.ts:37](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/presets/textClipReveal/textClipReveal.ts#L37)
 
 ___
 
@@ -400,9 +438,9 @@ Every type of mouse position also provides a normalized position between 0 and 1
 
 | Name | Type |
 | :------ | :------ |
-| `get client()` | `NormalizedVec2` |
-| `get page()` | `NormalizedVec2` |
-| `get screen()` | `NormalizedVec2` |
+| `get client()` | [`NormalizedVec2`](../wiki/Home#normalizedvec2) |
+| `get page()` | [`NormalizedVec2`](../wiki/Home#normalizedvec2) |
+| `get screen()` | [`NormalizedVec2`](../wiki/Home#normalizedvec2) |
 
 #### Defined in
 
@@ -433,4 +471,4 @@ It is used to create realistic animations by accurately representing the movemen
 
 #### Defined in
 
-[lib/utilities/secondOrderDynamics/secondOrderDynamics.ts:10](https://github.com/owowagency/gsap-motion/blob/9bbb0a4/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L10)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.ts:10](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L10)
