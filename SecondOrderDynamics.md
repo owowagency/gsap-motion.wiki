@@ -58,7 +58,7 @@ The initial value or starting point of the motion
 
 #### Defined in
 
-[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:18](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L18)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:18](https://github.com/owowagency/gsap-motion/blob/892ae4b/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L18)
 
 ## Properties
 
@@ -68,7 +68,7 @@ The initial value or starting point of the motion
 
 #### Defined in
 
-[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:14](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L14)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:14](https://github.com/owowagency/gsap-motion/blob/892ae4b/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L14)
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:15](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L15)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:15](https://github.com/owowagency/gsap-motion/blob/892ae4b/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L15)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:16](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L16)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:16](https://github.com/owowagency/gsap-motion/blob/892ae4b/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L16)
 
 ___
 
@@ -98,7 +98,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:11](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L11)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:11](https://github.com/owowagency/gsap-motion/blob/892ae4b/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L11)
 
 ___
 
@@ -108,7 +108,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:12](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L12)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:12](https://github.com/owowagency/gsap-motion/blob/892ae4b/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L12)
 
 ___
 
@@ -118,7 +118,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:13](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L13)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:13](https://github.com/owowagency/gsap-motion/blob/892ae4b/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L13)
 
 ## Methods
 
@@ -144,4 +144,4 @@ The updated position of the object
 
 #### Defined in
 
-[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:37](https://github.com/owowagency/gsap-motion/blob/f57d0e5/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L37)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts:37](https://github.com/owowagency/gsap-motion/blob/892ae4b/lib/utilities/secondOrderDynamics/secondOrderDynamics.legacy.ts#L37)
