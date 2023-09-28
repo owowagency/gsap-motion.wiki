@@ -93,7 +93,7 @@ const splitTextMotion = new Motion(
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:79](https://github.com/owowagency/gsap-motion/blob/b7ddbc0/lib/utilities/motion/motion.legacy.ts#L79)
+[lib/utilities/motion/motion.legacy.ts:79](https://github.com/owowagency/gsap-motion/blob/fa78f9e/lib/utilities/motion/motion.legacy.ts#L79)
 
 ## Properties
 
@@ -103,7 +103,7 @@ const splitTextMotion = new Motion(
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:77](https://github.com/owowagency/gsap-motion/blob/b7ddbc0/lib/utilities/motion/motion.legacy.ts#L77)
+[lib/utilities/motion/motion.legacy.ts:77](https://github.com/owowagency/gsap-motion/blob/fa78f9e/lib/utilities/motion/motion.legacy.ts#L77)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:70](https://github.com/owowagency/gsap-motion/blob/b7ddbc0/lib/utilities/motion/motion.legacy.ts#L70)
+[lib/utilities/motion/motion.legacy.ts:70](https://github.com/owowagency/gsap-motion/blob/fa78f9e/lib/utilities/motion/motion.legacy.ts#L70)
 
 ___
 
@@ -123,7 +123,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:76](https://github.com/owowagency/gsap-motion/blob/b7ddbc0/lib/utilities/motion/motion.legacy.ts#L76)
+[lib/utilities/motion/motion.legacy.ts:76](https://github.com/owowagency/gsap-motion/blob/fa78f9e/lib/utilities/motion/motion.legacy.ts#L76)
 
 ___
 
@@ -133,7 +133,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:71](https://github.com/owowagency/gsap-motion/blob/b7ddbc0/lib/utilities/motion/motion.legacy.ts#L71)
+[lib/utilities/motion/motion.legacy.ts:71](https://github.com/owowagency/gsap-motion/blob/fa78f9e/lib/utilities/motion/motion.legacy.ts#L71)
 
 ___
 
@@ -143,7 +143,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:73](https://github.com/owowagency/gsap-motion/blob/b7ddbc0/lib/utilities/motion/motion.legacy.ts#L73)
+[lib/utilities/motion/motion.legacy.ts:73](https://github.com/owowagency/gsap-motion/blob/fa78f9e/lib/utilities/motion/motion.legacy.ts#L73)
 
 ___
 
@@ -153,7 +153,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:72](https://github.com/owowagency/gsap-motion/blob/b7ddbc0/lib/utilities/motion/motion.legacy.ts#L72)
+[lib/utilities/motion/motion.legacy.ts:72](https://github.com/owowagency/gsap-motion/blob/fa78f9e/lib/utilities/motion/motion.legacy.ts#L72)
 
 ___
 
@@ -165,7 +165,7 @@ Runs the cleanup function and resets this Motion instance.
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:138](https://github.com/owowagency/gsap-motion/blob/b7ddbc0/lib/utilities/motion/motion.legacy.ts#L138)
+[lib/utilities/motion/motion.legacy.ts:138](https://github.com/owowagency/gsap-motion/blob/fa78f9e/lib/utilities/motion/motion.legacy.ts#L138)
 
 ___
 
@@ -175,7 +175,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:74](https://github.com/owowagency/gsap-motion/blob/b7ddbc0/lib/utilities/motion/motion.legacy.ts#L74)
+[lib/utilities/motion/motion.legacy.ts:74](https://github.com/owowagency/gsap-motion/blob/fa78f9e/lib/utilities/motion/motion.legacy.ts#L74)
 
 ___
 
@@ -187,7 +187,7 @@ Target framerate
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:46](https://github.com/owowagency/gsap-motion/blob/b7ddbc0/lib/utilities/motion/motion.legacy.ts#L46)
+[lib/utilities/motion/motion.legacy.ts:46](https://github.com/owowagency/gsap-motion/blob/fa78f9e/lib/utilities/motion/motion.legacy.ts#L46)
 
 ___
 
@@ -197,7 +197,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:43](https://github.com/owowagency/gsap-motion/blob/b7ddbc0/lib/utilities/motion/motion.legacy.ts#L43)
+[lib/utilities/motion/motion.legacy.ts:43](https://github.com/owowagency/gsap-motion/blob/fa78f9e/lib/utilities/motion/motion.legacy.ts#L43)
 
 ## Accessors
 
@@ -213,7 +213,7 @@ Time between frames in milliseconds based on `Motion.referenceFrameRate`.
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:51](https://github.com/owowagency/gsap-motion/blob/b7ddbc0/lib/utilities/motion/motion.legacy.ts#L51)
+[lib/utilities/motion/motion.legacy.ts:51](https://github.com/owowagency/gsap-motion/blob/fa78f9e/lib/utilities/motion/motion.legacy.ts#L51)
 
 ## Methods
 
@@ -227,7 +227,7 @@ Time between frames in milliseconds based on `Motion.referenceFrameRate`.
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:99](https://github.com/owowagency/gsap-motion/blob/b7ddbc0/lib/utilities/motion/motion.legacy.ts#L99)
+[lib/utilities/motion/motion.legacy.ts:99](https://github.com/owowagency/gsap-motion/blob/fa78f9e/lib/utilities/motion/motion.legacy.ts#L99)
 
 ___
 
@@ -243,7 +243,7 @@ Runs the cleanup function and makes this instance elegible for garbage collectio
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:150](https://github.com/owowagency/gsap-motion/blob/b7ddbc0/lib/utilities/motion/motion.legacy.ts#L150)
+[lib/utilities/motion/motion.legacy.ts:150](https://github.com/owowagency/gsap-motion/blob/fa78f9e/lib/utilities/motion/motion.legacy.ts#L150)
 
 ___
 
@@ -263,7 +263,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:109](https://github.com/owowagency/gsap-motion/blob/b7ddbc0/lib/utilities/motion/motion.legacy.ts#L109)
+[lib/utilities/motion/motion.legacy.ts:109](https://github.com/owowagency/gsap-motion/blob/fa78f9e/lib/utilities/motion/motion.legacy.ts#L109)
 
 ___
 
@@ -283,7 +283,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:121](https://github.com/owowagency/gsap-motion/blob/b7ddbc0/lib/utilities/motion/motion.legacy.ts#L121)
+[lib/utilities/motion/motion.legacy.ts:121](https://github.com/owowagency/gsap-motion/blob/fa78f9e/lib/utilities/motion/motion.legacy.ts#L121)
 
 ___
 
@@ -315,4 +315,4 @@ myObject.x += Motion.applyDeltaRatio(3);
 
 #### Defined in
 
-[lib/utilities/motion/motion.legacy.ts:66](https://github.com/owowagency/gsap-motion/blob/b7ddbc0/lib/utilities/motion/motion.legacy.ts#L66)
+[lib/utilities/motion/motion.legacy.ts:66](https://github.com/owowagency/gsap-motion/blob/fa78f9e/lib/utilities/motion/motion.legacy.ts#L66)

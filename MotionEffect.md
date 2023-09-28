@@ -12,4 +12,4 @@
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:38](https://github.com/owowagency/gsap-motion/blob/b7ddbc0/lib/utilities/motion/motion.ts#L38)
+[lib/utilities/motion/motion.ts:38](https://github.com/owowagency/gsap-motion/blob/fa78f9e/lib/utilities/motion/motion.ts#L38)
