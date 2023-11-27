@@ -62,7 +62,7 @@
 
 #### Defined in
 
-[lib/presets/diorama/diorama.ts:10](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/presets/diorama/diorama.ts#L10)
+[lib/presets/diorama/diorama.ts:10](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/presets/diorama/diorama.ts#L10)
 
 ___
 
@@ -72,7 +72,7 @@ ___
 
 #### Defined in
 
-[lib/presets/marquee/marquee.ts:27](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/presets/marquee/marquee.ts#L27)
+[lib/presets/marquee/marquee.ts:27](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/presets/marquee/marquee.ts#L27)
 
 ___
 
@@ -86,11 +86,13 @@ ___
 | :------ | :------ |
 | `IntertiaPlugin?` | typeof `IntertiaPlugin` |
 | `beforeCreate?` | () => `void` |
+| `beforeDestroy?` | () => `void` |
 | `createDOM?` | [`ValueOrGetter`](../wiki/Home#valueorgetter)<`boolean`\> |
 | `direction?` | [`ValueOrGetter`](../wiki/Home#valueorgetter)<[`MarqueeDirection`](../wiki/Home#marqueedirection)\> |
 | `draggable?` | [`ValueOrGetter`](../wiki/Home#valueorgetter)<`boolean`\> |
 | `draggableVars?` | [`ValueOrGetter`](../wiki/Home#valueorgetter)<`Draggable.Vars`\> |
 | `onCreated?` | (`api`: { `draggable?`: `Draggable`  }) => `void` |
+| `onDestroyed?` | () => `void` |
 | `onUpdate?` | (`progress`: `number`) => `void` |
 | `scrollTriggerVars?` | [`ValueOrGetter`](../wiki/Home#valueorgetter)<`ScrollTrigger.Vars`\> |
 | `scrollVelocity?` | [`ValueOrGetter`](../wiki/Home#valueorgetter)<`number`\> |
@@ -99,7 +101,7 @@ ___
 
 #### Defined in
 
-[lib/presets/marquee/marquee.ts:29](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/presets/marquee/marquee.ts#L29)
+[lib/presets/marquee/marquee.ts:29](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/presets/marquee/marquee.ts#L29)
 
 ___
 
@@ -119,7 +121,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:25](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/utilities/motion/motion.ts#L25)
+[lib/utilities/motion/motion.ts:25](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/utilities/motion/motion.ts#L25)
 
 ___
 
@@ -139,7 +141,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:17](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/utilities/motion/motion.ts#L17)
+[lib/utilities/motion/motion.ts:17](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/utilities/motion/motion.ts#L17)
 
 ___
 
@@ -149,7 +151,7 @@ ___
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:15](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/utilities/motion/motion.ts#L15)
+[lib/utilities/motion/motion.ts:15](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/utilities/motion/motion.ts#L15)
 
 ___
 
@@ -168,7 +170,7 @@ ___
 
 #### Defined in
 
-[lib/core/vectors.ts:3](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/core/vectors.ts#L3)
+[lib/core/vectors.ts:3](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/core/vectors.ts#L3)
 
 ___
 
@@ -188,7 +190,7 @@ ___
 
 #### Defined in
 
-[lib/presets/parallax/parallax.ts:16](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/presets/parallax/parallax.ts#L16)
+[lib/presets/parallax/parallax.ts:16](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/presets/parallax/parallax.ts#L16)
 
 ___
 
@@ -208,7 +210,7 @@ ___
 
 #### Defined in
 
-[lib/presets/textClipReveal/textClipReveal.ts:11](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/presets/textClipReveal/textClipReveal.ts#L11)
+[lib/presets/textClipReveal/textClipReveal.ts:11](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/presets/textClipReveal/textClipReveal.ts#L11)
 
 ___
 
@@ -224,7 +226,7 @@ ___
 
 #### Defined in
 
-[lib/core/valueOrGetterType.ts:1](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/core/valueOrGetterType.ts#L1)
+[lib/core/valueOrGetterType.ts:1](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/core/valueOrGetterType.ts#L1)
 
 ___
 
@@ -241,7 +243,7 @@ ___
 
 #### Defined in
 
-[lib/core/vectors.ts:1](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/core/vectors.ts#L1)
+[lib/core/vectors.ts:1](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/core/vectors.ts#L1)
 
 ## Variables
 
@@ -285,7 +287,7 @@ Easing functions.
 
 #### Defined in
 
-[lib/utilities/easing/easing.ts:7](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/utilities/easing/easing.ts#L7)
+[lib/utilities/easing/easing.ts:7](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/utilities/easing/easing.ts#L7)
 
 ## Functions
 
@@ -313,7 +315,7 @@ A `destroy` function to manually stop and clean up the diorama effect.
 
 #### Defined in
 
-[lib/presets/diorama/diorama.ts:39](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/presets/diorama/diorama.ts#L39)
+[lib/presets/diorama/diorama.ts:39](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/presets/diorama/diorama.ts#L39)
 
 ___
 
@@ -341,7 +343,7 @@ A `destroy` function to manually stop and clean up the marquee effect.
 
 #### Defined in
 
-[lib/presets/marquee/marquee.ts:94](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/presets/marquee/marquee.ts#L94)
+[lib/presets/marquee/marquee.ts:98](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/presets/marquee/marquee.ts#L98)
 
 ___
 
@@ -369,7 +371,7 @@ A `destroy` function to manually stop and clean up the motion effect.
 
 #### Defined in
 
-[lib/utilities/motion/motion.ts:56](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/utilities/motion/motion.ts#L56)
+[lib/utilities/motion/motion.ts:56](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/utilities/motion/motion.ts#L56)
 
 ___
 
@@ -397,7 +399,7 @@ A `destroy` function to manually stop and clean up the parallax effect.
 
 #### Defined in
 
-[lib/presets/parallax/parallax.ts:50](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/presets/parallax/parallax.ts#L50)
+[lib/presets/parallax/parallax.ts:50](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/presets/parallax/parallax.ts#L50)
 
 ___
 
@@ -424,7 +426,7 @@ It is used to create realistic animations by accurately representing the movemen
 
 #### Defined in
 
-[lib/utilities/secondOrderDynamics/secondOrderDynamics.ts:10](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L10)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.ts:10](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L10)
 
 ___
 
@@ -452,7 +454,7 @@ A `destroy` function to manually stop and clean up the text clip reveal effect.
 
 #### Defined in
 
-[lib/presets/textClipReveal/textClipReveal.ts:38](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/presets/textClipReveal/textClipReveal.ts#L38)
+[lib/presets/textClipReveal/textClipReveal.ts:38](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/presets/textClipReveal/textClipReveal.ts#L38)
 
 ___
 
@@ -538,4 +540,4 @@ Deprecated; renamed to `createPhysicsBasedMotion`
 
 #### Defined in
 
-[lib/utilities/secondOrderDynamics/secondOrderDynamics.ts:10](https://github.com/owowagency/gsap-motion/blob/ef78c5a/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L10)
+[lib/utilities/secondOrderDynamics/secondOrderDynamics.ts:10](https://github.com/owowagency/gsap-motion/blob/62719a9/lib/utilities/secondOrderDynamics/secondOrderDynamics.ts#L10)
